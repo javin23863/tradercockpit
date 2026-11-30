@@ -11,7 +11,7 @@
         "Your own trading rules, costs and money management on each step, with a reset to default for any part.",
         "Strategy templates and build recipes to start from, with a template's rules shown in plain lines before you use it.",
         "Crypto markets get sensible starting exits and costs, and the app tells you what it changed.",
-        "Any US stock or ETF, on any exchange, such as SPY, with settings for 1 share and a 1-cent tick.",
+        "Any US stock or ETF, on any exchange, such as SPY.",
         "Saved research ideas and candidates, and a retest of any strategy with its saved settings.",
         "One button on the first screen saves the day's prices, opens Builder on BTC/USD and starts a strategy search."
       ],
@@ -129,7 +129,7 @@
         "Run a strategy on the daily chart of a future, a forex pair or a US share. Futures use the contract's own tick size and point value.",
         "Live US stock charts with your Alpaca account connected: today's daily candle as it forms, and 1, 5, 15 and 30 minute charts through the trading day.",
         "Live charts and live watchlist prices for forex pairs, metals and indices from your own MetaTrader 5 terminal. The symbol search finds your broker's own symbols, such as US500.",
-        "When a live price falls behind, the chart says how many seconds old it is, timed by the market's own clock.",
+        "When a live price falls behind, the chart says how old it is, timed by the market's own clock.",
         "Symbol search across markets: type a stock, future, forex pair, index or coin, including micro and mini futures by name.",
         "Watchlists for any market: your own columns, grouping by exchange or kind of market, flags, notes, several lists, an alert on a whole list, and hotlists that rank a whole exchange. Right-click a row to add it to another list, and move with the arrow keys. Import, export or copy a list as text.",
         "Live stock prices in the watchlist with your Alpaca account connected: the last price and the day’s change.",
