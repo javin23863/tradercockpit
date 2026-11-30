@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "b2edb6f0fcbf541525a48ff83c9c6bc7a767aeba284103ecc16aeb5a7a610e6d",
+  "home_sha256": "918b3fb8a7d38dd1d478515f9a2a723424616864c59b7aa44f4a9e099e294757",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -216,9 +216,9 @@
     "pricing/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "75dcb26f3f6033b0802668d4aa788d9546a8fdcf39805eeda311c85a93dbe8e5",
-      "corrected_unwrapped_sha256": "ef13e52ad8d5d09328a945b1a5b5967c691d5cb82aff3366ddbaef1558756817",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed.",
-      "after_sha256": "271040831cfdef8bdc4d2ef43daebf10d9e81036ecec4b446460ad1307171ef2"
+      "corrected_unwrapped_sha256": "5e1b87cc4ba76eaf4499e5bc9d1751d2fd3b3cb7a847e274c951485be6df42f2",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety",
+      "after_sha256": "ef0380a830ddb75f597269f8bffd19267fa098ab00e5201a975d32318e1b4afa"
     },
     "refund-policy.html": {
       "kind": "corrected_reading_shell",
@@ -237,9 +237,9 @@
     "support/faq.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "38591ddbb9fb80de6c4f21d2bf29e2a30b12d9c633167c7b7b6567aa7636bcbf",
-      "after_sha256": "99126ee44d71bcf70e4ea25b4145f815aced13de0b91862c70f3aa2b216794cf",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed.",
-      "corrected_unwrapped_sha256": "5dab1801e9eda83e6df4672747ca90cb962c7e559510e682f22a80210bceadcd"
+      "after_sha256": "c68fa06cd5a302e773e1beb4c8790c93af3ad64897be00a7177b52fd849f7c3d",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety",
+      "corrected_unwrapped_sha256": "62d67e1058182dab85dddfa0af075f8e72d5977889d341112694c23cdb9aa4d9"
     },
     "support/index.html": {
       "kind": "corrected_reading_shell",
@@ -310,8 +310,8 @@
     },
     "product-manifest.v1.json": {
       "before_sha256": "58b96cd926cb5fa15bb7be0f55678fea5121626545872407df03f797d5a23820",
-      "after_sha256": "4b5bf8824a066f40bbcf2ab9b151702121c3f04fc0616d57351900bd932e412e",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Connect your broker section: brokers from one file Public wording sweep: no suppliers or background Broker section: orders from the chart lists what is proven Market data: no exchange account Orders from the chart names supported brokers; which are tested 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed."
+      "after_sha256": "25515043a5f6709d911f37b0460dedafb7023b4d68083c68d6d4620362c510cd",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Connect your broker section: brokers from one file Public wording sweep: no suppliers or background Broker section: orders from the chart lists what is proven Market data: no exchange account Orders from the chart names supported brokers; which are tested 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety"
     },
     "research-lab.html": {
       "before_sha256": "0c0883a01c84341928f261af0a890b91c581c506d25e19a7ee8a494ccc82aad3",
@@ -351,8 +351,8 @@
     "trust/terms.html": "b3d3144a116439d637f77e7136d0757020f4fc7d48d3e49c93decf0e7b4b4fed",
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
-    "llms.txt": "280ab349fc2da7cdd93070b67a868044cc034a09d5b06223aeeeefba95534568",
-    "features/index.html": "6b283a10fa7550d6e2eaf239ec7f0aa04a6282df6176fc48a141de6b8d19067a",
+    "llms.txt": "d709f579afa777b2a8988f291aeb37cffadac576d3ee3a149e057b2680cd454c",
+    "features/index.html": "6b2b3ae82db23f27eca09e5e1e3c2d6194d98946a2ba9caa16627301180b74d6",
     "early-access.html": "d04eab390147ffc0660864920ca989d9901ba3374f8e1e4e1c026ebad8c6888a",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "dcb62a0ff08660ffc3a12d8687b496cb4e3b963d7745408169da039435257ec0",

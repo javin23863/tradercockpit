@@ -30,7 +30,7 @@
     {
       "id": "order-flow",
       "label": "Order flow and profiles",
-      "summary": "See what traded inside each bar on crypto charts, recorded from the exchange's public feed."
+      "summary": "See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected."
     },
     {
       "id": "apollo",
@@ -65,7 +65,7 @@
     {
       "id": "paper",
       "label": "Paper trading",
-      "summary": "Practice with simulated money: live on crypto charts, on US stocks with an Alpaca paper account connected, and on saved history in Bar Replay."
+      "summary": "Practice with simulated money at live prices on crypto charts, on forex pairs, metals and indices from your own MetaTrader 5 terminal and on US stocks with an Alpaca paper account connected, or on saved history in Bar Replay."
     },
     {
       "id": "brokers",

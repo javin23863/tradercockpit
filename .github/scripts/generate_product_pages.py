@@ -146,8 +146,8 @@ HOME_BANDS=[
     ('Take it with you','Your own Pine scripts run on the chart. Strategies go out the other way: retest on TradingView’s bar-close timing and export as Pine, or take the rules as MetaTrader, EasyLanguage or Python code.','exports','assets/features/pine-editor.webp','split'),
 ]
 HOME_TRIO=[
-    ('order-flow','assets/features/footprint-crop.webp','Order flow','Footprint, TPO and volume profiles and an order book heatmap, on crypto charts.'),
-    ('paper','assets/features/paper-crop.webp','Paper trading','Buy and sell from the chart with simulated money, at live crypto prices or in Bar Replay.'),
+    ('order-flow','assets/features/footprint-crop.webp','Order flow','Footprint on crypto and live US stock charts. TPO and volume profiles and an order book heatmap on crypto.'),
+    ('paper','assets/features/paper-crop.webp','Paper trading','Buy and sell from the chart with simulated money at live prices, or practice on history in Bar Replay.'),
     ('charts','assets/features/watchlist.webp','Watchlists','Several lists, flags and notes, the day’s change at a glance, and one click to the chart.'),
 ]
 
@@ -194,7 +194,7 @@ def faq_main(data):
     qa=[
      ('What is Trader Cockpit?','Trader Cockpit is a Windows app for building and testing trading strategies. It searches thousands of rule combinations on your market, backtests each one, then tries to break the ones it keeps. It also has charts, order flow, paper trading, broker connections, a Community, a journal and the Apollo assistant.','../features/','See every feature'),
      ('Do I need to code?','No. Strategy Builder builds and backtests strategies from the market, costs and rules you set. Apollo turns an idea in plain words into a Builder rule part or a Pine script. If you write Pine, your own v5 and v6 scripts run on the chart.',None,None),
-     ('Which markets and data can I use?','Crypto from Coinbase and Kraken comes with free public history and live prices, with no exchange account. Daily history for stocks, indices, forex pairs and futures downloads inside the app, and so does forex and metals history. You can also import your own price files, and use MetaTrader 5 history and quotes from your own terminal.','../features/#data','Market data and import'),
+     ('Which markets and data can I use?','Crypto from Coinbase and Kraken comes with free public history and live prices, with no exchange account. Daily history for stocks, indices, forex pairs and futures downloads inside the app, and so does forex and metals history. You can also import your own price files, and use MetaTrader 5 from your own terminal: its history, live charts and your broker’s own symbols in the symbol search.','../features/#data','Market data and import'),
      ('Does it run my Pine scripts?',fill('Yes. Your own Pine v5 and v6 indicators and strategies run on the chart, and anything that can’t run is listed by line. The chart’s indicator list also has {communityIndicators} open-source community indicators, and each one opens its code as a copy.',f),None,None),
      ('Is there a free plan, and what is in it?',f'Yes, after a free sign-in and with no payment. Free has {ff["Charts at once"]} charts at once and {ff["Indicators per chart"]} indicators on each. It includes: '+'; '.join(i[0].lower()+i[1:] for i in free['included'])+'. '+lst(free['excluded'][:6])+' are on the paid plans.','../pricing/#plan-free','See what Free includes'),
      ('What do the paid plans cost and how do they differ?',f'{lst([f"{p["name"]} is {money(p)} a month" for p in paid])}. Every paid plan includes every feature. They differ in Apollo credits a month ({lst([f"{p["credits"]:,}" for p in paid])}), Apollo tasks at a time ({lst([str(p["jobs"]) for p in paid])}) and Models batch size. '+fill('{unmetered}',f)+' Prices are in US dollars, billed monthly.','../pricing/','Compare the plans'),
