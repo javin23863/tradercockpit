@@ -122,7 +122,7 @@ def item_page(i):
           f'<div class="actions"><a class="btn primary" href="{go}">{label}</a></div></header><div class="prose">{pic}{body(i)}</div></div></main>')
     # The description is the item's own first sentence, so each page's preview says what it is.
     first=re.split(r'(?<=[.!?])\s',i.get('description','').replace('\n',' ').strip())[0][:155] or f'{i["title"]} on Trader Cockpit Community.'
-    return rel,shell(rel,i['title']+(': Pine Indicator' if i['kind']=='indicator' else ': Strategy and Backtest' if i['kind']=='strategy' else '')+' | Trader Cockpit',first,main)
+    return rel,shell(rel,i['title']+(': Pine Indicator' if i['kind']=='indicator' else ': Strategy Backtest' if i['kind']=='strategy' else '')+' | Trader Cockpit',first,main)
 
 def author_rel(a):return f'community/authors/{a["handle"]}/index.html'
 

@@ -219,7 +219,7 @@
       "title": "Trader Cockpit updates",
       "path": "updates/",
       "kind": "updates",
-      "summary": "What's new in Trader Cockpit.",
+      "summary": "What's new in Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies.",
       "terms": [
         "release notes",
         "status",
@@ -598,7 +598,7 @@
       "title": "Trader Cockpit FAQ",
       "path": "support/faq.html",
       "kind": "support",
-      "summary": "Answers about Trader Cockpit: what it does, what it runs on, plans, data and how to read a result.",
+      "summary": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data, paper trading and how to read a result.",
       "terms": [
         "faq",
         "frequently asked questions",
@@ -713,7 +713,7 @@
       "title": "A Free plan and four monthly plans.",
       "path": "pricing/",
       "kind": "reference",
-      "summary": "A Free plan with unlimited paper trading, and four monthly plans from $19.99. Every paid plan includes every feature.",
+      "summary": "A Free plan with charts and unlimited paper trading. Four monthly plans from $19.99 add Strategy Builder, backtests, Apollo and every other feature.",
       "terms": [
         "pricing",
         "price",
@@ -730,7 +730,7 @@
       "title": "Everything Trader Cockpit does.",
       "path": "features/",
       "kind": "reference",
-      "summary": "Everything in the app: no-code Strategy Builder, robustness workflows, results with a plain verdict, charts, footprint and profiles, Pine scripts, paper trading.",
+      "summary": "Build and backtest strategies on stocks, ETFs, forex, futures and crypto. Robustness checks, Pine on the chart, footprint, paper trading and MetaTrader 5.",
       "terms": [
         "features",
         "builder",

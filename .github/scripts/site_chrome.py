@@ -57,7 +57,8 @@ def set_meta(html,rel,row):
     """Title, description and h1 from the table; every other title just takes the one separator."""
     title=row.get('title') or re.sub(r'\s+(?:—|·|\|)\s+Trader Cockpit.*$','',unescape(re.search(r'<title>(.*?)</title>',html,re.S)[1]).strip())+' | Trader Cockpit'
     if rel=='index.html' and 'title' not in row:title=unescape(re.search(r'<title>(.*?)</title>',html,re.S)[1])
-    if title.count('Trader Cockpit')>1 and 'title' not in row:title=title.removesuffix(' | Trader Cockpit')
+    # A search result shows about 60 characters: a longer title drops the brand.
+    if (title.count('Trader Cockpit')>1 or len(title)>60) and 'title' not in row:title=title.removesuffix(' | Trader Cockpit')
     html=re.sub(r'<title>.*?</title>',lambda m:f'<title>{e(title,quote=False)}</title>',html,count=1,flags=re.S)
     if 'description' in row:
         html=re.sub(r'<meta name="description" content="[^"]*"',lambda m:f'<meta name="description" content="{e(row["description"])}"',html,count=1)

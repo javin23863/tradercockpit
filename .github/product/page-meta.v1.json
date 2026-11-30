@@ -1,18 +1,18 @@
 {
  "index.html": {
   "title": "Trader Cockpit: No-Code Strategy Backtesting for Windows",
-  "description": "Build trading strategies without code, backtest them on real market data and stress-test the ones that pass. Charts, order flow and paper trading. A Windows app."
+  "description": "Build and backtest trading strategies without code on stocks, ETFs, forex, futures and crypto, then stress-test the ones that pass. A Windows app."
  },
  "features/index.html": {
-  "title": "Trader Cockpit Features: Builder, Backtests, Charts, Order Flow",
-  "description": "Everything in the app: no-code Strategy Builder, robustness workflows, results with a plain verdict, charts, footprint and profiles, Pine scripts, paper trading."
+  "title": "Features: Strategy Builder, Backtests, Charts, Order Flow",
+  "description": "Build and backtest strategies on stocks, ETFs, forex, futures and crypto. Robustness checks, Pine on the chart, footprint, paper trading and MetaTrader 5."
  },
  "pricing/index.html": {
   "title": "Trader Cockpit Pricing: Free Plan and Plans from $19.99",
-  "description": "A Free plan with unlimited paper trading, and four monthly plans from $19.99. Every paid plan includes every feature."
+  "description": "A Free plan with charts and unlimited paper trading. Four monthly plans from $19.99 add Strategy Builder, backtests, Apollo and every other feature."
  },
  "community/index.html": {
-  "title": "Trading Strategies and Pine Indicators | Trader Cockpit Community",
+  "title": "Trading Strategies and Pine Indicators | Trader Cockpit",
   "description": "Strategies with their rules and backtests, and open-source Pine indicators. Study them here and open them in Trader Cockpit."
  },
  "learn/index.html": {
@@ -45,7 +45,7 @@
  },
  "support/faq.html": {
   "title": "Trader Cockpit FAQ",
-  "description": "Answers about Trader Cockpit: what it does, what it runs on, plans, data and how to read a result.",
+  "description": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data, paper trading and how to read a result.",
   "h1": "Trader Cockpit FAQ"
  },
  "trust/index.html": {
@@ -55,7 +55,7 @@
  },
  "updates/index.html": {
   "title": "Trader Cockpit Updates",
-  "description": "What's new in Trader Cockpit."
+  "description": "What's new in Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies."
  },
  "early-access.html": {
   "title": "Get Early Access | Trader Cockpit",
@@ -77,7 +77,7 @@
   "h1": "Video lessons"
  },
  "learn/concepts/monte-carlo.html": {
-  "title": "Monte Carlo Simulation for Trading Strategies | Trader Cockpit"
+  "title": "Monte Carlo Simulation for Trading Strategies"
  },
  "learn/concepts/out-of-sample.html": {
   "title": "In-Sample vs Out-of-Sample Backtesting | Trader Cockpit"
@@ -88,17 +88,17 @@
   "h1": "Walk-forward analysis for trading strategies"
  },
  "learn/concepts/parameter-robustness.html": {
-  "title": "Parameter Robustness: Is Your Strategy Curve-Fit? | Trader Cockpit",
+  "title": "Parameter Robustness: Is Your Strategy Curve-Fit?",
   "description": "A strategy that only works at one exact setting is fragile. How to read a parameter map and tell a plateau from a spike.",
   "h1": "Parameter robustness: how sensitive is a strategy?"
  },
  "learn/concepts/drawdown.html": {
-  "title": "Drawdown in Trading: Depth, Duration, Recovery | Trader Cockpit",
+  "title": "Drawdown in Trading: Depth, Duration and Recovery",
   "description": "Drawdown is the fall from an equity peak. How to read its depth, how long it lasted and how long recovery took.",
   "h1": "Drawdown in trading: depth, duration and recovery"
  },
  "learn/concepts/selection-bias.html": {
-  "title": "Selection Bias in Backtests: The Multiple Testing Trap | Trader Cockpit",
+  "title": "Selection Bias in Backtests | Trader Cockpit",
   "description": "Test enough strategies and one will look great by luck. Why the best of a large search needs a harder test.",
   "h1": "Selection bias and multiple testing in backtests"
  },
@@ -123,15 +123,15 @@
   "h1": "Monte Carlo method for backtests"
  },
  "methods/validation-foundations.html": {
-  "title": "Strategy Validation: The Stages and What Each Proves | Trader Cockpit",
+  "title": "Strategy Validation Stages and What Each Proves",
   "h1": "Strategy validation: a chain of decisions"
  },
  "methods/result-metrics.html": {
-  "title": "Backtest Metrics Explained: Profit Factor, Expectancy, Drawdown",
+  "title": "Backtest Metrics: Profit Factor, Expectancy, Drawdown",
   "h1": "Backtest metrics explained"
  },
  "methods/chart-evidence.html": {
-  "title": "Reading Charts as Evidence: OHLC, Volume Profile, TPO | Trader Cockpit",
+  "title": "Reading Charts as Evidence: OHLC, Volume Profile, TPO",
   "description": "How to read OHLC bars, volume profile, TPO and bar replay without reading more into a chart than it holds.",
   "h1": "Reading charts as evidence"
  },
@@ -151,7 +151,7 @@
   "h1": "How to read backtest metrics together"
  },
  "how-to/read-chart-evidence.html": {
-  "title": "How to Read a Chart Without Fooling Yourself | Trader Cockpit",
+  "title": "How to Read a Chart Without Fooling Yourself",
   "description": "Read OHLC bars, volume profile, TPO and bar replay in order: the source first, the shape second.",
   "h1": "How to read chart evidence"
  },
@@ -160,7 +160,7 @@
   "description": "A one-page checklist of questions to ask before you believe any published backtest."
  },
  "examples/holdout-selection.html": {
-  "title": "Example: When the Best Backtest Meets Unseen Data | Trader Cockpit",
+  "title": "Example: The Best Backtest Meets Unseen Data",
   "description": "A worked example: 256 candidates, one winner, and what happens when the winner meets data it never saw.",
   "h1": "Example: when the best backtest meets unseen data"
  },
@@ -171,5 +171,11 @@
  },
  "refund-policy.html": {
   "description": "Refund and cancellation terms for Trader Cockpit subscriptions appear here before plans go on sale."
+ },
+ "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": {
+  "title": "Colored ADX and DI Crossings: Pine Indicator"
+ },
+ "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": {
+  "title": "Volatility-Adjusted Momentum Oscillator: Pine Indicator"
  }
 }
