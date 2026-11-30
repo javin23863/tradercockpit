@@ -65,7 +65,7 @@
     {
       "id": "paper",
       "label": "Paper trading",
-      "summary": "Practice with simulated money at live prices on crypto charts, on forex pairs, metals and indices from your own MetaTrader 5 terminal and on US stocks with an Alpaca paper account connected, or on saved history in Bar Replay."
+      "summary": "Practice with simulated money at live prices: on crypto charts, on forex pairs from your own MetaTrader 5 terminal, and on US stocks with an Alpaca paper account connected. Or practice on saved history in Bar Replay."
     },
     {
       "id": "brokers",
