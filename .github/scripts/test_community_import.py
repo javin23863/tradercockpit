@@ -60,4 +60,17 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(g.shown('Colored ADX & DI Crossings w/ Options - Llipe'),'Colored ADX & DI Crossings with Options')
         for keep in ('trend-line and res-line','SMA 50 / 100 / 150 / 200 / SSMA 360','Detrended CVD (Z-Score Oscillator)'):self.assertEqual(g.shown(keep),keep)
 
+class IndicatorPageTests(unittest.TestCase):
+    def test_each_indicator_page_has_its_own_search_line(self):
+        """page-meta.v1.json gives every indicator page its own description; a new one without a row fails here."""
+        authors={i['_rel']:i['author'] for i in g.with_paths(g.load())}
+        seen=set()
+        for rel,html in g.build().items():
+            if not rel.startswith('community/indicators/'):continue
+            title=g.re.search(r'<title>(.*?)</title>',html)[1];desc=g.re.search(r'<meta name="description" content="([^"]*)"',html)[1]
+            self.assertLessEqual(len(title),60,rel);self.assertTrue(70<=len(desc)<=155 and desc.endswith('.'),rel)
+            self.assertNotIn(desc,seen,rel);seen.add(desc)
+            for who in authors[rel].values():self.assertNotIn(who.lower(),desc.lower(),rel)
+        self.assertEqual(len(seen),len([r for r in authors if r.startswith('community/indicators/')]))
+
 if __name__=='__main__':unittest.main(verbosity=2)

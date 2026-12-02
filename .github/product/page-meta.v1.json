@@ -173,9 +173,80 @@
   "description": "Refund and cancellation terms for Trader Cockpit subscriptions appear here before plans go on sale."
  },
  "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": {
-  "title": "Colored ADX and DI Crossings: Pine Indicator"
+  "title": "Colored ADX and DI Crossings: Pine Indicator",
+  "description": "Draws 2 lines, marks on bars, vertical lines at crossings and background shading in its own pane under the chart. Lines: Colored ADX, Base Level."
  },
  "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": {
-  "title": "Volatility-Adjusted Momentum Oscillator: Pine Indicator"
+  "title": "Volatility-Adjusted Momentum Oscillator: Pine Indicator",
+  "description": "Draws 2 lines, levels and background shading in its own pane under the chart. Lines: VAMO Oscillator, Signal Line."
+ },
+ "community/indicators/close-strength/index.html": {
+  "description": "Colours candles on the price chart: one colour when a bar closes at or above the previous high, another when it closes at or below the previous low."
+ },
+ "community/indicators/custom-session-ohl/index.html": {
+  "description": "Draws marks on bars on the price chart: the open, high and low of a session you set, as rows of dots, each with a text label."
+ },
+ "community/indicators/day-trading-reversal-system/index.html": {
+  "description": "Draws marks on bars and levels on the price chart: lines at the high of the day’s low bar and the low of its high bar, and a triangle on a close past one."
+ },
+ "community/indicators/detrended-cvd-z-score-oscillator/index.html": {
+  "description": "Draws 1 line, 1 set of bars and levels in its own pane under the chart. Bars: up-candle minus down-candle volume, summed and shown as a z-score."
+ },
+ "community/indicators/diy-volume-profile/index.html": {
+  "description": "Draws 3 lines and a table on the price chart, with the value area shaded. Lines: Value area high, Value area low, POC."
+ },
+ "community/indicators/john-f-ehlers-zero-mean-roofing-filter/index.html": {
+  "description": "Draws 1 line and a dashed zero level in its own pane under the chart: a roofing filter of price that swings around zero, coloured by its direction."
+ },
+ "community/indicators/marubozu-candle/index.html": {
+  "description": "Draws marks on bars in its own pane under the chart: a triangle under each rising candle that has almost no wicks."
+ },
+ "community/indicators/mtf-bollinger-bands-trend-stop/index.html": {
+  "description": "Draws marks on bars on the price chart: a trailing stop as crosses, from Bollinger Bands on a timeframe you choose, and a circle where it flips."
+ },
+ "community/indicators/parabolic-stop-and-reverse-trend-following/index.html": {
+  "description": "Draws marks on bars on the price chart: the Parabolic SAR as crosses, teal while the trend is up and maroon while it is down."
+ },
+ "community/indicators/r2-adaptive-regression/index.html": {
+  "description": "Draws 1 line on the price chart: a blend of two regression fits of price, each weighted by how well it fits (its R-squared)."
+ },
+ "community/indicators/relative-liquidity-index/index.html": {
+  "description": "Draws 1 line, 2 shaded areas and 2 dashed levels in its own pane under the chart. Line: Relative Liquidity Index."
+ },
+ "community/indicators/rsi-emas-for-bootsie-strategy/index.html": {
+  "description": "Draws 6 lines and levels in its own pane under the chart: an RSI and five EMAs of price scaled to the same 0 to 100 range."
+ },
+ "community/indicators/s-r-levels/index.html": {
+  "description": "Draws marks on bars and levels on the price chart: a line and a price label at each swing high and swing low."
+ },
+ "community/indicators/sma-50-100-150-200-ssma-360/index.html": {
+  "description": "Draws 5 lines on the price chart. Lines: SMA 50, SMA 100, SMA 150, SMA 200 and SSMA 360."
+ },
+ "community/indicators/standardized-ma-difference/index.html": {
+  "description": "Draws 1 line and a zero level in its own pane under the chart: the gap between a fast and a slow EMA, as a percent of price."
+ },
+ "community/indicators/super-trend-bands-stbands/index.html": {
+  "description": "Draws 2 lines on the price chart with the space between them shaded. Lines: Upper Band, Lower Band."
+ },
+ "community/indicators/supertrend-macd-ema/index.html": {
+  "description": "Draws 2 trend lines with shading, Buy and Sell labels and coloured candles on the price chart. Lines: Up Trend Line, Down Trend Line."
+ },
+ "community/indicators/swing-high-low-detection/index.html": {
+  "description": "Draws 2 lines on the price chart at the most recent swing high and swing low. Lines: Swing High, Swing Low."
+ },
+ "community/indicators/swing-levels/index.html": {
+  "description": "Draws marks on bars on the price chart: circles at the last swing high and swing low, kept until price breaks through."
+ },
+ "community/indicators/time-series-forecast-tsf/index.html": {
+  "description": "Draws 1 line on the price chart: a straight-line fit of recent prices, projected one bar ahead."
+ },
+ "community/indicators/trend-line-and-res-line/index.html": {
+  "description": "Draws 4 lines on the price chart: a trend line through two highs and one through two lows, each with a dotted copy set a fixed distance away."
+ },
+ "community/indicators/vaultfy-sentiment-apex/index.html": {
+  "description": "Draws 2 lines and levels in its own pane under the chart: an RSI from a timeframe you choose, rescaled to 0 to 100, and a line that moves opposite to it."
+ },
+ "community/indicators/volume-analysis-fixed-range/index.html": {
+  "description": "Draws a label and an arrow on the price chart comparing up and down volume over a lookback you set, estimated from each candle’s shape."
  }
 }
