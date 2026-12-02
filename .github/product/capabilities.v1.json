@@ -18,19 +18,19 @@
       "shots": [
         {
           "src": "assets/features/run-reasons.webp",
-          "alt": "Builder’s own list of why strategies were dropped in a 10-minute SOL/USD search: profit factor, no trades, starting filters, trades a month, return over drawdown",
-          "w": 640,
-          "h": 117
+          "alt": "Builder’s list of why strategies were dropped in the same EURUSD search, with each reason’s share: profit factor 80.78%, the starting population’s filters 8.31%, no trades 5.95%, trades a month 3.37%, return over drawdown 1.57%, the fitness threshold 0.02%",
+          "w": 606,
+          "h": 190
         },
         {
           "src": "assets/features/builder-setup.webp",
-          "alt": "Builder’s setup: the market, the trading rules, money management and what to search for",
-          "w": 1410,
-          "h": 485,
+          "alt": "Builder’s setup on a saved EURUSD hourly file: the menu with the market, trading rules and money management, MetaTrader 4 rules, and the market picker listing MetaTrader 5 markets",
+          "w": 1540,
+          "h": 588,
           "phone": {
             "src": "assets/features/builder-phone.webp",
-            "w": 505,
-            "h": 370
+            "w": 508,
+            "h": 386
           }
         }
       ]
@@ -62,13 +62,13 @@
         },
         {
           "src": "assets/features/stress-tests.webp",
-          "alt": "Builder’s stress tests: finer price data, Monte Carlo, leave-out, other markets, walk-forward optimization and matrix, settings sweep",
-          "w": 1450,
-          "h": 1000,
+          "alt": "Builder’s stress tests in three groups: finer price data, Monte Carlo trades manipulation and a leave-out test; other markets, switched on here, and a Monte Carlo retest; walk-forward optimization, a walk-forward matrix and a settings sweep",
+          "w": 1305,
+          "h": 655,
           "phone": {
             "src": "assets/features/stress-phone.webp",
-            "w": 680,
-            "h": 1000
+            "w": 470,
+            "h": 655
           }
         }
       ]
@@ -91,13 +91,13 @@
       "shots": [
         {
           "src": "assets/features/verdict.webp",
-          "alt": "A strategy verdict on 1,175 trades, 358 of them out of sample, with a 30-run Monte Carlo test: grade F, “Fails: don't trade it”, because it loses out of sample and the account goes below zero",
-          "w": 1698,
-          "h": 546,
+          "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, out of sample 2.85 on 69 trades with profit factor 1, and Monte Carlo: not run",
+          "w": 1344,
+          "h": 340,
           "phone": {
             "src": "assets/features/verdict-phone.webp",
-            "w": 1019,
-            "h": 546
+            "w": 800,
+            "h": 340
           }
         }
       ]
@@ -142,13 +142,13 @@
       "shots": [
         {
           "src": "assets/features/charts.webp",
-          "alt": "A BTC/USD hourly chart in Trader Cockpit with VWAP bands, a moving average and volume",
+          "alt": "An AAPL daily chart over six months with a VWAP price channel, a moving average and volume",
           "w": 1800,
-          "h": 1125,
+          "h": 1034,
           "phone": {
             "src": "assets/features/chart-phone.webp",
-            "w": 1170,
-            "h": 1030
+            "w": 520,
+            "h": 984
           }
         },
         {
@@ -170,15 +170,15 @@
         },
         {
           "src": "assets/features/watchlist.webp",
-          "alt": "A watchlist of crypto markets with last price and the day’s change beside the chart",
-          "w": 1120,
-          "h": 800
+          "alt": "The Markets watchlist beside a chart: indices, stocks and futures, each with its last daily close and the day’s change",
+          "w": 1000,
+          "h": 942
         },
         {
           "src": "assets/features/drawings-crop.webp",
-          "alt": "A trend line, a rectangle and a horizontal line drawn on a BTC/USD chart",
-          "w": 1800,
-          "h": 900
+          "alt": "A trend line, a rectangle and a dashed horizontal line drawn on an AAPL daily chart",
+          "w": 1500,
+          "h": 722
         },
         {
           "src": "assets/features/alerts-crop.webp",
@@ -223,9 +223,9 @@
         },
         {
           "src": "assets/features/tpo.webp",
-          "alt": "A BTC/USD chart with TPO market profiles and volume",
-          "w": 1510,
-          "h": 690
+          "alt": "TPO profiles on a 30-minute chart: a letter for each half hour, the value area lines and the point of control",
+          "w": 891,
+          "h": 722
         }
       ]
     },
@@ -505,30 +505,34 @@
     }
   ],
   "proofRun": {
-    "caption": "A 10-minute Builder search on a year of SOL/USD hourly bars: 13,389 strategies built and backtested, 34 kept, and the reasons the other 13,355 were dropped.",
-    "tried": "13,389",
-    "kept": "34",
-    "dropped": "13,355",
+    "caption": "A Builder search on six years of EURUSD hourly bars, stopped after 9 minutes 56 seconds: 6,535 strategies built and backtested, 46 passed the filters, and the reasons the other 6,489 were dropped.",
+    "tried": "6,535",
+    "kept": "46",
+    "dropped": "6,489",
     "reasons": [
       [
         "Profit factor at or below 1.3",
-        67.09
-      ],
-      [
-        "No trades",
-        18.73
+        80.78
       ],
       [
         "Failed the starting population’s filters",
-        8.63
+        8.31
       ],
       [
-        "Under one trade a month on average",
-        5.3
+        "No trades",
+        5.95
+      ],
+      [
+        "Half a trade a month or fewer on average",
+        3.37
       ],
       [
         "Return over drawdown at or below 4",
-        0.25
+        1.57
+      ],
+      [
+        "Fitness under the threshold",
+        0.02
       ]
     ]
   },
@@ -548,13 +552,13 @@
     {
       "label": "Results",
       "src": "assets/features/verdict.webp",
-      "alt": "A strategy verdict on 1,175 trades, 358 of them out of sample, with a 30-run Monte Carlo test: grade F, “Fails: don't trade it”, because it loses out of sample and the account goes below zero",
-      "w": 1698,
-      "h": 546,
+      "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, out of sample 2.85 on 69 trades with profit factor 1, and Monte Carlo: not run",
+      "w": 1344,
+      "h": 340,
       "phone": {
         "src": "assets/features/verdict-phone.webp",
-        "w": 1019,
-        "h": 546
+        "w": 800,
+        "h": 340
       }
     },
     {
