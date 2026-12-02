@@ -44,7 +44,7 @@
         "A library of ready-made validation workflows and strategy recipes, with search by market and timeframe.",
         "Robustness checks on your results: out-of-sample periods, other markets, higher and lower timeframes, slippage and Monte Carlo.",
         "Walk-forward windows, with a recompute when you change them.",
-        "Move a copy of a workflow to your saved market in one click. Each step keeps its own timeframe where the bars allow, and tells you when it can't.",
+        "Move a copy of a workflow to your saved market in one click: each step takes the market, its costs and its dates at the same place in the new range, keeps its own timeframe where the bars allow, and tells you when it can't. A step that also retests other markets can ask you to pick saved ones there, or turn that test off, before you start.",
         "Retest steps for other markets and extra held-back periods.",
         "Repeating workflows with no time limit. Run from this step empties only the lists it refills, so no strategy is counted twice."
       ],
@@ -134,7 +134,7 @@
         "Watchlists for any market: your own columns, grouping by exchange or kind of market, flags, notes, several lists, an alert on a whole list, and hotlists that rank a whole exchange. Right-click a row to add it to another list, and move with the arrow keys. Import, export or copy a list as text.",
         "Live stock prices in the watchlist with your Alpaca account connected: the last price and the day’s change.",
         "A ready-made Markets list of stocks, indices, forex pairs and futures. One click opens the daily chart with up to twenty years of history.",
-        "Alerts on price, values, indicator lines and drawings, with notices and sounds, and a log of what fired. Price and drawing alerts work on any live chart, US stocks and MetaTrader 5 markets included. A stock's alert watches only trades inside the trading session.",
+        "Alerts on price, values, indicator lines and drawings, with notices and sounds, and a log of what fired. Price and drawing alerts work on any live chart, US stocks and MetaTrader 5 markets included. A stock's alert watches only trades inside the trading session. Indicator alerts such as RSI also work on a live US stock's 1, 5, 15 and 30 minute charts, except indicators that use volume.",
         "Side panels that drag wider or fold away: a data window and an object tree for your drawings and indicators.",
         "Backtest this market: one button on a chart opens Builder on that market's saved bars. On a Coinbase or Kraken chart its fees are already set.",
         "Bar Replay, saved views, compare charts, and up to 16 charts at once on a paid plan, with the symbol, interval, crosshair, style and the bars in view linked across them."
@@ -203,7 +203,7 @@
         "On a live US stock's 1, 5, 15 and 30 minute charts, a trade counts as a buy at or above the ask and a sell at or below the bid. Most of the shares it shows have no side. They count in volume and the profile but not in delta, and the chart's key says so.",
         "TPO market profile, with letters, colours by time, volume, trades or delta, and trading hours.",
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
-        "Measured delta, cumulative delta, trade counts, volume tails and bar statistics.",
+        "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
         "An order book heatmap: resting bids and offers over time under the candles, from Kraken or Coinbase, with the largest walls named.",
         "Order book detail: large orders added and pulled, absorption and sweeps flagged, and a depth pane under the chart.",
         "A liquidation heatmap: real liquidation prints, and an estimate of the price levels where leveraged positions would be liquidated.",
@@ -252,7 +252,7 @@
         "Studies with purged cross-validation, the deflated Sharpe ratio and triple-barrier labels.",
         "Your chart indicators as features, or a strategy's own trades as the data.",
         "Held-out forecasts shown on the chart, and a route from a model to a Builder strategy and a Library validation.",
-        "Any model you name, such as ARIMA or EGARCH, or one you describe to Apollo: fitted on the earlier bars, checked on the later bars against a baseline, and explained in plain words.",
+        "Any model you name, such as ARIMA or EGARCH, or one you describe to Apollo: fitted on the earlier bars, checked on the later bars against a baseline, and explained in plain words. On a long market, Models use its latest 50,000 bars and say so.",
         "A sample study with clearly labelled made-up trades, so you can learn the page before using your own data."
       ]
     },
@@ -305,9 +305,9 @@
       "items": [
         "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes M2 to D5.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
-        "Forex, metals and index history downloaded inside the app, at no charge, with every timeframe built from it.",
+        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out, and after a download the app counts the weekdays in between that have no bars.",
         "Your own price files: CSV in common layouts and TradingView's chart export, checked row by row.",
-        "MetaTrader 5 from your own terminal: history, live charts, and your broker's own symbols in the symbol search.",
+        "MetaTrader 5 from your own terminal: history, live charts, and your broker's own symbols in the symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
         "Daily bars cut on the exchange's own trading day from a futures or forex file of shorter bars, with holiday sessions handled. Futures files are matched to the exact contract (micro, mini or standard) and show its point value.",
         "Saved history kept in your own data folder."
@@ -331,7 +331,7 @@
       "items": [
         "Our own order simulator, with commission, leverage and shorting. Orders fill at the live bid and ask on crypto charts with no broker account.",
         "US stocks at the live bid and ask while the market is open, with an Alpaca paper account connected. The ticket shows how old its price is and won't open a position on a stale one.",
-        "Forex pairs at your MetaTrader 5 terminal's live bid and ask. The ticket shows how many units a lot holds. While the price is not live, new orders switch off and Close, Flatten and Cancel stay on. A shut market says when its last price came, on the broker's clock.",
+        "Forex pairs at your MetaTrader 5 terminal's live bid and ask. The ticket shows how many units a lot holds. On a paper account it starts at the smallest size your broker takes, such as 0.01 lot, unless you set a size for that market. While the price is not live, new orders switch off and Close, Flatten and Cancel stay on. A shut market says when its last price came, on the broker's clock.",
         "Buy and sell on the chart, with order and position lines, take profit and stop loss, and a mark on the bar for each fill. Drag an entry line and exits set in ticks keep their distance and side.",
         "A price ladder beside the chart: click a price to place a limit or a stop, and buy or sell at market from the top.",
         "Right-click the chart or the price scale to buy or sell at that price.",
@@ -417,7 +417,7 @@
         "Watchlists, the Markets list, symbol search, and daily prices for stocks, indices, forex pairs and futures",
         "The Community: browse, save, add to your chart, like, follow and comment",
         "Your Journal",
-        "Your own price files and free history downloads",
+        "Your own price files, and free forex, metals and index history downloads that can leave days out",
         "Chart data and image exports",
         "Results and chart layouts you saved on a paid plan (read only)"
       ],
