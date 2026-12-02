@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "fb7057c673ff83b1c34fa890646553b3b363c94fe3fffddeaa30e369fbcdc583",
+  "home_sha256": "d369a527ce47bd0e3f8dff9c3db9ad2426341dd8d4b580a14a7c49e62b274ac3",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -216,9 +216,9 @@
     "pricing/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "75dcb26f3f6033b0802668d4aa788d9546a8fdcf39805eeda311c85a93dbe8e5",
-      "corrected_unwrapped_sha256": "a434b923c9287c8135f2e0d4a9ac7aaeb80d9a4efd49a26c65762f3972cff395",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Builder stock sentence and price age sentence say only what the app shows Paper trading and Backtest this market sentences say only what is proven Site text to the frozen app: workflow move, stock indicator alerts, cumulative delta on crypto, Models latest bars, free download days, MetaTrader 5 closed bars, paper start size Results: a strategy tested only on dates its build never used says so Site text: workflow move dates and the download's missing weekdays in plainer words Site text narrowed after a sentence-by-sentence check against the frozen app Three Features claims the frozen app does not back: sequential search, Python code, PDF attachments Site look fixes: header wraps on phones, plain lists for the unstyled blocks, sentence-case guide titles, picture widths, clip without browser controls, Community titles without credits Rest-of-site fact check of 2 December: corrected sentences Sentences narrowed after the separate read of 2 December Last frozen-app pictures: four live charts in one layout, BTC/USD and AAPL footprints, the AAPL RSI alert dialog Final look: workflow band names the Run tab, alert words match the dialog's line, Pricing loses a line about the page itself",
-      "after_sha256": "e009a69988ee93ab8fe71c104568fd7bdf9b59069ee35a37f6ecd5384874f7bb"
+      "corrected_unwrapped_sha256": "9230af5c9fc1775f4b634cf90f9435dfbd7ba31d35ca58480729af949a68ebdd",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Builder stock sentence and price age sentence say only what the app shows Paper trading and Backtest this market sentences say only what is proven Site text to the frozen app: workflow move, stock indicator alerts, cumulative delta on crypto, Models latest bars, free download days, MetaTrader 5 closed bars, paper start size Results: a strategy tested only on dates its build never used says so Site text: workflow move dates and the download's missing weekdays in plainer words Site text narrowed after a sentence-by-sentence check against the frozen app Three Features claims the frozen app does not back: sequential search, Python code, PDF attachments Site look fixes: header wraps on phones, plain lists for the unstyled blocks, sentence-case guide titles, picture widths, clip without browser controls, Community titles without credits Rest-of-site fact check of 2 December: corrected sentences Sentences narrowed after the separate read of 2 December Last frozen-app pictures: four live charts in one layout, BTC/USD and AAPL footprints, the AAPL RSI alert dialog Final look: workflow band names the Run tab, alert words match the dialog's line, Pricing loses a line about the page itself Phone pictures cut tighter so the app's words read at phone width; one steady height for the home stage; hero clip box lined up with the panel above",
+      "after_sha256": "e52a730ef0d79bbb84880dc3681f9f279dbce9e3496b7ddb94bde0b1ac22b27e"
     },
     "refund-policy.html": {
       "kind": "corrected_reading_shell",
@@ -352,7 +352,7 @@
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "199f2b3f92e01131e88d838f0531d6f44aaaec663ec39bcc30f427e70a446afa",
-    "features/index.html": "1920201de7c5a83acd69604d6d0c62f046bd042980f375ed3d43a84666a301b7",
+    "features/index.html": "f77ba474046477b2b0bdd224df9e861fa6f23b44f87828be1dc8c6bbf6c89cbf",
     "early-access.html": "70eb476a81a6b1800d7fff97e2e517915217c035b917e1b07ad9d63f2a263767",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "0883e219a4de4f54425ec5761f66b70924154505484c1a007cc949e0c53c6e21",
@@ -383,7 +383,7 @@
     "community/indicators/vaultfy-sentiment-apex/index.html": "57504bde60e46e5b573f0da6d39a6db0bb1208d3a9466f4a131901766753346a",
     "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": "a66b78c841759e91178f323d2a85028038a0b4965e1a0154e154412291a80b44",
     "community/indicators/volume-analysis-fixed-range/index.html": "bc6bb4b2a86773b4ba4f4f98819e9a1f164e7a507efc1173da90abdc60d31d37",
-    "assets/site.css": "0253dc50b178764aaf15e62aa43a537bdb5474f079fff43204e2d4fd8b645d2d",
+    "assets/site.css": "856e502d05fda3cd848cd48df4cf9972a49f1140999ad11c6b23a352a07ac0c1",
     "assets/replay-boundary-example.css": "09e1a823f7968719898c1923d36061e201038d0e786294d1055c7bf21dd11bd6",
     "assets/help-resolver.js": "2ac3d825bec3e26b1fbaa922830f69700706308bac4f499d3d1274a613df7cc2",
     "assets/features/charts.webp": "bb4cfb17eafd4be2acb044d523063806bee31b18023247709f46aeb06fe856d1",
@@ -391,9 +391,9 @@
     "assets/features/stress-tests.webp": "3bbe4cc7ac944eca567ab63903bd4840e757f1e20f44ef9f2f79ae57a19a36d5",
     "assets/features/stress-phone.webp": "a616d54db8583a35f2686a4132a02a1dfdfa4392c2c32861e350b6e8715dcc84",
     "assets/features/workflow-steps.webp": "7eeb0355cf394ea5a8ca5c4275e0d27b97accceb83aecd3d03df556b1042a342",
-    "assets/features/workflow-phone.webp": "913f1c2d27d69b7cfa5ee3fe3633e4df16d2d6f8b50bd9347e7ef105c156aa27",
+    "assets/features/workflow-phone.webp": "0019f61858e6d4548475bd6086e68bb92a348422d632ca0fc659b5d17cfc81a5",
     "assets/features/verdict.webp": "650ad913400aeb04b1f7af8ac2c373f3ec98e8818b46abc32da0dcbccb406ce2",
-    "assets/features/verdict-phone.webp": "cf10cbbe8bcfb2f62eb3c2fd7f67a21bc1e9fc179afca8026642e868a754e8cd",
+    "assets/features/verdict-phone.webp": "6fc72a52cd432ae5c1707645a0ab1a570dc7a06ed121a2f94d47d791e8544652",
     "assets/features/pine-editor.webp": "ab61cfcce67751d8ad492e8c7eea324b0f43444b848ccf881bfd7d6e727718e2",
     "assets/features/watchlist.webp": "9b0921ade2af337f623f42421389628ccf4e604113ab08a92a4f6f46af5c14b9",
     "community/img/063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413.png": "50c6055a7dc22b2297462b8e3adc29a9c70df3331dc44e0b157ed0938676efc1",
@@ -406,13 +406,13 @@
     "assets/features/journal-crop.webp": "61ad9fc94e1472c16d504a8f9701f7d07d3edb725f25b816dfb65b5a11f180ad",
     "assets/features/paper-crop.webp": "6f07f86aac9121cf6d5674f5bf0789be9e9e94ba846fc53a893d26853fc503dd",
     "assets/features/footprint-crop.webp": "4090fb6ec90d76682b876334b12a9d57033a2f881a65c022913d2c875de857dd",
-    "assets/features/chart-phone.webp": "9ad0a1653944750933d5a470a13bd0573c589952ab947589fef11b0c64628fdc",
-    "assets/features/multi-phone.webp": "aa7cff0202421d925a68521870b9f1fa661ee4eeb01c65e26206751dd14a3a7e",
+    "assets/features/chart-phone.webp": "3b4e4e0e034eceb60225010cd0ea1053b9c54f573f6feba5db413c0494c5f7c1",
+    "assets/features/multi-phone.webp": "ad5ac4117a7e3d859073828cabb3ce0c703a03d4e7f90d5ed509f484cd469905",
     "assets/features/indicators-crop.webp": "784af117395ca0db5834d3b4c2798c0456a9b744111ac9ad848db9d789e08ab6",
     "assets/features/alerts-crop.webp": "087eca9947ba7e3d4b5b60580447d15357c0f113e1f7c7beee7d598aaffd3c5c",
     "assets/features/drawings-crop.webp": "8e2597efae6f52623e757ae670124fb1ac352731036455629a77a756e915b193",
     "assets/features/builder-setup.webp": "20b3481322ee74c5b4908b61a472db2768fb993471d133dbdd29bf33dee66109",
-    "assets/features/builder-phone.webp": "4d21e8b79af1a6152979d1fba7f0c31fee43c43c70fa3b4036a31c7ef9d20209",
+    "assets/features/builder-phone.webp": "f4fda6722426e8640cf9f24de81859fa830dd3101b3b2052ed4b5da2964d8972",
     "assets/features/run-reasons.webp": "562fe2e7c438edc9c53b00e6b9e16d0cb8aa68484c8573d1d0eca22f360442af",
     "assets/features/builder-search.mp4": "ca41da6586d3be4fd2a2c8131d47067bdb74c6d4ca61e23f4e9ba26295451408",
     "assets/features/builder-search-poster.webp": "489bbab7b3df062f164571ef3c91fc106c03d9986d1d3be7481bfa5b95304544",
@@ -438,8 +438,9 @@
     "how-to/walk-forward-test-a-strategy.html": "37f8d57735749f13b8dd00c4079b02e8667eb949e956c2f925a5eef8b8d1dcb4",
     "assets/features/paper-tile.webp": "1333e8152bb65f816b899c4752b9313da754c466e18c8c9796e98eaf14fb94ed",
     "assets/features/watchlist-tile.webp": "00acd89245ee2e935336175131969f6dc8acf64d4ff731137e96e3b8badce6a7",
-    "assets/features/footprint-phone.webp": "a4247f7af26dd90a96f3c2f7bc1dcd08f2e03ff74cbe39d71507ed4cfdf917e0",
-    "assets/features/footprint-tile.webp": "0ef6cac6a9b0476d39defb34993a986c8543b63af17053514638cf7900f49e02"
+    "assets/features/footprint-phone.webp": "95c10a8ba2519af8d1425f317391075cd948121ada701c162c988ed42b15c2c8",
+    "assets/features/footprint-tile.webp": "0ef6cac6a9b0476d39defb34993a986c8543b63af17053514638cf7900f49e02",
+    "assets/features/tpo-phone.webp": "4fabaec2e00fcdbe8c917358bc3c542c40d00781643fd6106d86d645bafd1ac8"
   },
   "removed_files": [
     "assets/faq-status.mjs",

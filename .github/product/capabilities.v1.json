@@ -29,9 +29,9 @@
           "h": 588,
           "phone": {
             "src": "assets/features/builder-phone.webp",
-            "alt": "Builder’s setup on a saved EURUSD hourly file: the menu with the market, trading rules and money management, beside the market and dates",
-            "w": 508,
-            "h": 386
+            "alt": "Builder’s setup menu on a saved EURUSD hourly file: market data, trading rules, money management, what to search for, rule parts, partial exits, the search, scoring and filters, stress tests with 1 of 8 on, strategy lists and notes",
+            "w": 223,
+            "h": 604
           }
         }
       ]
@@ -58,9 +58,9 @@
           "h": 354,
           "phone": {
             "src": "assets/features/workflow-phone.webp",
-            "alt": "Six of the 16 step cards, steps 1 to 3 and 9 to 11: Build strategies ran twice and Future OOS once, Past OOS dropped the one strategy that reached it, and the Monte Carlo steps below had nothing to test or were switched off.",
-            "w": 530,
-            "h": 300
+            "alt": "Four of the 16 step cards, steps 2, 3, 10 and 11: Future OOS ran once, Past OOS ran once and dropped the one strategy that reached it, and MC Random History and MC Slippage and Spread below them are switched off, with 0 passes.",
+            "w": 334,
+            "h": 274
           }
         },
         {
@@ -99,9 +99,9 @@
           "h": 340,
           "phone": {
             "src": "assets/features/verdict-phone.webp",
-            "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, and out of sample 2.85 on 69 trades with profit factor 1",
-            "w": 800,
-            "h": 340
+            "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on all 249 trades, “Strong on the checks it has data for”, graded on edge 100, robustness 100, risk 88 and sample size 100",
+            "w": 512,
+            "h": 98
           }
         }
       ]
@@ -151,7 +151,7 @@
           "h": 1034,
           "phone": {
             "src": "assets/features/chart-phone.webp",
-            "w": 520,
+            "w": 497,
             "h": 984
           }
         },
@@ -162,9 +162,9 @@
           "h": 1034,
           "phone": {
             "src": "assets/features/multi-phone.webp",
-            "alt": "Two of the four charts in the layout: AAPL on 1-minute bars and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
-            "w": 727,
-            "h": 984
+            "alt": "AAPL on 1-minute bars, one of the four charts in the layout: its legend shows open 350.41, high 350.46, low 350.12 and close 350.12, down 0.28 (0.08%), and a dotted line marks the latest price",
+            "w": 412,
+            "h": 491
           }
         },
         {
@@ -228,8 +228,8 @@
           "h": 605,
           "phone": {
             "src": "assets/features/footprint-phone.webp",
-            "alt": "The latest four bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
-            "w": 481,
+            "alt": "The latest three bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
+            "w": 388,
             "h": 232
           }
         },
@@ -249,7 +249,13 @@
           "src": "assets/features/tpo.webp",
           "alt": "TPO profiles on a 30-minute chart: a letter for each half hour, the value area lines and the point of control",
           "w": 891,
-          "h": 722
+          "h": 722,
+          "phone": {
+            "src": "assets/features/tpo-phone.webp",
+            "alt": "One TPO profile on a 30-minute chart: a letter for each half hour, the value area lines and the point of control, beside the price scale",
+            "w": 373,
+            "h": 200
+          }
         }
       ]
     },
@@ -575,9 +581,9 @@
       "h": 1034,
       "phone": {
         "src": "assets/features/multi-phone.webp",
-        "alt": "Two of the four charts in the layout: AAPL on 1-minute bars and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
-        "w": 727,
-        "h": 984
+        "alt": "AAPL on 1-minute bars, one of the four charts in the layout: its legend shows open 350.41, high 350.46, low 350.12 and close 350.12, down 0.28 (0.08%), and a dotted line marks the latest price",
+        "w": 412,
+        "h": 491
       }
     },
     {
@@ -588,9 +594,9 @@
       "h": 340,
       "phone": {
         "src": "assets/features/verdict-phone.webp",
-        "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, and out of sample 2.85 on 69 trades with profit factor 1",
-        "w": 800,
-        "h": 340
+        "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on all 249 trades, “Strong on the checks it has data for”, graded on edge 100, robustness 100, risk 88 and sample size 100",
+        "w": 512,
+        "h": 98
       }
     },
     {
@@ -598,7 +604,13 @@
       "src": "assets/features/paper-crop.webp",
       "alt": "The paper order ticket on EURUSD with the built-in Paper Trading account: bid 1.08558 and ask 1.08561 on one line, live from MetaTrader 5, a quantity of 0.01 lots at 100,000 units per lot, and market, limit, stop and stop limit orders",
       "w": 326,
-      "h": 790
+      "h": 790,
+      "phone": {
+        "src": "assets/features/paper-tile.webp",
+        "alt": "The paper order ticket on EURUSD with the built-in Paper Trading account: bid 1.08558 and ask 1.08561, live from MetaTrader 5, with sell and buy at those prices",
+        "w": 326,
+        "h": 290
+      }
     },
     {
       "label": "Order flow",
@@ -608,8 +620,8 @@
       "h": 605,
       "phone": {
         "src": "assets/features/footprint-phone.webp",
-        "alt": "The latest four bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
-        "w": 481,
+        "alt": "The latest three bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
+        "w": 388,
         "h": 232
       }
     }
