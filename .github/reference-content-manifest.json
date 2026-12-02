@@ -55,9 +55,9 @@
     "how-to/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "4cb4f858ae50b24a50fde6dc09514cd3490150f2486315e783156256d4930c1c",
-      "after_sha256": "002bb9e6351cd75b2411e63f1d0a7fa95c329beb1ee965cd2178479e553c574f",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Ten more how-to guides for doing a job in the app, with their search, sitemap and registry rows; How-Tos lists every guide by task and Learn links three (19 Nov 2026).",
-      "corrected_unwrapped_sha256": "aeb2c4cd6e2350e62eacffe2e524136c0019338d0833b45a67306a34477ecdb7"
+      "after_sha256": "fdb18830ef2686b4895cf1af9a053e0788ba937d1fa5ace6132241744ca7fc71",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Ten more how-to guides for doing a job in the app, with their search, sitemap and registry rows; How-Tos lists every guide by task and Learn links three (19 Nov 2026). How-to fact check 2 Dec: line fixes from the frozen app",
+      "corrected_unwrapped_sha256": "6907d12d9567378af39bdaf47b2c1f66e394b28e727040512f44c288d35c555f"
     },
     "how-to/read-chart-evidence.html": {
       "kind": "corrected_reading_shell",
@@ -337,8 +337,8 @@
     },
     "search-index.v1.json": {
       "before_sha256": "325cca6c385630d0fed97771188df697ad75abef53b530d18a244b0ab5ad8d6a",
-      "after_sha256": "f007e44d92838ed3acd15e684d3c579e173968c6ba9e41157a6c449d88abd89d",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Ten how-to guides for doing a job in the app Ten more how-to guides for doing a job in the app, with their search, sitemap and registry rows; How-Tos lists every guide by task and Learn links three (19 Nov 2026)."
+      "after_sha256": "43f7c7fd00df55ec93be35273bcc563bfc8127383355d190699843a6c82bd0bc",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Ten how-to guides for doing a job in the app Ten more how-to guides for doing a job in the app, with their search, sitemap and registry rows; How-Tos lists every guide by task and Learn links three (19 Nov 2026). How-to fact check 2 Dec: line fixes from the frozen app"
     },
     "sitemap.xml": {
       "before_sha256": "215884f91bd39f79113c7fa0171bd6c4de332562669700a2ea63f3b32797b6b7",
@@ -364,7 +364,7 @@
     "assets/reference-site/research.webp": "dfad20ac17930a740125d2da201ffeba94af7fdfc1534466b35b3944699c8af6",
     "assets/social/tradercockpit-card.png": "5ccca02cf0967e8a75642351c59a539f979555b6a69401e3ed2a92ed33f84da9",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
-    "llms.txt": "6e36c73fed8f7b9879df121ce09a463fde38ab9b398b46cac532b6370cc0dbc7",
+    "llms.txt": "fbc0df86def00bd1c3ed71f4a73e4c4a2a57716da219101eb6c10e1b3bacc735",
     "features/index.html": "bb2bbb1d22a4474fde84dd1f759b85e5a6a73776b0aac0a3a343fc7a474708d5",
     "early-access.html": "6a98fbbb322340cfa1af0ddddcc3bd392b52602934cfcb4f82828ac4d134d14e",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
@@ -419,15 +419,15 @@
     "how-to/paper-trade-crypto.html": "4c22bea41265c52b21837087cda34b4922d7679fc2de73a2e4d533153f4cb8c5",
     "how-to/import-price-data-from-csv.html": "73e4c134da943c4f2fd7f5acbecaf6946f8bd035662924f9542a37887a347b4b",
     "how-to/turn-a-trading-idea-into-a-strategy.html": "1af9e73d8caecc458f667f4119226bad4bfb0577d5d3dcd75acabd3af40597ba",
-    "how-to/practise-trading-with-bar-replay.html": "eec05f175a29e88be7d4d91bd21546f559b0867411b0073a6a3d6f52f296a35c",
-    "how-to/volume-profile-vs-tpo-market-profile.html": "fc47e5764ac0fa61b88988398996f6f6a88151483034f712b036159689c735a7",
-    "how-to/add-open-source-pine-indicators-to-a-chart.html": "87797fc5fb94b86b1a9586f9c45b4cd22fd002fbb898c357487ff02cd6fbe502",
+    "how-to/practise-trading-with-bar-replay.html": "a06147de627844392b75e3501c65f7e5985829a44f8ef9ea8a38f822871506a1",
+    "how-to/volume-profile-vs-tpo-market-profile.html": "139d2e02ea74c1844d4b9b3f961330e49fb125ae37aa545363c51f6244ef5b2c",
+    "how-to/add-open-source-pine-indicators-to-a-chart.html": "23c60019a0f926e26833cf4993f1ac31178c4f07aa844c1c3018cedc50dbfc30",
     "how-to/download-free-crypto-historical-data.html": "7896e807bde965c830f48fbad1d05127f61c33994a5d0e679d4fe73f7e2b2b0a",
     "how-to/read-an-order-book-heatmap.html": "bd0d8f6bfe80d08d5fafdc0ca2d91c806b3486fd437187fc795ac3c599e64e66",
-    "how-to/cumulative-volume-delta-explained.html": "ee822d354ad6f195a2d7f6c11e97fdca16f076d83f8cc3429cffaac550d7f034",
+    "how-to/cumulative-volume-delta-explained.html": "eb220d8a725d349534360cb9f1c4070850cb953951dd63ba71cf125804253aa3",
     "how-to/build-a-portfolio-of-trading-strategies.html": "95d780ba62ac25a1d39befba0751b0012ed365ad9c7de53e76c700e6218651a2",
-    "how-to/keep-a-trading-journal.html": "a6be50f4452d65c50dc9179c2b399981872769c94693cdc7bda993c2f4dea549",
-    "how-to/genetic-algorithm-strategy-search.html": "f0db349d47f755199f414d56c7ea4f5c5980cbe48225cee25c45c902c865093b",
+    "how-to/keep-a-trading-journal.html": "338bc8419b8ee3ac03b0e100d1a9ebb4420c5fcd2ec84bf30ffe6ecda5345d87",
+    "how-to/genetic-algorithm-strategy-search.html": "56c22a244dc788ea4a180e01a575421b53e0ffe766fc054cd6f80d5eb8d9d9a8",
     "how-to/set-commission-spread-and-slippage.html": "6ad2c89554a3521c1ff673c6431cb41da8e54a0ebad383790c1850014a6f5df8"
   }
 }
