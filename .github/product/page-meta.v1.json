@@ -229,7 +229,7 @@
   "description": "Draws 2 lines on the price chart with the space between them shaded. Lines: Upper Band, Lower Band."
  },
  "community/indicators/supertrend-macd-ema/index.html": {
-  "description": "Draws 2 trend lines with shading, Buy and Sell labels and coloured candles on the price chart. Lines: Up Trend Line, Down Trend Line."
+  "description": "Draws 2 trend lines with shading, labels where the trend is confirmed and coloured candles on the price chart. Lines: Up Trend Line, Down Trend Line."
  },
  "community/indicators/swing-high-low-detection/index.html": {
   "description": "Draws 2 lines on the price chart at the most recent swing high and swing low. Lines: Swing High, Swing Low."
@@ -244,7 +244,7 @@
   "description": "Draws 4 lines on the price chart: a trend line through two highs and one through two lows, each with a dotted copy set a fixed distance away."
  },
  "community/indicators/vaultfy-sentiment-apex/index.html": {
-  "description": "Draws 2 lines and levels in its own pane under the chart: an RSI from a timeframe you choose, rescaled to 0 to 100, and a line that moves opposite to it."
+  "description": "Draws 2 lines, a middle level and shaded zones near 0 and 100 in its own pane under the chart: a rescaled RSI from a timeframe you choose, and its mirror."
  },
  "community/indicators/volume-analysis-fixed-range/index.html": {
   "description": "Draws a label and an arrow on the price chart comparing up and down volume over a lookback you set, estimated from each candle’s shape."
