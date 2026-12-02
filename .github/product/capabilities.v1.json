@@ -6,7 +6,7 @@
       "title": "Strategy Builder",
       "lead": "Search thousands of rule combinations on the market you pick, with the costs and rules you set.",
       "items": [
-        "Genetic, random or sequential search over the rule space, with progress you can watch as it runs.",
+        "Genetic or random search over the rule space, with progress you can watch as it runs.",
         "Rule parts for conditions and price levels, built on the app's own indicator math.",
         "Your own trading rules, costs and money management on each step, with a reset to default for any part.",
         "Strategy templates and build recipes to start from, with a template's rules shown in plain lines before you use it.",
@@ -85,7 +85,7 @@
         "Prop-firm challenge and funded-phase simulators, with rules and payouts per symbol.",
         "Compare two runs side by side, and analysis tools for drawdown, edge decay and news impact.",
         "Show a strategy on its chart, with where each entry and exit rule was true and why it traded or didn't.",
-        "The strategy written as code in EasyLanguage, MetaTrader, Pine or Python.",
+        "The strategy written as code in EasyLanguage, MetaTrader or Pine.",
         "Tick strategies and send them to a retest: on other markets, on extra held-back periods, or only the ones you selected."
       ],
       "shots": [
@@ -239,7 +239,7 @@
         "It recommends a validation workflow for your market and timeframe, and reads your strategy's results with you: the same figures and trades you see.",
         "It proposes one chart change at a time, shown as a card you apply yourself.",
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
-        "Attach a trade log, a PDF or a chart picture. Your chats are saved and can be exported.",
+        "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
         "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan."
       ]

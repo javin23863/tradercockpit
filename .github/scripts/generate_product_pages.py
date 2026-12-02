@@ -143,7 +143,7 @@ HOME_BANDS=[
     ('Search without code','Pick a market and set your costs. Builder builds and backtests thousands of strategies on your own PC, keeps the ones that pass your rules, and shows why the rest were dropped.','builder','assets/features/run-reasons.webp','split'),
     ('Break it before you trade it','Ready-made workflows run out-of-sample periods, other markets, slippage, Monte Carlo and walk-forward on their own. You see why each strategy dropped out.','workflows','assets/features/workflow-steps.webp','wide'),
     ('A straight verdict','Every strategy gets one grade and the reasons behind it. A backtest can look strong and still fail out of sample or under Monte Carlo, and the verdict says so.','results','assets/features/verdict.webp','wide'),
-    ('Take it with you','Your own Pine scripts run on the chart. Strategies go out the other way: retest on TradingView’s bar-close timing and export as Pine, or take the rules as MetaTrader, EasyLanguage or Python code.','exports','assets/features/pine-editor.webp','split'),
+    ('Take it with you','Your own Pine scripts run on the chart. Strategies go out the other way: retest on TradingView’s bar-close timing and export as Pine, or take the rules as MetaTrader or EasyLanguage code.','exports','assets/features/pine-editor.webp','split'),
 ]
 HOME_TRIO=[
     ('order-flow','assets/features/footprint-crop.webp','Order flow','Footprint on crypto and live US stock charts. TPO and volume profiles and an order book heatmap on crypto.'),
@@ -202,7 +202,7 @@ def faq_main(data):
      ('Does it run on Mac?','No. Trader Cockpit is a Windows app.',None,None),
      ('Where is my data kept?',' '.join(by['save']['items'])+' '+by['save']['lead'],None,None),
      ('What is Apollo and what are credits?',f'Apollo is the assistant inside the app. Describe an idea in plain words and it turns it into a strategy you can test, and you confirm every change. Apollo runs on Apollo credits. Each paid plan includes them every month, from {paid[0]["credits"]:,} on {paid[0]["name"]} to {paid[-1]["credits"]:,} on {paid[-1]["name"]}, and a credit pack adds more ('+', '.join(f'{price_text(p["priceCents"])} buys {p["credits"]:,} credits' for p in data['creditPacks'])+').','../features/#apollo','Apollo assistant'),
-     ('Can I take a strategy to another platform?','Yes. Retest a strategy on TradingView’s bar-close timing and export it as Pine. Anything that can’t match is refused, with the reason. Results also writes the strategy as EasyLanguage, MetaTrader or Python code, and trades export as CSV or Excel.','../features/#exports','Exports'),
+     ('Can I take a strategy to another platform?','Yes. Retest a strategy on TradingView’s bar-close timing and export it as Pine. Anything that can’t match is refused, with the reason. Results also writes the strategy as EasyLanguage or MetaTrader code, and trades export as CSV or Excel.','../features/#exports','Exports'),
      ('Is a backtest a promise of profit?','No. Trader Cockpit is research software and does not give financial advice. No backtest or simulation predicts future results. The guides explain what each test can and cannot tell you.','../learn/','Read the guides'),
     ]
     href,label=cta('../')
