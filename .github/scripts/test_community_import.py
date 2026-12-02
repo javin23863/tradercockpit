@@ -55,4 +55,28 @@ class ImportTests(unittest.TestCase):
         g.import_items('https://accounts.example.com/v1/community/items')
         self.assertEqual([r['id'] for r in self.items()],[A])
 
+    def test_picture_size_from_png_or_jpeg_header(self):
+        (g.COMMUNITY/'a.png').write_bytes(b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'+(640).to_bytes(4,'big')+(360).to_bytes(4,'big'))
+        (g.COMMUNITY/'b.jpg').write_bytes(b'\xff\xd8\xff\xe0\x00\x04ab\xff\xc0\x00\x11\x08'+(200).to_bytes(2,'big')+(300).to_bytes(2,'big'))
+        (g.COMMUNITY/'c.png').write_bytes(b'png')
+        self.assertEqual([g.size(n) for n in ('a.png','b.jpg','c.png')],[' width="640" height="360"',' width="300" height="200"',''])
+
+    def test_shown_titles_lose_credits(self):
+        self.assertEqual(g.shown('John F. Ehlers - Zero Mean Roofing Filter'),'Zero Mean Roofing Filter')
+        self.assertEqual(g.shown('Colored ADX & DI Crossings w/ Options - Llipe'),'Colored ADX & DI Crossings with Options')
+        for keep in ('trend-line and res-line','SMA 50 / 100 / 150 / 200 / SSMA 360','Detrended CVD (Z-Score Oscillator)'):self.assertEqual(g.shown(keep),keep)
+
+class IndicatorPageTests(unittest.TestCase):
+    def test_each_indicator_page_has_its_own_search_line(self):
+        """page-meta.v1.json gives every indicator page its own description; a new one without a row fails here."""
+        authors={i['_rel']:i['author'] for i in g.with_paths(g.load())}
+        seen=set()
+        for rel,html in g.build().items():
+            if not rel.startswith('community/indicators/'):continue
+            title=g.re.search(r'<title>(.*?)</title>',html)[1];desc=g.re.search(r'<meta name="description" content="([^"]*)"',html)[1]
+            self.assertLessEqual(len(title),60,rel);self.assertTrue(70<=len(desc)<=155 and desc.endswith('.'),rel)
+            self.assertNotIn(desc,seen,rel);seen.add(desc)
+            for who in authors[rel].values():self.assertNotIn(who.lower(),desc.lower(),rel)
+        self.assertEqual(len(seen),len([r for r in authors if r.startswith('community/indicators/')]))
+
 if __name__=='__main__':unittest.main(verbosity=2)

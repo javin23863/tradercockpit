@@ -79,10 +79,12 @@ def main() -> int:
         if parser.canonical:
             if not parser.canonical.startswith(BASE):
                 problems.append(f"canonical outside public site: {page.relative_to(REPO)}")
-            previous = canonical_seen.get(parser.canonical)
-            if previous and previous != page:
-                problems.append(f"duplicate canonical: {parser.canonical}")
-            canonical_seen[parser.canonical] = page
+            # A moved page's stub names its new address as canonical, so it shares that URL by design.
+            if 'http-equiv="refresh"' not in page.read_text(encoding="utf-8"):
+                previous = canonical_seen.get(parser.canonical)
+                if previous and previous != page:
+                    problems.append(f"duplicate canonical: {parser.canonical}")
+                canonical_seen[parser.canonical] = page
         for attrs in parser.scripts:
             src = attrs.get("src") or ""
             if src and is_external(src):

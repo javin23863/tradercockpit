@@ -9,95 +9,175 @@
   "dates": {
     "default": {
       "published": "2026-09-10",
-      "modified": "2026-10-05"
+      "modified": "2026-12-02"
     },
     "docs/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "examples/replay-boundary.html": {
       "published": "2026-09-11",
-      "modified": "2026-10-05"
+      "modified": "2026-12-02"
+    },
+    "how-to/add-open-source-pine-indicators-to-a-chart.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/backtest-a-strategy-without-code.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/backtest-pine-script-on-your-own-data.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/build-a-portfolio-of-trading-strategies.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/cumulative-volume-delta-explained.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/download-free-crypto-historical-data.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/export-a-strategy-to-pine-script.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/genetic-algorithm-strategy-search.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/import-price-data-from-csv.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
     },
     "how-to/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
+    },
+    "how-to/keep-a-trading-journal.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/paper-trade-crypto.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/practise-trading-with-bar-replay.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/read-a-footprint-chart.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/read-an-order-book-heatmap.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
     },
     "how-to/read-chart-evidence.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "how-to/read-result-metrics.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "how-to/read-staged-validation.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
+    },
+    "how-to/robustness-test-a-trading-strategy.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/set-commission-spread-and-slippage.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/test-a-strategy-against-prop-firm-rules.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/turn-a-trading-idea-into-a-strategy.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/volume-profile-vs-tpo-market-profile.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "how-to/walk-forward-test-a-strategy.html": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
     },
     "index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "learn/concepts/monte-carlo.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "learn/concepts/out-of-sample.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "learn/glossary.html": {
       "published": "2026-09-11",
-      "modified": "2026-10-05"
+      "modified": "2026-12-02"
     },
     "learn/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "learn/start-here.html": {
       "published": "2026-09-11",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "methods/chart-evidence.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "methods/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "methods/result-metrics.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "methods/validation-foundations.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "pricing/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "strategy-claim-audit-checklist.html": {
       "published": "2026-07-21",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "support/faq.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "trust/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "trust/privacy.html": {
       "published": "2026-09-10",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     },
     "trust/terms.html": {
       "published": "2026-10-12",
-      "modified": "2026-10-12"
+      "modified": "2026-12-02"
     }
   }
 }

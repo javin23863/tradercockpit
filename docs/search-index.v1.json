@@ -3,38 +3,11 @@
   "generated": "2026-10-08",
   "entries": [
     {
-      "id": "research-lab",
-      "title": "Research Lab",
-      "path": "research-lab.html",
-      "kind": "lab",
-      "summary": "Interactive synthetic visualizations for quantitative research concepts.",
-      "terms": [
-        "visual atlas",
-        "synthetic",
-        "quantitative research",
-        "uncertainty"
-      ]
-    },
-    {
-      "id": "research.strategy-universe",
-      "title": "Strategy Universe",
-      "path": "research-lab.html#strategy-universe",
-      "kind": "concept",
-      "summary": "A spatial synthetic candidate field that makes several analytical dimensions visible at once.",
-      "terms": [
-        "candidate population",
-        "dispersion",
-        "drawdown",
-        "out-of-sample",
-        "3d"
-      ]
-    },
-    {
       "id": "research.monte-carlo",
       "title": "Monte Carlo Simulation for Trading Strategies: Uses and Limitations",
       "path": "learn/concepts/monte-carlo.html",
       "kind": "concept",
-      "summary": "Monte Carlo synthetic path distributions that illustrate sequence uncertainty rather than a single outcome.",
+      "summary": "Learn what Monte Carlo trade reshuffling and resampling can test, how to interpret simulated drawdowns, and why simulation does not prove a trading edge.",
       "terms": [
         "monte carlo",
         "bootstrap",
@@ -49,7 +22,7 @@
       "title": "In-Sample vs Out-of-Sample Backtesting: Avoiding Data Leakage",
       "path": "learn/concepts/out-of-sample.html",
       "kind": "concept",
-      "summary": "Why evaluation data should be separated from development and selection decisions.",
+      "summary": "Learn how in-sample and out-of-sample backtesting differ, when a holdout becomes part of selection, and how to recognize data leakage.",
       "terms": [
         "holdout",
         "information boundary",
@@ -62,10 +35,10 @@
     },
     {
       "id": "research.walk-forward",
-      "title": "Walk-forward analysis",
+      "title": "Walk-forward analysis for trading strategies",
       "path": "learn/concepts/walk-forward.html",
       "kind": "concept",
-      "summary": "Time-aware repeated training and evaluation windows.",
+      "summary": "Walk-forward analysis re-fits a strategy on one window and tests it on the next, again and again. What it shows, and what it can't.",
       "terms": [
         "anchored window",
         "fold",
@@ -79,10 +52,10 @@
     },
     {
       "id": "research.parameter-robustness",
-      "title": "Parameter robustness",
+      "title": "Parameter robustness: how sensitive is a strategy?",
       "path": "learn/concepts/parameter-robustness.html",
       "kind": "concept",
-      "summary": "Inspect whether behavior persists across a parameter neighborhood rather than a single point.",
+      "summary": "A strategy that only works at one exact setting is fragile. How to read a parameter map and tell a plateau from a spike.",
       "terms": [
         "surface",
         "plateau",
@@ -92,10 +65,10 @@
     },
     {
       "id": "research.drawdown",
-      "title": "Drawdown",
+      "title": "Drawdown in trading: depth, duration and recovery",
       "path": "learn/concepts/drawdown.html",
       "kind": "concept",
-      "summary": "Path-dependent decline from a prior peak, including depth, duration, and recovery context.",
+      "summary": "Drawdown is the fall from an equity peak. How to read its depth, how long it lasted and how long recovery took.",
       "terms": [
         "drawdown valley",
         "peak to trough",
@@ -108,10 +81,10 @@
     },
     {
       "id": "research.correlation",
-      "title": "Correlation and diversification",
+      "title": "Correlation and diversification across strategies",
       "path": "learn/concepts/correlation-diversification.html",
       "kind": "concept",
-      "summary": "Co-movement, clustering, dependence, and why historical correlation is conditional.",
+      "summary": "Ten strategies that lose together are one strategy. How to read correlation across strategies before you combine them.",
       "terms": [
         "network",
         "diversification",
@@ -121,10 +94,10 @@
     },
     {
       "id": "research.selection-bias",
-      "title": "Selection bias and multiple testing",
+      "title": "Selection bias and multiple testing in backtests",
       "path": "learn/concepts/selection-bias.html",
       "kind": "concept",
-      "summary": "Why searching many candidates changes how the selected result should be interpreted.",
+      "summary": "Test enough strategies and one will look great by luck. Why the best of a large search needs a harder test.",
       "terms": [
         "best of many",
         "candidate family",
@@ -164,10 +137,10 @@
     },
     {
       "id": "learn",
-      "title": "Learn",
+      "title": "Learn to test a strategy honestly.",
       "path": "learn/",
       "kind": "learning",
-      "summary": "Structured paths connecting concepts, methods, workflows, and reference material.",
+      "summary": "Free guides to what a backtest can and cannot tell you: out-of-sample testing, Monte Carlo, walk-forward, drawdown and selection bias.",
       "terms": [
         "academy",
         "curriculum",
@@ -177,10 +150,10 @@
     },
     {
       "id": "how-to",
-      "title": "How-Tos and Academy",
+      "title": "How-to guides",
       "path": "how-to/",
       "kind": "how-to",
-      "summary": "Task-focused lessons with written steps, troubleshooting, concepts, and optional video.",
+      "summary": "Step-by-step guides to building, backtesting and stress-testing a strategy in Trader Cockpit, and to reading the result.",
       "terms": [
         "tutorial",
         "video",
@@ -194,7 +167,7 @@
       "title": "Documentation",
       "path": "docs/",
       "kind": "reference",
-      "summary": "The public entry point for exact product reference and contextual help.",
+      "summary": "Where to find each answer: guides, methods, how-tos, examples and help for the Windows app.",
       "terms": [
         "docs",
         "reference",
@@ -218,10 +191,10 @@
     },
     {
       "id": "methods",
-      "title": "Research Methods",
+      "title": "Methods: what each test can and cannot tell you",
       "path": "methods/",
       "kind": "method",
-      "summary": "Plain-language explanations of quantitative research assumptions, limitations, and interpretation.",
+      "summary": "What each test assumes and where it stops: Monte Carlo, validation stages, result metrics and chart evidence, in plain language.",
       "terms": [
         "methodology",
         "math",
@@ -231,10 +204,10 @@
     },
     {
       "id": "examples",
-      "title": "Research Examples",
+      "title": "Worked examples",
       "path": "examples/",
       "kind": "example",
-      "summary": "Public-safe end-to-end research stories using synthetic or explicitly publishable evidence.",
+      "summary": "Worked examples that follow one research question from the first result to its limits.",
       "terms": [
         "case study",
         "example",
@@ -243,10 +216,10 @@
     },
     {
       "id": "updates",
-      "title": "Updates",
+      "title": "Trader Cockpit updates",
       "path": "updates/",
       "kind": "updates",
-      "summary": "Public release and availability updates.",
+      "summary": "What's new in Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies.",
       "terms": [
         "release notes",
         "status",
@@ -255,10 +228,10 @@
     },
     {
       "id": "research.distribution-shape",
-      "title": "Distribution shape explorer",
+      "title": "Return distribution shape: skew and fat tails",
       "path": "learn/concepts/distribution-shape.html",
       "kind": "concept",
-      "summary": "Compare symmetric, skewed, and heavy-tail synthetic distributions and inspect lower-tail thresholds.",
+      "summary": "An average hides the shape. How skew and fat tails change what a strategy's results mean.",
       "terms": [
         "distribution",
         "histogram",
@@ -270,10 +243,10 @@
     },
     {
       "id": "method.monte-carlo",
-      "title": "Monte Carlo Simulation for Trading Strategies: Uses and Limitations",
+      "title": "Monte Carlo method for backtests",
       "path": "methods/monte-carlo.html",
       "kind": "method",
-      "summary": "Procedure, assumptions, interpretation, and failure modes for Monte Carlo and resampling research.",
+      "summary": "How Monte Carlo resampling works on a backtest, what each variant assumes, and the mistakes that make it meaningless.",
       "terms": [
         "monte carlo method",
         "block bootstrap",
@@ -287,7 +260,7 @@
       "title": "How to read a Monte Carlo result",
       "path": "how-to/read-monte-carlo.html",
       "kind": "how-to",
-      "summary": "A task-focused sequence for interpreting a Monte Carlo distribution without treating a percentile as a forecast.",
+      "summary": "Read a Monte Carlo result in seven steps: name what was shuffled, read the whole spread, and don't treat a percentile as a forecast.",
       "terms": [
         "read monte carlo",
         "interpret percentile",
@@ -298,10 +271,10 @@
     },
     {
       "id": "help.resolver",
-      "title": "Open contextual help",
+      "title": "Opening your help topic",
       "path": "help.html",
       "kind": "reference",
-      "summary": "Go directly from an in-app help link to the matching Concept, Method, How-To, or reference page.",
+      "summary": "Open the Trader Cockpit help topic that matches what you are viewing in the app.",
       "terms": [
         "what is this",
         "help id",
@@ -312,10 +285,10 @@
     },
     {
       "id": "example.holdout-selection",
-      "title": "Synthetic holdout selection example",
+      "title": "Example: when the best backtest meets unseen data",
       "path": "examples/holdout-selection.html",
       "kind": "example",
-      "summary": "An end-to-end synthetic research story connecting selection, preserved holdout evidence, walk-forward checks, Monte Carlo interpretation, limitations, and next questions.",
+      "summary": "A worked example: 256 made-up candidates, one winner, and the checks to run before you trust it on data it never saw.",
       "terms": [
         "research example",
         "holdout",
@@ -328,10 +301,10 @@
     },
     {
       "id": "research.regime-map",
-      "title": "Market regimes as coordinates",
+      "title": "Market regimes in strategy testing",
       "path": "learn/concepts/regime-map.html",
       "kind": "concept",
-      "summary": "A synthetic 3D market-state cube using direction, volatility, and liquidity-stress coordinates.",
+      "summary": "A regime is a measured market state, not a label added afterwards. How to use regimes when you test a strategy.",
       "terms": [
         "regime",
         "regime map",
@@ -397,10 +370,10 @@
     },
     {
       "id": "validation-foundations",
-      "title": "Validation foundations",
+      "title": "Strategy validation: a chain of decisions",
       "path": "methods/validation-foundations.html",
       "kind": "method",
-      "summary": "Acceptance conditions, calendar-year consistency, and evidence records as separate validation controls.",
+      "summary": "Strategy validation basics: acceptance conditions, higher-precision retesting, calendar-year consistency and keeping a clear record of what was tested.",
       "terms": [
         "validation foundations",
         "acceptance criteria",
@@ -441,7 +414,7 @@
       "title": "Evidence and record chains",
       "path": "methods/validation-foundations.html#evidence-chain",
       "kind": "method",
-      "summary": "Immutable identity and lineage connecting the exact artifacts evaluated in a research conclusion.",
+      "summary": "A record that ties a conclusion to exactly which settings, data and run were tested.",
       "terms": [
         "research proof",
         "evidence chain",
@@ -480,10 +453,10 @@
     },
     {
       "id": "how-to.read-staged-validation",
-      "title": "How to read a staged validation chain",
+      "title": "How to read a strategy validation report",
       "path": "how-to/read-staged-validation.html",
       "kind": "how-to",
-      "summary": "A task-focused guide for interpreting a multi-stage validation process without treating stage count as proof.",
+      "summary": "Read a staged validation result stage by stage, so one passing check doesn't become \"robust\".",
       "terms": [
         "staged validation",
         "validation funnel",
@@ -501,7 +474,7 @@
       "title": "How to read backtest metrics together",
       "path": "how-to/read-result-metrics.html",
       "kind": "how-to",
-      "summary": "A task guide for interpreting result metrics together with sample, units, costs, trade count, path, and selection context.",
+      "summary": "Read net profit, profit factor, expectancy, return/drawdown and sample size together, without shopping for the best-looking number.",
       "terms": [
         "backtest metrics",
         "net profit",
@@ -519,7 +492,7 @@
       "path": "methods/chart-evidence.html#ohlc-bars",
       "title": "OHLC bars",
       "kind": "method",
-      "summary": "Product-neutral interpretation guidance for OHLC bars.",
+      "summary": "How to read OHLC bars.",
       "terms": [
         "ohlc",
         "candlestick",
@@ -532,7 +505,7 @@
       "path": "methods/chart-evidence.html#profile-tpo",
       "title": "Volume Profile and TPO",
       "kind": "method",
-      "summary": "Product-neutral interpretation guidance for Volume Profile and TPO.",
+      "summary": "How to read Volume Profile and TPO.",
       "terms": [
         "volume profile",
         "tpo",
@@ -545,7 +518,7 @@
       "path": "methods/chart-evidence.html#historical-replay",
       "title": "Historical replay",
       "kind": "method",
-      "summary": "Product-neutral interpretation guidance for Historical replay.",
+      "summary": "How to read Historical replay.",
       "terms": [
         "historical replay",
         "chart replay",
@@ -558,7 +531,7 @@
       "title": "How to read chart evidence",
       "path": "how-to/read-chart-evidence.html",
       "kind": "how-to",
-      "summary": "A task guide for reading OHLC bars, profiles, events, and replay while preserving source and information context.",
+      "summary": "Read OHLC bars, volume profile, TPO and bar replay in order: the source first, the shape second.",
       "terms": [
         "chart evidence",
         "ohlc bars",
@@ -570,11 +543,315 @@
       ]
     },
     {
+      "id": "how-to.backtest-a-strategy-without-code",
+      "title": "How to backtest a strategy without code",
+      "path": "how-to/backtest-a-strategy-without-code.html",
+      "kind": "how-to",
+      "summary": "Backtest without writing code: save a market, enter your real costs, let Builder search rule combinations, then read every trade before you trust a result.",
+      "terms": [
+        "backtest without coding",
+        "no code backtest",
+        "strategy builder",
+        "backtest a trading strategy",
+        "no-code"
+      ]
+    },
+    {
+      "id": "how-to.robustness-test-a-trading-strategy",
+      "title": "How to robustness test a trading strategy",
+      "path": "how-to/robustness-test-a-trading-strategy.html",
+      "kind": "how-to",
+      "summary": "Run a strategy through held-back dates, other markets, other timeframes, worse slippage and Monte Carlo, in order, and see why each weak one dropped out.",
+      "terms": [
+        "robustness test",
+        "overfitting",
+        "curve fitting",
+        "out-of-sample",
+        "monte carlo",
+        "stress test a strategy",
+        "validation workflow"
+      ]
+    },
+    {
+      "id": "how-to.walk-forward-test-a-strategy",
+      "title": "How to walk-forward test a trading strategy",
+      "path": "how-to/walk-forward-test-a-strategy.html",
+      "kind": "how-to",
+      "summary": "Walk-forward testing re-fits a strategy on one window and trades it on the next, over and over. How to set the windows, run it and read the score.",
+      "terms": [
+        "walk-forward analysis",
+        "walk forward optimization",
+        "walk-forward matrix",
+        "in-sample out-of-sample windows",
+        "walk forward test"
+      ]
+    },
+    {
+      "id": "how-to.backtest-pine-script-on-your-own-data",
+      "title": "How to backtest Pine Script on your own data",
+      "path": "how-to/backtest-pine-script-on-your-own-data.html",
+      "kind": "how-to",
+      "summary": "Run a Pine strategy on your own bars: put the data on a chart, open the Pine Script panel, paste the script and read the Strategy Tester’s list of trades.",
+      "terms": [
+        "pine script backtest",
+        "run pine script outside tradingview",
+        "pine strategy tester",
+        "pine on own data",
+        "pine script desktop"
+      ]
+    },
+    {
+      "id": "how-to.export-a-strategy-to-pine-script",
+      "title": "How to export a strategy to Pine Script",
+      "path": "how-to/export-a-strategy-to-pine-script.html",
+      "kind": "how-to",
+      "summary": "Take a strategy you built without code to TradingView as Pine Script v6, retest it on bar-close timing if needed, and see why an export can be refused.",
+      "terms": [
+        "export strategy to pine script",
+        "pine script without coding",
+        "builder to tradingview",
+        "convert strategy to pine",
+        "pine v6 export"
+      ]
+    },
+    {
+      "id": "how-to.test-a-strategy-against-prop-firm-rules",
+      "title": "How to test a strategy against prop firm rules",
+      "path": "how-to/test-a-strategy-against-prop-firm-rules.html",
+      "kind": "how-to",
+      "summary": "Replay your backtested trades against a futures prop firm challenge: profit target, maximum loss, daily loss limit and days to pass, with a pass chance.",
+      "terms": [
+        "prop firm challenge",
+        "prop firm simulator",
+        "daily loss limit",
+        "trailing drawdown",
+        "funded account",
+        "pass a prop firm challenge"
+      ]
+    },
+    {
+      "id": "how-to.read-a-footprint-chart",
+      "title": "How to read a footprint chart",
+      "path": "how-to/read-a-footprint-chart.html",
+      "kind": "how-to",
+      "summary": "A footprint chart shows what traded at each price inside a bar, split into buying and selling. Turn one on for crypto or a US stock’s live intraday chart.",
+      "terms": [
+        "footprint chart",
+        "order flow",
+        "delta",
+        "stacked imbalance",
+        "value area",
+        "point of control",
+        "bitcoin footprint"
+      ]
+    },
+    {
+      "id": "how-to.paper-trade-crypto",
+      "title": "How to paper trade crypto on live prices",
+      "path": "how-to/paper-trade-crypto.html",
+      "kind": "how-to",
+      "summary": "Paper trade Bitcoin and other crypto on live prices with simulated money and no exchange account: market, limit and stop orders, exits, and an account record.",
+      "terms": [
+        "paper trading",
+        "paper trade crypto",
+        "crypto trading simulator",
+        "demo trading",
+        "bar replay",
+        "practice trading",
+        "paper trade bitcoin"
+      ]
+    },
+    {
+      "id": "how-to.import-price-data-from-csv",
+      "title": "How to import CSV price data for backtesting",
+      "path": "how-to/import-price-data-from-csv.html",
+      "kind": "how-to",
+      "summary": "Import a CSV, TSV or TradingView chart export, check its columns and time zone, and use your own price history in charts and backtests.",
+      "terms": [
+        "import csv",
+        "csv price data",
+        "historical data",
+        "tradingview export",
+        "own data backtest",
+        "time zone",
+        "free historical data"
+      ]
+    },
+    {
+      "id": "how-to.turn-a-trading-idea-into-a-strategy",
+      "title": "How to turn a trading idea into a strategy",
+      "path": "how-to/turn-a-trading-idea-into-a-strategy.html",
+      "kind": "how-to",
+      "summary": "Describe a trading idea in plain words. Apollo drafts a strategy you can open in Builder, or asks a question first. You set the market and the stop loss.",
+      "terms": [
+        "ai strategy builder",
+        "trading idea to strategy",
+        "plain english backtest",
+        "apollo",
+        "ai pine script",
+        "idea to code"
+      ]
+    },
+    {
+      "id": "how-to.practise-trading-with-bar-replay",
+      "title": "Bar Replay: practise on historical data",
+      "path": "how-to/practise-trading-with-bar-replay.html",
+      "kind": "how-to",
+      "summary": "Replay a chart bar by bar and place paper orders that fill only on bars you have already seen. The steps, the fill rules, and how to pick a practice back up.",
+      "terms": [
+        "bar replay",
+        "practice trading on historical data",
+        "replay trading",
+        "trading simulator",
+        "backtest by hand",
+        "chart replay paper trading"
+      ]
+    },
+    {
+      "id": "how-to.volume-profile-vs-tpo-market-profile",
+      "title": "Volume profile vs TPO market profile",
+      "path": "how-to/volume-profile-vs-tpo-market-profile.html",
+      "kind": "how-to",
+      "summary": "Volume profile counts what traded at each price; TPO counts the time spent there. Add both to a chart, set the value area, and read where they disagree.",
+      "terms": [
+        "volume profile",
+        "tpo",
+        "market profile",
+        "point of control",
+        "value area",
+        "fixed range volume profile",
+        "session volume profile",
+        "initial balance"
+      ]
+    },
+    {
+      "id": "how-to.add-open-source-pine-indicators-to-a-chart",
+      "title": "How to add open-source Pine indicators",
+      "path": "how-to/add-open-source-pine-indicators-to-a-chart.html",
+      "kind": "how-to",
+      "summary": "Nearly 1,000 open-source Pine indicators come with Trader Cockpit. Find one in Community or the Indicators dialog, add it to your chart, and edit its code.",
+      "terms": [
+        "open source pine indicators",
+        "pine script indicators list",
+        "free tradingview indicators desktop",
+        "community indicators",
+        "pine indicator library"
+      ]
+    },
+    {
+      "id": "how-to.download-free-crypto-historical-data",
+      "title": "How to download free crypto historical data",
+      "path": "how-to/download-free-crypto-historical-data.html",
+      "kind": "how-to",
+      "summary": "Save Coinbase or Kraken candles at any timeframe with no exchange account, then chart them, download them as CSV or backtest them. Steps and the real limits.",
+      "terms": [
+        "free crypto historical data",
+        "bitcoin historical data download",
+        "coinbase historical candles",
+        "kraken ohlc download",
+        "crypto csv data",
+        "backtest crypto"
+      ]
+    },
+    {
+      "id": "how-to.read-an-order-book-heatmap",
+      "title": "How to read an order book heatmap",
+      "path": "how-to/read-an-order-book-heatmap.html",
+      "kind": "how-to",
+      "summary": "Add an order book heatmap to a Coinbase or Kraken chart: resting bids and offers at each price over time, executed volume dots, walls, pulls and sweeps.",
+      "terms": [
+        "order book heatmap",
+        "liquidity heatmap",
+        "bitcoin order book",
+        "depth of market heatmap",
+        "liquidity walls",
+        "resting orders",
+        "order flow crypto"
+      ]
+    },
+    {
+      "id": "how-to.cumulative-volume-delta-explained",
+      "title": "Cumulative volume delta (CVD) explained",
+      "path": "how-to/cumulative-volume-delta-explained.html",
+      "kind": "how-to",
+      "summary": "Delta is buying minus selling inside a bar; CVD adds it up through the session. How to get the trade prints, add delta and CVD to a chart, and read them.",
+      "terms": [
+        "cumulative volume delta",
+        "cvd",
+        "volume delta",
+        "order flow delta",
+        "buying vs selling volume",
+        "cvd indicator",
+        "trade delta"
+      ]
+    },
+    {
+      "id": "how-to.build-a-portfolio-of-trading-strategies",
+      "title": "How to build a portfolio of trading strategies",
+      "path": "how-to/build-a-portfolio-of-trading-strategies.html",
+      "kind": "how-to",
+      "summary": "Combine saved strategies into one portfolio: let Auto build search for low-correlation sets, or set each weight in Compose and find the best weights.",
+      "terms": [
+        "portfolio of trading strategies",
+        "strategy portfolio",
+        "combine trading strategies",
+        "portfolio backtest",
+        "strategy correlation",
+        "portfolio weights"
+      ]
+    },
+    {
+      "id": "how-to.keep-a-trading-journal",
+      "title": "How to keep a trading journal",
+      "path": "how-to/keep-a-trading-journal.html",
+      "kind": "how-to",
+      "summary": "Record every trade in a journal on your PC: paper fills land by themselves, statements import, and each trade gets a rating, tags, mistakes and notes.",
+      "terms": [
+        "trading journal",
+        "trade journal app",
+        "import broker statement",
+        "trade review",
+        "trading mistakes log",
+        "trading playbook",
+        "prop firm payouts"
+      ]
+    },
+    {
+      "id": "how-to.genetic-algorithm-strategy-search",
+      "title": "How to run a genetic algorithm strategy search",
+      "path": "how-to/genetic-algorithm-strategy-search.html",
+      "kind": "how-to",
+      "summary": "Set Builder’s search to Genetic evolution, choose the rule parts and keep rules, and run it. Each generation crosses and mutates the fittest strategies.",
+      "terms": [
+        "genetic algorithm trading",
+        "genetic strategy search",
+        "automatic strategy generator",
+        "strategy builder",
+        "evolve trading strategies",
+        "islands generations population"
+      ]
+    },
+    {
+      "id": "how-to.set-commission-spread-and-slippage",
+      "title": "Commission, spread and slippage in a backtest",
+      "path": "how-to/set-commission-spread-and-slippage.html",
+      "kind": "how-to",
+      "summary": "Where to set commission, spread, slippage and swap for a backtest, how to fill them in from your market, and how to stress-test against worse costs.",
+      "terms": [
+        "backtest commission",
+        "backtest slippage",
+        "spread in backtest",
+        "trading costs backtest",
+        "swap fee backtest",
+        "realistic backtest"
+      ]
+    },
+    {
       "id": "support",
-      "title": "Support",
+      "title": "How can we help?",
       "path": "support/",
       "kind": "support",
-      "summary": "Find the right route for exact documentation, task guidance, research explanations, troubleshooting, and current product status.",
+      "summary": "Help with Trader Cockpit: how-to guides, answers to common questions, and how to reach us by email.",
       "terms": [
         "support",
         "help",
@@ -587,10 +864,10 @@
     },
     {
       "id": "trust",
-      "title": "Trust",
+      "title": "About Trader Cockpit",
       "path": "trust/",
       "kind": "trust",
-      "summary": "How Trader Cockpit separates evidence records, synthetic examples, product availability, and research interpretation.",
+      "summary": "Who makes Trader Cockpit, how our guides are written and how to reach us.",
       "terms": [
         "trust",
         "evidence",
@@ -603,10 +880,10 @@
     },
     {
       "id": "learn.glossary",
-      "title": "Research Glossary",
+      "title": "Backtesting glossary",
       "path": "learn/glossary.html",
       "kind": "learn",
-      "summary": "Linked quantitative-research vocabulary for concepts, methods, metrics, chart evidence, validation, and uncertainty.",
+      "summary": "Backtesting and strategy-testing terms in plain language, each linked to its full guide.",
       "terms": [
         "glossary",
         "research terms",
@@ -622,10 +899,10 @@
     },
     {
       "id": "support.faq",
-      "title": "Frequently Asked Questions",
+      "title": "Trader Cockpit FAQ",
       "path": "support/faq.html",
       "kind": "support",
-      "summary": "Short public answers about product status, research examples, documentation, video privacy, and evidence interpretation.",
+      "summary": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data and paper trading.",
       "terms": [
         "faq",
         "frequently asked questions",
@@ -642,10 +919,10 @@
     },
     {
       "id": "learn.start-here",
-      "title": "Start Here",
+      "title": "How to judge a backtest: start here",
       "path": "learn/start-here.html",
       "kind": "learn",
-      "summary": "Research-first orientation to questions, information boundaries, metrics, uncertainty, robustness, selection, and evidence identity.",
+      "summary": "The order to ask questions of any backtest: the claim, the sample, the metrics, the uncertainty, and what was tried before it.",
       "terms": [
         "start here",
         "research foundations",
@@ -661,10 +938,10 @@
     },
     {
       "id": "example.replay-boundary",
-      "title": "Synthetic historical replay boundary",
+      "title": "Example: bar replay and look-ahead",
       "path": "examples/replay-boundary.html",
       "kind": "example",
-      "summary": "Interactive synthetic example comparing information-safe replay with an explicitly leaky future-information view.",
+      "summary": "A worked example of what must disappear from a chart when you move a replay cut-off back in time.",
       "terms": [
         "historical replay",
         "replay cutoff",
@@ -676,10 +953,10 @@
     },
     {
       "id": "reference.site-privacy",
-      "title": "Privacy notice",
+      "title": "Your privacy at Trader Cockpit",
       "path": "trust/privacy.html",
       "kind": "reference",
-      "summary": "What the website, Windows app and account service collect: site analytics and YouTube boundaries, sign-in, product key, Apollo, broker connections, payments, and data kept on your PC.",
+      "summary": "What the Trader Cockpit website, Windows app and account service collect, where it goes, and the choices you have.",
       "terms": [
         "account",
         "cookies",
@@ -702,7 +979,7 @@
       "title": "Terms of use",
       "path": "trust/terms.html",
       "kind": "reference",
-      "summary": "Plain-language terms for the website, Windows app and account service: not financial advice, you confirm every order, broker connections, and simulations are simulated.",
+      "summary": "Terms of use for the Trader Cockpit website, Windows app and account service: not financial advice, your trades are yours, and simulations are simulated.",
       "terms": [
         "terms of use",
         "terms",
@@ -719,10 +996,10 @@
     },
     {
       "id": "learn.videos",
-      "title": "Video Lessons",
+      "title": "Video lessons",
       "path": "learn/videos.html",
       "kind": "learn",
-      "summary": "Six long-form Trader Cockpit research lessons plus published YouTube playlists, with an optional click-to-load player.",
+      "summary": "Short video lessons on backtesting and strategy testing, each paired with a written guide.",
       "terms": [
         "video lessons",
         "youtube",
@@ -737,10 +1014,10 @@
     },
     {
       "id": "commerce.pricing",
-      "title": "Pricing & Access",
+      "title": "A Free plan and four monthly plans.",
       "path": "pricing/",
       "kind": "reference",
-      "summary": "Current monthly Trader Cockpit billing record, public availability state, and checkout readiness.",
+      "summary": "A Free plan with charts and unlimited paper trading. Four monthly plans from $19.99 add Strategy Builder, backtests, Apollo and every other feature.",
       "terms": [
         "pricing",
         "price",
@@ -754,10 +1031,10 @@
     },
     {
       "id": "product.features",
-      "title": "Features",
+      "title": "Everything Trader Cockpit does.",
       "path": "features/",
       "kind": "reference",
-      "summary": "What Trader Cockpit does today, shown from the real app on real market data.",
+      "summary": "Build and backtest strategies on stocks, ETFs, forex, futures and crypto. Robustness checks, Pine on the chart, footprint, paper trading and MetaTrader 5.",
       "terms": [
         "features",
         "builder",
@@ -770,10 +1047,10 @@
     },
     {
       "id": "product.early-access",
-      "title": "Early access",
+      "title": "Get early access",
       "path": "early-access.html",
       "kind": "reference",
-      "summary": "Join the early access list for the Trader Cockpit Windows app.",
+      "summary": "Join the Trader Cockpit early access list and hear when the Windows app opens.",
       "terms": [
         "early access",
         "waitlist",
