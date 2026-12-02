@@ -245,8 +245,8 @@ def download_main():
             '<section id="needs"><h2>What you need</h2><ul><li>Windows 10 or 11, 64-bit.</li><li>A Google account, to sign in.</li><li>An internet connection, so the app can check your plan.</li></ul></section>'
             '<section id="plans"><h2>Plans</h2><p>Installing the app and using the Free plan cost nothing. A paid plan or an Apollo credit pack is bought inside the app, under Settings, Plan &amp; billing, and paid by card.</p>'
             '<p class="actions"><a class="more" href="../pricing/">What each plan includes</a><a class="more" href="../refund-policy.html">Purchases and refunds</a></p></section>'
-            f'<section id="check"><h2>Check the file</h2><p>The file’s SHA-256 should read exactly:</p><p><code id="download-sha256">{e(d["sha256"])}</code></p>'
-            f'<p>In PowerShell, in the folder you saved it to, run <code>Get-FileHash {f}</code>. If the result differs, don’t run the file, and write to <a href="mailto:support@trader-cockpit.com">support@trader-cockpit.com</a>.</p></section>'
+            f'<section id="check"><h2>Check the file</h2><p>The file’s SHA-256 is:</p><p><code id="download-sha256">{e(d["sha256"])}</code></p>'
+            f'<p>In PowerShell, in the folder you saved it to, run <code>Get-FileHash {f}</code>. The Hash it prints should match, letter for letter; capital letters there are the same as the small ones here. If it differs, don’t run the file, and write to <a href="mailto:support@trader-cockpit.com">support@trader-cockpit.com</a>.</p></section>'
             '</div></div></main>')
 
 def build():

@@ -444,7 +444,7 @@
     "community/authors/tradercockpit/index.html": "3906910a8db030dbd14caa7dd8360f41789e6f402970130fc082e77d28502abd",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
     "community/strategies/200-day-breakout-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
-    "download/index.html": "5a8740a8ab74509d04a4607f011388a799a66ce814cfd919570ed3535531e03a"
+    "download/index.html": "c27b3d5fcac9e6c31c77fffb0f10fec7309a37077e7d76d306fa04b7fe79de22"
   },
   "removed_files": [
     "assets/faq-status.mjs",

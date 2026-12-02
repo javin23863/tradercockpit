@@ -165,7 +165,7 @@ def main() -> int:
     # The Download page's link, printed file name and version all come from one data file; they must agree.
     installer = json.loads((REPO / ".github/product/download.v1.json").read_text(encoding="utf-8"))
     download_text = (DOCS / "download" / "index.html").read_text(encoding="utf-8") if (DOCS / "download" / "index.html").is_file() else ""
-    if installer["file"] != f"TraderCockpit-Setup-{installer['version']}.exe" or urlsplit(installer["url"]).path.rsplit("/", 1)[-1] != installer["file"]:
+    if urlsplit(installer["url"]).path.split("/")[-2:] != [installer["version"], installer["file"]]:
         problems.append(f"installer file name, link and version disagree in download.v1.json: {installer['file']}, {installer['url']}, {installer['version']}")
     if not re.fullmatch(r"[0-9a-f]{64}", installer["sha256"]):
         problems.append("installer SHA-256 must be 64 lowercase hex characters")
