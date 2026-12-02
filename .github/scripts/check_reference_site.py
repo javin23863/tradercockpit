@@ -26,7 +26,7 @@ def validate(root=ROOT):
   p=docs/name;need(p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==digest,'Existing public file changed: '+name)
  commerce=json.loads(read('docs/commerce-public.v1.json'));tiers=commerce.get('tiers',[])
  need([(x['name'],x['unitAmount']) for x in tiers]==[('Core',1999),('Trader',4999),('Quant',9999),('ApolloPro',15000)],'Four approved tier prices drifted')
- need(commerce['checkout']=={'enabled':False,'url':None,'reason':'Checkout is not open yet.'},'Checkout boundary changed')
+ need(commerce['checkout']=={'enabled':False,'url':None,'reason':'Paid plans start inside the app.'},'Checkout boundary changed')
  html=read('docs/index.html')
  need('noindex' not in html.lower() and 'nofollow' not in html.lower(),'Public homepage must remain indexable')
  for marker in ['property="og:type"','property="og:site_name"','property="og:title"','property="og:description"','property="og:url"','name="twitter:card"','type="application/ld+json"']:

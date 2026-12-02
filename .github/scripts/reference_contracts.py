@@ -27,9 +27,9 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
             row['title']='Trader Cockpit | Build and Test Trading Strategies'
             row['reviewed_h1']='Build a trading strategy. Find out if it holds up.'
             row['hierarchy']['focal_point']=row['reviewed_h1']
-            row['hierarchy']['primary_action']='Join the early access list'
-            row['form_ux']['policy']='The email form is on the early access page. Search has a persistent label.'
-            row['intent']['primary_job']='Understand what Trader Cockpit does and join the early access list.'
+            row['hierarchy']['primary_action']='Download for Windows'
+            row['form_ux']['policy']='The email form is on the product news page. Search has a persistent label.'
+            row['intent']['primary_job']='Understand what Trader Cockpit does and download it.'
         titles={'learn/concepts/out-of-sample.html':'In-Sample vs Out-of-Sample Backtesting: Avoiding Data Leakage','learn/concepts/monte-carlo.html':'Monte Carlo Simulation for Trading Strategies: Uses and Limitations','strategy-claim-audit-checklist.html':'Trading Strategy Backtest Checklist: How to Evaluate the Evidence'}
         if row['path'] in titles:
             row['reviewed_h1']=titles[row['path']]
@@ -45,7 +45,7 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
             row['reviewed_h1']='A Free plan and four monthly plans. One research environment.'
             row['hierarchy']['focal_point']=row['reviewed_h1']
             row['intent']['primary_job']='Compare the four published monthly plans and inspect access availability.'
-            row['intent']['worst_mistake']='Believing checkout is open or treating a plan name as a verified feature entitlement.'
+            row['intent']['worst_mistake']='Looking for checkout on the website, or treating a plan name as a verified feature entitlement.'
         if row['path']=='trust/privacy.html':
             row['title']='Privacy Notice — Trader Cockpit'
             row['reviewed_h1']='Your privacy at Trader Cockpit'
@@ -64,8 +64,9 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
     pricing=next((row for row in data['pages'] if row['path']=='pricing/index.html'),None)
     if pricing is not None:
         for path,route,title,h1,job,worst,action in (
-            ('features/index.html','/features/','Features — Trader Cockpit','What Trader Cockpit does today.','See what the app does today, each item shown from the real app on real market data.','Treating a screen as a promise of results.','Join the early access list'),
-            ('early-access.html','/early-access.html','Early access — Trader Cockpit','Join the early access list.','Leave an email to hear when the app opens.','Believing the app is already on general release.','Join the list')):
+            ('features/index.html','/features/','Features — Trader Cockpit','What Trader Cockpit does today.','See what the app does today, each item shown from the real app on real market data.','Treating a screen as a promise of results.','Download for Windows'),
+            ('download/index.html','/download/','Download — Trader Cockpit','Download Trader Cockpit for Windows.','Download the installer, install it and sign in.','Running a file that is not ours.','Download for Windows'),
+            ('early-access.html','/early-access.html','Product news — Trader Cockpit','Product news','Leave an email to hear when a new version comes out.','Expecting trading advice by email.','Sign up')):
             page=copy.deepcopy(pricing);page.update(path=path,route=route,title=title,reviewed_h1=h1,kind='landing')
             page['hierarchy'].update(focal_point=h1,primary_action=action);page['intent'].update(primary_job=job,worst_mistake=worst);page['audit']=dict(PENDING_AUDIT)
             if path=='early-access.html':page['form_ux']['policy']='One labeled email field; errors are stated and the address stays in the field.'
@@ -94,7 +95,7 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
             if h1:row['reviewed_h1']=plain(h1[1]);row['hierarchy']['focal_point']=row['reviewed_h1']
         if row['path'] in PENDING_OWNER_VISUAL_REVIEW:row['audit']=dict(PENDING_AUDIT)
     home=next((row for row in data['pages'] if row['path']=='index.html'),None)
-    if home is not None:home['hierarchy']['primary_action']='Get early access'
+    if home is not None:home['hierarchy']['primary_action']='Download for Windows'
     data['page_count']=len(data['pages'])
     return data
 

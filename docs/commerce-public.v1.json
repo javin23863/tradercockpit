@@ -1,6 +1,6 @@
 {
   "schema": "public-commerce/v1",
-  "status": "prelaunch",
+  "status": "available",
   "plan": {
     "name": "ApolloPro",
     "currency": "USD",
@@ -32,6 +32,6 @@
   "checkout": {
     "enabled": false,
     "url": null,
-    "reason": "Checkout is not open yet."
+    "reason": "Paid plans start inside the app."
   }
 }

@@ -71,6 +71,7 @@
 - [Features](https://trader-cockpit.com/features/): everything the app does, area by area
 - [Pricing](https://trader-cockpit.com/pricing/): a Free plan and four monthly plans; every paid plan includes every feature
 - [Community](https://trader-cockpit.com/community/): strategies with their rules and backtests, and open-source Pine indicators
-- [Get early access](https://trader-cockpit.com/early-access.html): join the list for the Windows app
+- [Download](https://trader-cockpit.com/download/): the Windows installer, and how to install it and sign in
+- [Product news](https://trader-cockpit.com/early-access.html): an email when a new version comes out
 - [FAQ](https://trader-cockpit.com/support/faq.html)
 - [About Trader Cockpit](https://trader-cockpit.com/trust/)

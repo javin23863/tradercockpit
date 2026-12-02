@@ -57,9 +57,13 @@
   "title": "Trader Cockpit Updates",
   "description": "What's new in Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies."
  },
+ "download/index.html": {
+  "title": "Download Trader Cockpit for Windows",
+  "description": "Download Trader Cockpit for Windows. Install it, sign in with your Google account and start on the Free plan."
+ },
  "early-access.html": {
-  "title": "Get Early Access | Trader Cockpit",
-  "description": "Join the Trader Cockpit early access list and hear when the Windows app opens."
+  "title": "Product News by Email | Trader Cockpit",
+  "description": "Get an email when a new version of Trader Cockpit comes out. You can unsubscribe from any email."
  },
  "learn/start-here.html": {
   "title": "Start Here: How to Judge a Backtest | Trader Cockpit",
@@ -170,7 +174,8 @@
   "h1": "Example: bar replay and look-ahead"
  },
  "refund-policy.html": {
-  "description": "Refund and cancellation terms for Trader Cockpit subscriptions appear here before plans go on sale."
+  "title": "Purchases and Refunds | Trader Cockpit",
+  "description": "How Trader Cockpit plans and Apollo credit packs are bought, renewed and cancelled, and when a charge is refunded."
  },
  "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": {
   "title": "Colored ADX and DI Crossings: Pine Indicator",

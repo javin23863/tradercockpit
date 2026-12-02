@@ -13,7 +13,7 @@ ROOT=Path(__file__).resolve().parents[2];DOCS=ROOT/'docs'
 NAV=(('features/','Features'),('pricing/','Pricing'),('community/','Community'),('learn/','Learn'),('support/','Support'))
 SECTION={'features':'features/','pricing':'pricing/','community':'community/','learn':'learn/','how-to':'learn/','methods':'learn/','examples':'learn/','docs':'learn/','strategy-claim-audit-checklist.html':'learn/','support':'support/','trust':'support/','updates':'support/','help.html':'support/'}
 FOOTER=(
-    ('Product',(('features/','Features'),('pricing/','Pricing'),('community/','Community'),('updates/','Updates'))),
+    ('Product',(('features/','Features'),('pricing/','Pricing'),('download/','Download'),('community/','Community'),('updates/','Updates'))),
     ('Guides',(('learn/','Learn'),('how-to/','How-to guides'),('methods/','Methods'),('examples/','Worked examples'),('strategy-claim-audit-checklist.html','Backtest checklist'))),
     ('Company',(('trust/','About'),('support/','Support'),('support/faq.html','FAQ'),('trust/privacy.html','Privacy'),('trust/terms.html','Terms'),('refund-policy.html','Purchases and refunds'))),
 )
