@@ -78,7 +78,7 @@
       "title": "Results",
       "lead": "See how a strategy really traded, with a plain verdict that says so when it's weak.",
       "items": [
-        "One verdict for a strategy, with the reasons behind it. A strategy that a workflow step tested only on dates its build never used says so, with those dates.",
+        "One verdict for a strategy, with the reasons behind it.",
         "Summary, trades, equity, results by period and by market, and trade excursions.",
         "A trade list with position value, P/L %, run-up and drawdown, a column chooser and CSV.",
         "Monte Carlo tests and walk-forward results on a strategy's trades.",
@@ -252,7 +252,7 @@
         "Studies with purged cross-validation, the deflated Sharpe ratio and triple-barrier labels.",
         "Your chart indicators as features, or a strategy's own trades as the data.",
         "Held-out forecasts shown on the chart, and a route from a model to a Builder strategy and a Library validation.",
-        "Any model you name, such as ARIMA or EGARCH, or one you describe to Apollo: fitted on the earlier bars, checked on the later bars against a baseline, and explained in plain words. On a long market, Models use its latest 50,000 bars and say so.",
+        "Any model you name, such as ARIMA or EGARCH, or one you describe to Apollo: fitted on the earlier bars, checked on the later bars against a baseline, and explained in plain words.",
         "A sample study with clearly labelled made-up trades, so you can learn the page before using your own data."
       ]
     },
@@ -305,7 +305,7 @@
       "items": [
         "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes M2 to D5.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
-        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out, and after a download the app counts the weekdays with no bars.",
+        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out: after a download the app shows the dates it saved and counts the weekdays in between with no bars.",
         "Your own price files: CSV in common layouts and TradingView's chart export, checked row by row.",
         "MetaTrader 5 from your own terminal: history, live charts, and your broker's own symbols in the symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
@@ -417,7 +417,7 @@
         "Watchlists, the Markets list, symbol search, and daily prices for stocks, indices, forex pairs and futures",
         "The Community: browse, save, add to your chart, like, follow and comment",
         "Your Journal",
-        "Your own price files, and free forex, metals and index history downloads that can leave days out",
+        "Your own price files and free history downloads",
         "Chart data and image exports",
         "Results and chart layouts you saved on a paid plan (read only)"
       ],
