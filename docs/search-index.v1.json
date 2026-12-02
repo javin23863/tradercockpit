@@ -414,7 +414,7 @@
       "title": "Evidence and record chains",
       "path": "methods/validation-foundations.html#evidence-chain",
       "kind": "method",
-      "summary": "Immutable identity and lineage connecting the exact artifacts evaluated in a research conclusion.",
+      "summary": "A record that ties a conclusion to exactly which settings, data and run were tested.",
       "terms": [
         "research proof",
         "evidence chain",
