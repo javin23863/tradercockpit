@@ -413,11 +413,11 @@
     "how-to/robustness-test-a-trading-strategy.html": "d94cfec6c5b6a2036df25423fa77b4823c24d0772fc7db749fa24e870f797de0",
     "how-to/walk-forward-test-a-strategy.html": "06c2513e3dc4012201028f74e0878def3cba819f305986e1f45ca2ee0f233ba1",
     "how-to/backtest-pine-script-on-your-own-data.html": "55747b5e64ada2d5d6b0ab540f12285acfb55312fae3275093180981b9b86029",
-    "how-to/export-a-strategy-to-pine-script.html": "182bf438b215003c1c8d9dc1db5298605def96554225d954b6666d4e25c8f7c0",
+    "how-to/export-a-strategy-to-pine-script.html": "40795607259a4c6153eecb8d6dcdb3d7723821b224ab553f970bf5f578281b16",
     "how-to/test-a-strategy-against-prop-firm-rules.html": "2fafbe3982ba4f7a6f1478f2ca7fec79e4c0cf03a892b983ca9a6233e77be4ac",
     "how-to/read-a-footprint-chart.html": "2d17aedb3d634b38152b6e262d8488d088196a67512cebc8ed554122211c78aa",
     "how-to/paper-trade-crypto.html": "dba16de4fbd30e09359653aef04c057e6a63fa0ec76a2b6afcd0936bf7796734",
-    "how-to/import-price-data-from-csv.html": "b2dcc42e21f6ea8158f11f1d435176c221a5690c08316102039f46d7b5910b58",
+    "how-to/import-price-data-from-csv.html": "c93a7a23adfa48e7f3b6392cbda22545df582b49c34f35aeda8f0046376a9f34",
     "how-to/turn-a-trading-idea-into-a-strategy.html": "72d98248cf84c1b9121ef1d4f412e8823fe184f9fe2266130ba69dc5cc26b41e"
   }
 }
