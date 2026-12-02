@@ -69,9 +69,9 @@
     "how-to/read-monte-carlo.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "30e4e512c0a8d1c8d6dec53fbcbba649d1687c1d358ca9658ab601ad00b2e404",
-      "after_sha256": "761b2ab0a1bcbfa4c9d60db30ae391848f6856246982b3042784399dfd708124",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Rest-of-site fact check of 2 December: corrected sentences",
-      "corrected_unwrapped_sha256": "c0598640e59168cf6c069acd3228378492de89ea84d9bf87cfc2a22736e5ea0d"
+      "after_sha256": "a3b073638ca492c1b5f3c04df2ce5a39de3332418bee2f3b5b8040eef270c65a",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Rest-of-site fact check of 2 December: corrected sentences Rest-of-site fact check of 2 December: Apollo sweep, Privacy pointer, leftover jargon",
+      "corrected_unwrapped_sha256": "1f7f62b15810e4a26c99d124012955f77d9404fabbff2d914361731577a8183b"
     },
     "how-to/read-result-metrics.html": {
       "kind": "corrected_reading_shell",
@@ -83,9 +83,9 @@
     "how-to/read-staged-validation.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "7450948fe8da68a496f01a9687d4d88227ac811f253017978c6024dc7508b4d5",
-      "after_sha256": "e85c449bb1414f55f22a58390e1484ea54bda16d4c468720ccf2681fb7ceb397",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site look fixes: header wraps on phones, plain lists for the unstyled blocks, sentence-case guide titles, picture widths, clip without browser controls, Community titles without credits Rest-of-site fact check of 2 December: corrected sentences",
-      "corrected_unwrapped_sha256": "c8d3d56587a93573de3ae4fe50c6413c3378248b7d37ae4ad8bb3402f4ed7059"
+      "after_sha256": "dbb1463eba401f59f390220d86a2d375a38b8252b5a444ccc290770782a4f56a",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site look fixes: header wraps on phones, plain lists for the unstyled blocks, sentence-case guide titles, picture widths, clip without browser controls, Community titles without credits Rest-of-site fact check of 2 December: corrected sentences Rest-of-site fact check of 2 December: Apollo sweep, Privacy pointer, leftover jargon",
+      "corrected_unwrapped_sha256": "f4348c842151eb907c452f2987c4996fbe4013973ee936b2298a12e8c9159cfb"
     },
     "learn/concepts/correlation-diversification.html": {
       "kind": "corrected_reading_shell",
@@ -209,9 +209,9 @@
     "methods/validation-foundations.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "9f1921f7a1ccd18e1032eda84cbff09dfcf92f13faed119087961d95424d44aa",
-      "after_sha256": "66f4a0de215f0c7cd5462c46937b3b8246b72d815a274502caf7dbd681bafba7",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Rest-of-site fact check of 2 December: corrected sentences",
-      "corrected_unwrapped_sha256": "e31dabb4691165820cc6b1c9e52cc9fb65d43fcf55e001ab6aad286d80383619"
+      "after_sha256": "5b0eab5b43ae33d1ea8d5410a5d491cd79190a3e92d27e966fe595c58c2bd93f",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Rest-of-site fact check of 2 December: corrected sentences Rest-of-site fact check of 2 December: Apollo sweep, Privacy pointer, leftover jargon",
+      "corrected_unwrapped_sha256": "e8062089eb2b18c4396e9b428ff6a81078b55990047e9aa83232ee6b71a3b867"
     },
     "pricing/index.html": {
       "kind": "corrected_reading_shell",
@@ -265,9 +265,9 @@
     "trust/privacy.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "0508d3911548c2f629a5556a10d57b947b8857b2ae5d36a3af332cb381d544a4",
-      "after_sha256": "c6d03e39718b2246d92f2c6a2d05cb6bd6ae1cfbecbfdfde466b3ffa04fba1ec",
-      "corrected_unwrapped_sha256": "2e734e363671f5d85f808a0ae7c50a8c479de5c49646ebcce2ace75d3e5bc8e6",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Rest-of-site fact check of 2 December: corrected sentences"
+      "after_sha256": "fc2cfbb5684db171edd53d03b9dc8c07a346a995d90ff8a85a33023d0322a683",
+      "corrected_unwrapped_sha256": "12d79ccd5b357a7bdaac81a064b7d56ca0b6245725374181e37ce7e48184c850",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Rest-of-site fact check of 2 December: corrected sentences Rest-of-site fact check of 2 December: Apollo sweep, Privacy pointer, leftover jargon"
     },
     "updates/index.html": {
       "kind": "corrected_reading_shell",
@@ -418,7 +418,7 @@
     "assets/features/builder-search.mp4": "0677afbe40058d50f3278a49721519b17d6e6253d639bd8c2b980f0431463641",
     "assets/features/builder-search-poster.webp": "21b4eb8bb82ae9b7ca703d2ead3141a6917a28d9856eedeefa0ad6990c7315a0",
     "how-to/add-open-source-pine-indicators-to-a-chart.html": "1cf57d38db065a993d4dcd73e07f666288ce9d7c182785ed822e6ef721590fd4",
-    "how-to/backtest-a-strategy-without-code.html": "ccf411fa433b53ed3176254996e8e5974423c4df67708123bf40b6bacfa72160",
+    "how-to/backtest-a-strategy-without-code.html": "fdf93cb6cda4eb5b8be0904e850003f256d1433eaa1451478e23e3ad7e7466c7",
     "how-to/backtest-pine-script-on-your-own-data.html": "b66e782c51483cefed71e4485ec88372badcb3f0628bd367d4144ca00308b758",
     "how-to/build-a-portfolio-of-trading-strategies.html": "0c6d7dbcad841e0c414d11c92cad3518dcdf4f43f158efce8ac9944741bcd047",
     "how-to/cumulative-volume-delta-explained.html": "62bc3b9c06fe438e4fa4da6fd642612ae89e3d67e712fd5069ba447f3223f5a6",
