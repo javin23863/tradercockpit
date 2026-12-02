@@ -44,7 +44,7 @@
         "A library of ready-made validation workflows and strategy recipes, with search by market and timeframe.",
         "Robustness checks on your results: out-of-sample periods, other markets, higher and lower timeframes, slippage and Monte Carlo.",
         "Walk-forward windows, with a recompute when you change them.",
-        "Move a copy of a workflow to your saved market in one click: each step takes the market, its costs and its dates at the same place in the new range, keeps its own timeframe where the bars allow, and tells you when it can't. A step that also retests other markets can ask you to pick saved ones there, or turn that test off, before you start.",
+        "Move a copy of a workflow to your saved market in one click: each step takes the market, its costs and its dates in the new range, keeps its own timeframe where the bars allow, and tells you when it can't. A step that also retests other markets can ask you to pick saved ones there, or turn that test off, before you start.",
         "Retest steps for other markets and extra held-back periods.",
         "Repeating workflows with no time limit. Run from this step empties only the lists it refills, so no strategy is counted twice."
       ],
@@ -305,7 +305,7 @@
       "items": [
         "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes M2 to D5.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
-        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out, and after a download the app counts the weekdays in between that have no bars.",
+        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out, and after a download the app counts the weekdays with no bars.",
         "Your own price files: CSV in common layouts and TradingView's chart export, checked row by row.",
         "MetaTrader 5 from your own terminal: history, live charts, and your broker's own symbols in the symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
