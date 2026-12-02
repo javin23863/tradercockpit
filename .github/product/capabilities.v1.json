@@ -78,7 +78,7 @@
       "title": "Results",
       "lead": "See how a strategy really traded, with a plain verdict that says so when it's weak.",
       "items": [
-        "One verdict for a strategy, with the reasons behind it.",
+        "One verdict for a strategy, with the reasons behind it. A strategy that a workflow step tested only on dates its build never used says so, with those dates.",
         "Summary, trades, equity, results by period and by market, and trade excursions.",
         "A trade list with position value, P/L %, run-up and drawdown, a column chooser and CSV.",
         "Monte Carlo tests and walk-forward results on a strategy's trades.",
