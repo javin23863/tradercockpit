@@ -605,7 +605,7 @@
       "title": "How to export a strategy to Pine Script",
       "path": "how-to/export-a-strategy-to-pine-script.html",
       "kind": "how-to",
-      "summary": "Take a strategy you built without code to TradingView: save it as Pine Script v6, retest it on bar-close timing when it needs one, and see why an export can be refused.",
+      "summary": "Take a strategy you built without code to TradingView as Pine Script v6, retest it on bar-close timing if needed, and see why an export can be refused.",
       "terms": [
         "export strategy to pine script",
         "pine script without coding",
@@ -634,7 +634,7 @@
       "title": "How to read a footprint chart",
       "path": "how-to/read-a-footprint-chart.html",
       "kind": "how-to",
-      "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto, or for a US stock’s live 1, 5, 15 or 30 minute chart, and read it row by row.",
+      "summary": "A footprint chart shows what traded at each price inside a bar, split into buying and selling. How to turn one on for crypto or US stocks and read it.",
       "terms": [
         "footprint chart",
         "order flow",
@@ -666,7 +666,7 @@
       "title": "How to import CSV price data for backtesting",
       "path": "how-to/import-price-data-from-csv.html",
       "kind": "how-to",
-      "summary": "Bring your own price history into the app: import a CSV, TSV or TradingView chart export, check its columns and clock, save it and use it in charts and backtests.",
+      "summary": "Import a CSV, TSV or TradingView chart export, check its columns and time zone, and use your own price history in charts and backtests.",
       "terms": [
         "import csv",
         "csv price data",
@@ -836,7 +836,7 @@
       "title": "Commission, spread and slippage in a backtest",
       "path": "how-to/set-commission-spread-and-slippage.html",
       "kind": "how-to",
-      "summary": "Where to set commission, spread, slippage and swap for a backtest, what Use this market fills in, and how to stress-test a strategy against worse costs.",
+      "summary": "Where to set commission, spread, slippage and swap for a backtest, how to fill them in from your market, and how to stress-test against worse costs.",
       "terms": [
         "backtest commission",
         "backtest slippage",
@@ -851,7 +851,7 @@
       "title": "How can we help?",
       "path": "support/",
       "kind": "support",
-      "summary": "Help with Trader Cockpit: guides, FAQ and how to reach us.",
+      "summary": "Help with Trader Cockpit: how-to guides, answers to common questions, and how to reach us by email.",
       "terms": [
         "support",
         "help",
