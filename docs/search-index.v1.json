@@ -632,7 +632,7 @@
       "title": "How to Export a Strategy to Pine Script",
       "path": "how-to/export-a-strategy-to-pine-script.html",
       "kind": "how-to",
-      "summary": "Take a strategy you built without code to TradingView: retest it on bar-close timing, save it as Pine Script v6, and see why an export can be refused.",
+      "summary": "Take a strategy you built without code to TradingView: save it as Pine Script v6, retest it on bar-close timing when it needs one, and see why an export can be refused.",
       "terms": [
         "export strategy to pine script",
         "pine script without coding",
@@ -661,7 +661,7 @@
       "title": "How to Read a Footprint Chart",
       "path": "how-to/read-a-footprint-chart.html",
       "kind": "how-to",
-      "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for Bitcoin and other crypto and read it row by row.",
+      "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto or a live US stock chart and read it row by row.",
       "terms": [
         "footprint chart",
         "order flow",
@@ -693,7 +693,7 @@
       "title": "How to Import CSV Price Data for Backtesting",
       "path": "how-to/import-price-data-from-csv.html",
       "kind": "how-to",
-      "summary": "Bring your own price history into the app: import a CSV, TSV or TradingView chart export, set the time zone, save it and use it in charts and backtests.",
+      "summary": "Bring your own price history into the app: import a CSV, TSV or TradingView chart export, check its columns and clock, save it and use it in charts and backtests.",
       "terms": [
         "import csv",
         "csv price data",
