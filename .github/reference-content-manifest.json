@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "7fa29966b8b2aab1f0e25f3625a857afb570bdaa96c772b1ae504443384501e6",
+  "home_sha256": "ac6e64b4cce30eaadcca151e88237297bfe992c49a907142ce7fb229d70e358e",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -20,30 +20,30 @@
     "docs/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "f24f8660892730ab6ebb2edfa4158735cc2aec34c5bb20268b2e027b28a881d0",
-      "after_sha256": "1b499ac4351c07ecbf1e378c49f8595923a2999f86f742732900b9e1c043d7e8",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "72ccd537176a86ca4bc9079a5d4022b45263712ace1a81de64441e88e7ccb6d9"
+      "after_sha256": "ce7fa555291f6c1bb2652df295a05ee16ab5384304789ba01b7bb4812a105a1d",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "219b179ca0ce47cebe346b301c4df4cdd893eff0e0caf034df382d58123675a6"
     },
     "examples/holdout-selection.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "81fab7d1fffe4e830455256cc728a2a0e3f6ec5fcc40abb7c6c59f5a47889d85",
-      "after_sha256": "6130b68612565b04897f5ff2d7623c1e6df14a28e8a4e273ab785f0f27790958",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "ccd7e98c3c4c038bab66dc4f2f15f4dbeee643939eb914510dfba68efb5df24c"
+      "after_sha256": "f9565c632041c1fcb34087c53d4ba4903f26132e479b431699937d56e420310c",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "dc9503cde34802692fdf74bfc33f9c5ca43c5415c1f87bb3c8d0b883f6805e08"
     },
     "examples/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "60ada0e34432da39ba418840da16ad33e64925f8e5caf43333754a2af1fe8668",
-      "after_sha256": "011e61ed87ef0f40e751979a55e3414db413f0929c41d899fb18040cd6318fce",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "a99a160b33d5c088bd6b9651783e76db4c18e68d70844552180009730334eed7"
+      "after_sha256": "492f980b0a03cf899e940302da9f687b31d782bc02d5ed1fd6e4708f1b8148b1",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "69614b68788914ac6ec35fbe0294dcd7d7559875b32c811a5a99d2d1140d09bc"
     },
     "examples/replay-boundary.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "871d30a3d96b15bf39dc2b202990074cae6f243fe7a0d0d5b0cd1c5d65c6bd79",
-      "after_sha256": "b6bd26dd8335bd5e0d39236c27e1b56119f454b268e4124e803645c177106690",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "aaf47559d07074be73dd48737c7e4d91da24203874696dcc749445dfdab70512"
+      "after_sha256": "a6239e94d163c8105302936f58cb59ddb4fe0b707cfee41ad59a15d5405c8246",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "31530170fbb0e87cb1608fefca12f950d7713b7627d18b97de4aed370e9cb68f"
     },
     "help.html": {
       "kind": "corrected_reading_shell",
@@ -55,198 +55,198 @@
     "how-to/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "4cb4f858ae50b24a50fde6dc09514cd3490150f2486315e783156256d4930c1c",
-      "after_sha256": "01824e831671efd66d60d5096add673bcdeb3ab87ccb64c16949caf52419c5fe",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "5ae24b59f6a708edc4a9f4a63cb8d71c747753131be01cbc44fd84d307c2a4d0"
+      "after_sha256": "fd586b676a4685da8468ed5c8dca553716c37a182048d373e6d1ab89070bfd8c",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "8e5b98778b00d12f7ffc3258e71de7a1d09441f67bb8c7cc393b919c4efc8a64"
     },
     "how-to/read-chart-evidence.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "270f1c9e2da3e18562f5e0e5925f87468627dbf9177b4ecce5cd93e1f4b408f3",
-      "after_sha256": "be68240fc502dfdeabed02b970480b2c279465f85a1c16a9333671efa3b88afb",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "a3d24d81adfe67360789cefa2b5d58a8556487de9314360ac7245fb4bef9b641"
+      "after_sha256": "52ca651c13d5452bbda2c1773f8bb148a9b4388794cc70579cf5c6d28bdcbe96",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "f07579723dc7db053159426256594b4bc8dfa613efa71c5bd1e1fbeaaea16b9e"
     },
     "how-to/read-monte-carlo.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "30e4e512c0a8d1c8d6dec53fbcbba649d1687c1d358ca9658ab601ad00b2e404",
-      "after_sha256": "0d11b229c0ab115092a9c230b87e753d7a18527e05ec23e8b505a3bfd919fce1",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "5720be253bba48e95518976163daa8741158342be8f8120273ba428e6d69741c"
+      "after_sha256": "c16ba816ded070f16a00ac6f0f61bce45c4e1a6677ff8994bed7e0b917104464",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "1c94cffd59cccfb62929e09c55b99017a116b6103652558a271843711fc58816"
     },
     "how-to/read-result-metrics.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "3685e7835d85abfffc34da49a56a3defbce41fc145587b003219d8df4697f833",
-      "after_sha256": "eff3b8506679b6fa8222dc0cd9b81ea618bc81df558e8382f465b9fc19033b77",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "c8309b3052326e440a05a8ffe5cbdbeeaede9f7ec9a41e165eb596a6f02150bf"
+      "after_sha256": "3c2bed9fcbcf679f4c501599e58ef8ad5289050cf7c8dda439913a4f1ff6d521",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "3daa39112d92225011f74393079b52e00f286873a27b914cef1a3ff49843a930"
     },
     "how-to/read-staged-validation.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "7450948fe8da68a496f01a9687d4d88227ac811f253017978c6024dc7508b4d5",
-      "after_sha256": "2714805b4aa9793700a804930bd3213ad9e5aec757433a8b86a6e534d88933bd",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "9ff64efbd405bf06e5e954cee64c2b3ab6cefb67b220ef2560185572b2e464b4"
+      "after_sha256": "4dcaa8a62a894ab8a159090ed5832e14cd348af7011b1a468ab61d0657ef0930",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "12304034213f7131e67fbc55e01d9818ee666a352bd44063ea3577c5ddf51c86"
     },
     "learn/concepts/correlation-diversification.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "a2460ed1ca37cc1fed1dbd3bf564d354843cf05b2916dac4a270f0b9493893ab",
-      "after_sha256": "c5f92262e38724dbff8d55f4a6121581307db40a93db8f528aafd4d9d15236e7",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "eefbf3504a1eb250be79c03996fd72489a50a34bdb1ca3c26437ca957ed1f184"
+      "after_sha256": "79c21d006cceb6790dd7dc1f7a5d77b1538001a0e6038b671642051850fb05f0",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "e3a50ae0bc558537a532748dbb7399617d7df24fe67ab71a8ed902900f2f5976"
     },
     "learn/concepts/distribution-shape.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "be0860f900a271b71a22721f904aef73dfe1737ad589580475b4d11b613ece44",
-      "after_sha256": "ee4bebec727f857fe646f813316fbdf512fecd482e6bcb9147bc02d4d589e266",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "253d34d32e1afc33286763c722dfc4c17eefa5a005ddb23c70424242d7ff8623"
+      "after_sha256": "db899030a8ae5dc2b9c10f8a17943ff61d4103cd21b54ad90ba07e05bbdccbd0",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "d73dc41dc06ee86034e2228205db15d87cd20d9a936d41128544ad5c0e1a9f37"
     },
     "learn/concepts/drawdown.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "d6a63393492a3a25497bdc1283b517622c7a2c682730987fcb6656d0f0c0a0f1",
-      "after_sha256": "9b372fc8bdc00c63442e6e273db4c36fd99a786e54ad64d735d422108912c767",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "ee64c6251226daad4f61c3addf14f50cfdc8e7393382957092b3e65ba55fb279"
+      "after_sha256": "81d14c3ec8de8242f7aec455491696b351b9a08d00a3f9679310ec5469a96f60",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "14423922ce72367c8d0b42c624216666ae5f6dbd4393d7396c37ded61cdc2fe1"
     },
     "learn/concepts/monte-carlo.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "6e3f51c527177c355262b635824aa4a3ad3004686711081972a7fde552439fce",
-      "after_sha256": "f66c07d2f55acaaf880c93757fe8b3b2bbda2d38704d6c355cc9d06b259bf580",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "e992c9963c38c84d2856d9d68ed5c4add0691a3d3ceb61d0a58eea2096b8d2a4"
+      "after_sha256": "985b8580a2c67216fef9043c13951a2c80b78f857d0be0087a54010a393b9a15",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "268b8fdb0c46b788848514058caa7cfe7440d352bc008e588ec8aa386853c9ae"
     },
     "learn/concepts/out-of-sample.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "b38d48b3ce6696868ee13396ac4a3f9afa0450abb32d28ace8742bd7e7cf7727",
-      "after_sha256": "c050f74603df0b0319676e841d65fe88541024911e51c59257aeb5077f1ea373",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "df9c6d47805ded3ce2502498c80f31f108acdfe59740022dbf3f278488b6f660"
+      "after_sha256": "a22d381b88292edf702589e506e92059fcffa10339b95d1de9f28b63bf467af5",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "04e488468e32575d3c50eb0e80d52b36d792f1e455768bd93ce0ab8d88637d56"
     },
     "learn/concepts/parameter-robustness.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "dc5c0f490aad5853bec61cd26c452d2e5af26b61959c49034c3a84ba03855f4b",
-      "after_sha256": "b25d7281926ceea4d1c5059c1faa25f5113de510e7d14334acdaa3f308de5aed",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "46a6b080db8a94627a29a11a692b67a5c9ef7cdc46fa7573261d3bfbe933b5b9"
+      "after_sha256": "9511425a9e2d6a7eef491fc69a3a6d31a05bef08cc38085cb314ef6b9ab12f33",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "ccde8a6b9a269f84d146b888c9ba2f82054233a8fb29ae1e700efd52324786b4"
     },
     "learn/concepts/regime-map.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "da9fe6e10e859dee603ea47fcd58d175a69b99616eb071df76da5fee2c360b3b",
-      "after_sha256": "df4f058e5aa6dbb459871a21ebdf97cec6f44d9b3d7a824c86f36cd16ec0793f",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "1697aa93f521a286e80d9b5a8b1103ed10544f4db83e9a50b8987e9f7b7d209e"
+      "after_sha256": "5cf2300c80cc2a9c6b7f250cce0a49aeaf34aed13a63b86fa4ce27ed5129769f",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "7352e545d9f14a1ca63ffdf7554579525ce4e8b4d87fc241eb41a75b0532e013"
     },
     "learn/concepts/selection-bias.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "2b8436ac304c7afdd63a6116e61c3b73234926d09f4ada6a22aa66f8836165fd",
-      "after_sha256": "a16519fd12662a08f9b535de67f15198ed3db1fd72d608174a6a930fc8c871a2",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "85908abc60292bf3060ce784b7a9dae0133d56c8da293ab45d56230bb9fb7962"
+      "after_sha256": "c755dee5bd23b50f4b7f1bd58b76afc604696fa1ef8243a8010cb8d5082dc065",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "21005d0901a199982e2451a600d098eb0a3cf79b9fbc2aaf0e8c192380f0c61d"
     },
     "learn/concepts/walk-forward.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "2a80dc8678d704509ba6bb1087c4ed5ac66d802809e2bc2176b90e72a1da10e4",
-      "after_sha256": "7e452e75151e5bdf6387a47665a71aacfdd187062e88c7c07c845a58f05820d9",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "3e5563a2268695f1f835ad7e79911addffca7cd8c9b65269cad309950b971b60"
+      "after_sha256": "0ff5274699565c3d80e79f0a04c8a5ec4756f87f7c2ae639aed6a83e869d9545",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "d3a7d625b415c2232cbfc417737cc6504c5bcecb8875336af6e57d66e7d57a8b"
     },
     "learn/glossary.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "2a2aa38211933c21f3fdb04d89134bdbb250168aa4c05604ce3aa3cd4b3ca335",
-      "after_sha256": "3a819b19e5106552718457fff9f58d1723abe3f125db08d75090225cf66958c7",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "623606bf8a554a2e542d6522703c04cd217d83c0264f7d6386f204b7b931f8f9"
+      "after_sha256": "34e0112574f11588ad64e29fc845c0201110bacce7dcf2a19453f2b7b4dda954",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "203341bb19574356a1a51502241267f23c5a57d7dbac99b858ca35455f8a1b8d"
     },
     "learn/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "56f6163320b79bcd78110e210b78f4a875c3cad03e36fbd8b5b2cfde1a339b31",
-      "after_sha256": "4d7adc27ae6e1cc19660d2b74515b524dc3900c235d363852d1659f179653fd5",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "d0b961b4a778edc2881a48da489afd7ba7f398fed6624460ddeea7f1db2641a7"
+      "after_sha256": "4a1792054b24896c30af6991db0155b7a280c1549b7ba7361ec2e4c34070ba85",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "fd0d97dd17e05d93d2091ee4c1910ea5e72aab36ce835a3f4fbb025db29a93c7"
     },
     "learn/start-here.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "5ec0bb3476f460ddfb4a61e38d3301e37d92e5923174614d1127b316869c7de3",
-      "after_sha256": "afcc6d7cb368002e024eb1a0417183e758bed696f2c2fe990fbe4496d9e0fde6",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "d140761772870321385ce7411a3b544ff5a65fbb7da1f8179c2d5c0745825306"
+      "after_sha256": "a4e46598cc4ea5448b47e0a48e2cbffcdddc0f4ad7b8a58dd77081fcaf2b5087",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "d24e4e8970156566d4108ffd380bbef7374d02a35c9cb4fcb90900911865b749"
     },
     "learn/videos.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "ac744ff241d35c402eac8e9a16a495d2a1f4895908e25899777b42b4f22b3a17",
-      "after_sha256": "bfbf2f9cd81b0cc799f42a27098b549dc7736518d5f5afcf07a42ef80aa4620b",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "0598b067705e0f04b1a6471b387e573dd85d771ec97f2df212576ba18e02668e"
+      "after_sha256": "037e7f5b25d376e2dbdbf4d58901f69fef2393da0b31925f3382d63d8914c4a0",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "a3df1b3e5a2aebf2195891a2598f895c1fb0078eabc04195345769ba7caf67ff"
     },
     "methods/chart-evidence.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "cb2d9dd343490b1b49d4943aac0f4ea6b1c26b72ca90ecae18b99529a05513d8",
-      "after_sha256": "103cb8acdc431db503541ea486f5cac4aa74b9c62770fa06e73fbe28598b37e8",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "bdeb5a8840ee4d9850251d805324ae449d62edd9dfb46ab9d1ec4c6bb10ca091"
+      "after_sha256": "dd1baf2ce608bd852a9c33fa62babe8e65732454153fe012ed582ac7bcf88963",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "524975845139783ae4e40fc4619ae9567508dad7e345966bdfd6cee726628241"
     },
     "methods/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "0689e1b3324eeef298f4ca4718b7e9818ec2efff791b0a4beffa222a59667553",
-      "after_sha256": "e3defb9cc11f606ccccbbb0d68b7300d4beada118d9e5cf9b663beb689064d86",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "d05b56317e641740d920b8de83d879cca171c02b4cf3e43e926e9ac690e21a99"
+      "after_sha256": "35a3934f001248a976e28c52546eea83318266c73243c2b2de9b45717ee5a64d",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "fdeb9a6661ccfb0341b288281d362d859e6ebdda402c9d3092fbe6c1ef3843b3"
     },
     "methods/monte-carlo.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "6cb4fa48322eb261bf81995a0bd0fc3afa0a69b1e53087320c225aafa8feafb0",
-      "after_sha256": "f165a27d7fde3919d94e406c27f263ae17845a23a88944d264a50e3deb18023c",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "4fa1bb7bf8d880c4e07780c8aeb1ec98a97d53751ef05942cb991552f4161d78"
+      "after_sha256": "544dbd20a0c51d0ee52b7f8cb00139cf4e426425bfb45f4cfc6510148218fc5a",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "cd2d7cf7615058070479c5e1c718ff8cf029c7da971eaf4b15f6c53f05c40f21"
     },
     "methods/result-metrics.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "9e2af4a06553e80cd5efcaaddaaacb86b227400b2eb2f0527c493d725906b8d1",
-      "after_sha256": "b762b8beb0443cdfc35c7172a04b0e8d2f47f123ee6f14d166017c66565a4cf7",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "a0a1d6d3fc19d9a47583b07cb490af0d52cd91f2c68be76c3cb7b18e5c82aa65"
+      "after_sha256": "b094f943dd18d1db48644f7e33373f1fa9d900eada3df348ed4cdd8e4a8b6859",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "d47c4143757b4c04c5bc7c970446ce3397fef08cc56794c39afbf6858ff00557"
     },
     "methods/validation-foundations.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "9f1921f7a1ccd18e1032eda84cbff09dfcf92f13faed119087961d95424d44aa",
-      "after_sha256": "f3fb5480beae4a232ef9e0dbe23592c19d6506415eb96e1262666428da5aa255",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "c82e6955a37123853ffa46801e7d4511cc9aebbb3dd7bb7d9e432e406f5cedf7"
+      "after_sha256": "f6efccf66c2fe6ca3d4235b5de7b602f8a9b54f62772d1cff67ca1912ebb5367",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "ef7fea4eeefaecc677f285c3ce1f6a9caed9358b82610f646516923039e41a10"
     },
     "pricing/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "75dcb26f3f6033b0802668d4aa788d9546a8fdcf39805eeda311c85a93dbe8e5",
-      "corrected_unwrapped_sha256": "41b73bf5c8018b42de5a26866e1ce966413a6282b4d6c254ae43d5682c9e7844",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer.",
-      "after_sha256": "4c53561685090793a2837f4102f86348d0caf4ebb33ca14081def7edd7b459a7"
+      "corrected_unwrapped_sha256": "64c725dc2bfa253ce737caa6a74872ddd2c9cfbbd40c74c4147611f770e93871",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Free plan card, published after the app side merged (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Owner 2 Nov 2026: new home, full Features and plan details. Owner 2 Nov 2026: what a person receives is shown in credits. Connect your broker section: brokers from one file Alpaca Paper line: drop our test note Public wording sweep: no suppliers or background Features: community indicators and fill marks from main 92d74c4ba Broker section: orders from the chart lists what is proven Market data: no exchange account Paper trading: no broker account Orders from the chart names supported brokers; which are tested Community tab 10 Nov 2026: claims match the app today (no author shown on community indicators, web search and Yahoo removed, bring your own data); adds watchlists, liquidation heatmap, history download and Pine indicator to Builder block Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Features and Pricing headers shortened; the legal line stays in the footer. Social image alt no longer says early access.",
+      "after_sha256": "623bd4a30847641b291774a55890ef674e45e293ec2ae8300847e7097d7a398f"
     },
     "refund-policy.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "427dbd7d33a45c376dacee264f98169b33fe26aa7274cc40339b5ba91e856752",
-      "after_sha256": "78ec26f22986995a6edd27e809c2bb031dd03d4c939b78f7db85eacbdfd9a4ab",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "28dfe00f60bd16a320a7f90893e33d92e35a1d0ad12b8bd90cfc71d4985cde15"
+      "after_sha256": "af6d567fecc79c23d9b93f7518b460b761536620ce29f9cad7a306973115a35e",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "265c7f0a7e89c3418533f122345c165e0242d35b71a055eb136f9b27eed95f3f"
     },
     "strategy-claim-audit-checklist.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "2b505cd96ba95b3e431e65558dedaf5b72057d71a934208bee7b3eb076c9b514",
-      "after_sha256": "0d2b72893ef909089437650a48c1879b9fb1275d15fa9bacd61ef63ca14f2fd8",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "f890e95779180d97b7860908e712452a60667918bad289e9af5654578cbcc85b"
+      "after_sha256": "a5d4711db4efb5bb3a8c4d679a0e3f568cfe9685d52f280af51ebf2fa5036706",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "44d71dff32c4ac7d56d9493d946be1d03fc58891ec129180bfdebab7c7b4509b"
     },
     "support/faq.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "38591ddbb9fb80de6c4f21d2bf29e2a30b12d9c633167c7b7b6567aa7636bcbf",
-      "after_sha256": "65cd3cfd3fee9f66f398fb6fd00f27dbb83cadb7100115d34eafd97df0cdf723",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "221212aa12d491a233bbffcd4ffaaaaa3e79711116ad210de6449e82cfb34e9d"
+      "after_sha256": "58ba993a38a4e221cef684850973e287dd3c6795f27c623ad578c0e3aa20bf78",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "69eb768d9342b1b71b990d05da0d2327d58849ec6b49f2a148d31dadcd64209c"
     },
     "support/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "0dceeb4d047f0ad782c443e1136877ea0343df00f5bb38dd5e74b3fc4c0f1bc0",
-      "after_sha256": "7aa969936b5967caf5ee8f86b19a17345d0fdcba7f3db180919bffba4e2a163a",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "0f3e3989753058d9a423c0e547dd4651ddab5034fb87ad18f284789838f459f3"
+      "after_sha256": "fcadee0badda9ed6dfe27ac9f390302dfb17b57638c905b8dc68e27a2d9728b3",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "13b48ef07060292f5f0132f7672a7298a303f7b64f7b0e70746f6a72462948c9"
     },
     "thanks.html": {
       "kind": "corrected_reading_shell",
@@ -258,23 +258,23 @@
     "trust/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "e121a83231ee9f21e3a945482f4fef8a1faabd684ea4174123f488c33e6657bc",
-      "after_sha256": "5266c427ecc6a903cd3a25012c0e6f5f8450ac82bee0e3d61f021d155b0b4d45",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "09bb80a44904296b7ade35b78e17e05698b1f8c29e4022c0599ae89bd864f297"
+      "after_sha256": "44f4ac055f4e72446b298598b39f65b285371e8e237a12070ae8f1241ccb790e",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "ce149bfd7abbe4a25b24031a60bd98a736e3bb51dc6e1affd361a7426e3e0ccf"
     },
     "trust/privacy.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "0508d3911548c2f629a5556a10d57b947b8857b2ae5d36a3af332cb381d544a4",
-      "after_sha256": "325100f6dc52d0af53d2ca1f57a941e812aebb9efa078e9b27e1ee0d64262d4c",
-      "corrected_unwrapped_sha256": "a79b3ba02d6e0ebfbb2a3a7283553b111e6bd550d0f926dd9564967464c14dcc",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's."
+      "after_sha256": "70e18167eac29101b5b561ca953b1c93d068f6354f5ef276de618c54c37725f2",
+      "corrected_unwrapped_sha256": "3c0f966f74df8b6982d34f140c97fda927bec10ac0972caec7792b26f8c354b1",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access."
     },
     "updates/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "b2e02803c05542a87219de7fa266b0bf3f2537ff680380d05f28bd3bf18c11e3",
-      "after_sha256": "d0615588d8182e84c0bb3cb1aa50609004dbbc55859ab57caa5f62575845457b",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's.",
-      "corrected_unwrapped_sha256": "2d02c1da5d804835a80c0054fd59602d914379505bd06853f59ffe507f6adc12"
+      "after_sha256": "fe9e2f13253e8912029c3bb6c5ece3be4652942108ed4bf3a8fb17480d706d64",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access.",
+      "corrected_unwrapped_sha256": "7f5139c9a263ed34c3e7d0a10166815c1f395b4895bd6cba45564ba18b7cdd4c"
     }
   },
   "new_assets": {
@@ -327,8 +327,8 @@
     },
     "research-lab.html": {
       "before_sha256": "0c0883a01c84341928f261af0a890b91c581c506d25e19a7ee8a494ccc82aad3",
-      "after_sha256": "4ebf0606836bb4f56755adfc1d3d749c34ebdfe938b4be51ee353539f046e228",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Same reading surface as the other pages: the site navigation, type and panels; the synthetic diagrams keep their colors (2026-10-13). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's."
+      "after_sha256": "3760f388735d540ad8677f2650138207f8ebe962e253f0247e4a6a2b4968eb4c",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Same reading surface as the other pages: the site navigation, type and panels; the synthetic diagrams keep their colors (2026-10-13). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Social image alt no longer says early access."
     },
     "robots.txt": {
       "before_sha256": "e86d231f2ec238989449c6b59cae81b8760a86100f4ceb21d693b62fcd1f36c5",
@@ -360,13 +360,13 @@
     "assets/analytics.mjs": "b119f9825e54e34edc7542084c403ea7c6b0fb971a044a4cd0c41fc45b93a959",
     "BingSiteAuth.xml": "a44787436e972d0fac6afbc2024ba31e31e066fbd622fa124e7cfd2d6fedb12d",
     "CNAME": "9313e2519f057f2811630b279ade88b9ce8fdf31ab6f02f56e3f9f8be6335613",
-    "trust/terms.html": "b3c0d3cb28124871cb9f470de4ba6ec56e10285bf33878eb6250321a9e0f4bed",
+    "trust/terms.html": "99bd5818000c71f0ca85350b530314945366ac753b60f372cfaea74146635965",
     "assets/reference-site/research.webp": "dfad20ac17930a740125d2da201ffeba94af7fdfc1534466b35b3944699c8af6",
     "assets/social/tradercockpit-card.png": "5ccca02cf0967e8a75642351c59a539f979555b6a69401e3ed2a92ed33f84da9",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "df7bdf4dd2e0ba304712bd674f4d182bea08bc7f3aa53f5cf04fd77a1f0b7d70",
-    "features/index.html": "bb2bbb1d22a4474fde84dd1f759b85e5a6a73776b0aac0a3a343fc7a474708d5",
-    "early-access.html": "6a98fbbb322340cfa1af0ddddcc3bd392b52602934cfcb4f82828ac4d134d14e",
+    "features/index.html": "aefd9de6aaa166ba774a92451b0b1ec8984e4361cc57e195149282d922720a7b",
+    "early-access.html": "ebc9e043b59979f4613bc4abfcfde76390a0c4bf2891e15ee27c9bcbd5a12a61",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/builder.webp": "8ab87ad969e2974e3db0c47363728e587f28e9efd0b6785c09c0046f9a7e0048",
     "assets/features/workflows.webp": "f95136d7aa758ca6b7725cdb11a692ae976a85b68b79d3925601e7b2b1e0e91f",
@@ -376,48 +376,48 @@
     "assets/features/tpo.webp": "dcb62a0ff08660ffc3a12d8687b496cb4e3b963d7745408169da039435257ec0",
     "assets/features/footprint.webp": "0d11366033351595c33f283005b5147ad94f9ad962b05a86d467ab1dd6b3707e",
     "assets/features/journal.webp": "f2af3b581c57e450030b52e10a8a2524d7fc6d2965943b9fe4bbe0f991a04326",
-    "community/index.html": "70deca12d6e13d8e38b4a1fef4ec1a2cfe16484a7e64b272067eda6f434647e1",
+    "community/index.html": "7e6946c00726f47b1f04762cdd861ef28b1e161532c937bbb7a347540e67788f",
     "community/items.v1.json": "f67ba0a64d129355c2e0fd3f198c363eb41976c09feb59ac915b9848fab5f6e7",
     "community/img/0e9d01adfdd0378140b88f96c5732a70a66a1f5027f7c9439fe0a1078ae20f68.png": "1c8b832b7f1139f41b9d1121b68be92f5f6e2ae066a507bb804ff6f2ba532308",
     "community/img/1babc264140e5e32df702a2e0daf41ae04e084f62052edba31c55d3518b22d46.png": "8628503364585e8a8d6ea5d0244c9c3284a04f30bd2c6096f7b60d3d93b43f4a",
-    "community/authors/tradercockpit/index.html": "12f3d150bdff1d772bf7c3a007f128bad5cb4a1e5c54db50e02ea4cf225f0214",
-    "community/indicators/close-strength/index.html": "82ad83d55404ff05f1f287ca6c5207430529d56be45023d7acbce248242f5398",
-    "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": "64c856ac5e06905f1569a103b2abeb5dee047cf740f4b00c376094807e17579f",
-    "community/indicators/custom-session-ohl/index.html": "577ffc27fb80246ac80da25cd326ca193a2d6a3631c96aabbefdd0436ae45cb0",
-    "community/indicators/day-trading-reversal-system/index.html": "ec4cb3c9dbb055223549d989e11859c242d0044b2bdd7ac75b9c3c366c0aa02e",
-    "community/indicators/detrended-cvd-z-score-oscillator/index.html": "6194d5505ad198c7626527a378ec6ab0f7d1bf0ac18d63146242b23bec5806df",
-    "community/indicators/diy-volume-profile/index.html": "537e97fbc2773ba1cdde4870742ea4fb01056aeff53e9afca37422368a3c28ea",
-    "community/indicators/john-f-ehlers-zero-mean-roofing-filter/index.html": "1ea4305cc079c9cdda591fe6b2df91cddbbbecf93410b280b365b473b4d3da19",
-    "community/indicators/marubozu-candle/index.html": "67a0a4fcaa0842675202abe3ca6865e561691829e25cdfe4d5e68276e10239c3",
-    "community/indicators/mtf-bollinger-bands-trend-stop/index.html": "1ae88338ebf14ef26827f4982d3979a85227b8747efb048005482c542fba10fc",
-    "community/indicators/parabolic-stop-and-reverse-trend-following/index.html": "a15e28b77a46597c828f52690b7e4e002a2e4faefd8f4d2a50636538c99f4be1",
-    "community/indicators/r2-adaptive-regression/index.html": "29b1085383b51bc673b5a1d4d541f4e1d3bd3847530554b82104e7e5a3b7f094",
-    "community/indicators/relative-liquidity-index/index.html": "4649c82bd364930b387acbb21f0b3d9bba51706c176e5dae6e801a75bf816cd9",
-    "community/indicators/rsi-emas-for-bootsie-strategy/index.html": "fc27e2bd3a42594ddda38cd2c818908d629f60831112aedb8068d20d603a187f",
-    "community/indicators/s-r-levels/index.html": "f32d1d3119f2059481ca718086401984643b69fe052cc969e4621012ea3355cd",
-    "community/indicators/sma-50-100-150-200-ssma-360/index.html": "9f40ac6daf881e7c0584a1ff63d5bd361b51441da4825d2df072c29b75c485a9",
-    "community/indicators/standardized-ma-difference/index.html": "96115907c6bf83999e00871095562e37e2e627e5ec24a6521fc2d72f5fd4d4d3",
-    "community/indicators/super-trend-bands-stbands/index.html": "3bca8e58ebdeb3bca5761d3acb1a076ed590b74247db27cd55445fc8d1a8e0cb",
-    "community/indicators/supertrend-macd-ema/index.html": "c063a4c75b24753ac45940b14f1ec97ed4b64b9694fcb502f4afceba384c46f7",
-    "community/indicators/swing-high-low-detection/index.html": "c2c834efc502e37743b799f6a92d3b837f16fd0a570b824a8f52f2bd169c4d03",
-    "community/indicators/swing-levels/index.html": "8ea9bfcf952802afe35ebb97d66dd31f1855528408ae8e4a304d18a27e9ca623",
-    "community/indicators/time-series-forecast-tsf/index.html": "10dc30d76ab19269fe39e44e5c39845bab3e05961ca9bb339e24dffa86967adb",
-    "community/indicators/trend-line-and-res-line/index.html": "2affc3cb62b573de806a02dee2fb1836f6baac7ecb8b1e4c3308d6e67141d0d5",
-    "community/indicators/vaultfy-sentiment-apex/index.html": "3e1aa5b967027ae558140e865eb3195068277ad152216465cfae57896419e627",
-    "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": "782ef2b56d11675b29f8b11ecda6a7f2075d30e52e8d082b36816bab53759906",
+    "community/authors/tradercockpit/index.html": "4c825d9053f8cd0e54edf1137fc0ae7bd994e8db923ed5c8316ab8eca7e4bf36",
+    "community/indicators/close-strength/index.html": "fb5a4bfce8fbc9d6a0240894c0f22dc8f4bdb8e410c74d56db79adf265e6b3a2",
+    "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": "d6d03d252beac5de902f0228668315f2359b6f18368dfc1447965b8d1a3da510",
+    "community/indicators/custom-session-ohl/index.html": "a02ed8f72ccddfba917797fee37d21eec83d3c1db6098888b1f2c026ec351c81",
+    "community/indicators/day-trading-reversal-system/index.html": "97b4a23e63cb2a1dea03aa517b4c80cdc27af7bd8b999a356af9422b31e7576b",
+    "community/indicators/detrended-cvd-z-score-oscillator/index.html": "e7f34bf03c8904218b6c16675c5a079c505d187b2bdce27191ac4d5f3d8de2c5",
+    "community/indicators/diy-volume-profile/index.html": "e5b24c38cb2c94bc550539d8843996d168d6bdef868f1d7ced3b0c22d6abf354",
+    "community/indicators/john-f-ehlers-zero-mean-roofing-filter/index.html": "a77f42a1b25588ee9945830a1748566362bf900b448111f5359fe8bd8be65f48",
+    "community/indicators/marubozu-candle/index.html": "376304563a1927dc80bdc08939f6fbc749f8cae0d0233a097190ec56783c7ad3",
+    "community/indicators/mtf-bollinger-bands-trend-stop/index.html": "d5d5e59a2c8d6b16ac9332e36e6d81775467222d76efeabeeae1ac8878a06838",
+    "community/indicators/parabolic-stop-and-reverse-trend-following/index.html": "4909d9822828a8fd0cf0f18da5a3d61bfefa3cf3e1fa94d546e44c66200be556",
+    "community/indicators/r2-adaptive-regression/index.html": "b21504793c5f253c2d68f8dc60a597144da2bbe66b939419236985d8b991333b",
+    "community/indicators/relative-liquidity-index/index.html": "0448d15c1a58e3f1a6a2d108482d92cfdedf196720e9ee5855785fe2f27e3e27",
+    "community/indicators/rsi-emas-for-bootsie-strategy/index.html": "6aec4ff04bf3afe50d1d3a283101a1a3095b296685f508c05c842713e0360015",
+    "community/indicators/s-r-levels/index.html": "1b89077ca68513b8a3302867d0c72e64a167b92a7e7bbd451c95b36f72718146",
+    "community/indicators/sma-50-100-150-200-ssma-360/index.html": "1143565814779da65dbd6a3998a291292de473a9d580ef940b2070758fe04672",
+    "community/indicators/standardized-ma-difference/index.html": "3e75623f9c0992caa64366de8249e3b2cdb428b58af9259c15289436588e96f9",
+    "community/indicators/super-trend-bands-stbands/index.html": "aa0409f6d0ad6b96573fed738017dcb80d9632a59eae7f8239e8fa0f8e4a5161",
+    "community/indicators/supertrend-macd-ema/index.html": "344596c86827ef25467714025551609e22b7ba6110ef0cbfdb4900057e36a442",
+    "community/indicators/swing-high-low-detection/index.html": "6834c8436db46be49441cb48d33a342d5a792625905a2d449f433b99f6e8943d",
+    "community/indicators/swing-levels/index.html": "505ebab048bb3b2ef8a3093b0700dea788f9cc6269fa4c9421b8d2b472ecb302",
+    "community/indicators/time-series-forecast-tsf/index.html": "bf2beb022d5525bbc74c5327fc66c66bb42062aad380c9174ea0f0364cef4a06",
+    "community/indicators/trend-line-and-res-line/index.html": "c7f2935f801de8cc7b8224da1789ef6b207718f2811dc79fc5073111d60b7732",
+    "community/indicators/vaultfy-sentiment-apex/index.html": "fa457263e0e14255b16197129caba994f3a914271cfcc29818afe668c23f3a24",
+    "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": "4f3067ca8ce5fa7443082c36c30fa73e0553b641164dfaa5d0e681983396d2a4",
     "assets/features/hero.webp": "e6b2767d80d65d8c207e947350897b4a3e2bbc710e4a01600bf78cbaa2ad26a5",
-    "community/indicators/volume-analysis-fixed-range/index.html": "eec3b9254c0b6758943e08218ca6ac3f0896c9a2d837bb7e27bc12eccbeace5b",
-    "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "d3a2a8f41eaa71549bacee44249288122d4c3c42b32419933a9d52a153dfa1cd",
-    "community/strategies/200-day-breakout-tested-on-es/index.html": "b464ba41fa7a4c4a6228a476b1dda29784461c0c2cd37acfcb7e8cf843a33e51",
-    "how-to/backtest-a-strategy-without-code.html": "923a6f892b8e23161a54ec856d448e512dae36bcb13fcddcfec90457d1724913",
-    "how-to/robustness-test-a-trading-strategy.html": "9e22d25fc949f901747d81868d9aa127024de2840af72ab846f808a002b1694b",
-    "how-to/walk-forward-test-a-strategy.html": "4aad7550f79cad964d7a62bc787eee2e72fbacd020fd3680be34754bca6bc691",
-    "how-to/backtest-pine-script-on-your-own-data.html": "5029a8917c89816feb1d4dba8b51fc6245ebbf1993bd854d98e1dfae3dc5a872",
-    "how-to/export-a-strategy-to-pine-script.html": "418da5d407d53ff56689dbc404d8b9568b00b5c2bd414ae0780725f2833ef463",
-    "how-to/test-a-strategy-against-prop-firm-rules.html": "92312e55c4a974c2125c5d986df9d3ce132745ba6eaf93a959f0f9ec3234c5a4",
-    "how-to/read-a-footprint-chart.html": "2fb9edd2b8e530f035a41a258831e1ad9d86dfe17a2ddeb3d1333b6f75c284df",
-    "how-to/paper-trade-crypto.html": "40927ca9e0f93a7bf82376ef53f76e65c44ad41357fbd2564ae6bcbf098dae26",
-    "how-to/import-price-data-from-csv.html": "3f447a98558dfdb5b65c23b4debcad6395df7dfc39f8c11964c76e66340ff834",
-    "how-to/turn-a-trading-idea-into-a-strategy.html": "ea7b1975fde2f936fe620402031d50531f91327a0f8b01d13d2523b854bf286b"
+    "community/indicators/volume-analysis-fixed-range/index.html": "5bef6f4e35fc9d633cb75e90f740ebaf4f73c96ca8614d5a20d2381cb1db470f",
+    "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "b149988e589b5e1fa05c939cecfc94de5d1ab06e56d85b5d9852a51c44a63787",
+    "community/strategies/200-day-breakout-tested-on-es/index.html": "91ba9802ac6bf43b981dc0747c3d795392b372ef70406b39b584c95e805d17fd",
+    "how-to/backtest-a-strategy-without-code.html": "a7c5b2d90bdda6cceca8ca093cab9897eb3b5b47ce98e48474f76e81ceca5173",
+    "how-to/robustness-test-a-trading-strategy.html": "d94cfec6c5b6a2036df25423fa77b4823c24d0772fc7db749fa24e870f797de0",
+    "how-to/walk-forward-test-a-strategy.html": "06c2513e3dc4012201028f74e0878def3cba819f305986e1f45ca2ee0f233ba1",
+    "how-to/backtest-pine-script-on-your-own-data.html": "55747b5e64ada2d5d6b0ab540f12285acfb55312fae3275093180981b9b86029",
+    "how-to/export-a-strategy-to-pine-script.html": "182bf438b215003c1c8d9dc1db5298605def96554225d954b6666d4e25c8f7c0",
+    "how-to/test-a-strategy-against-prop-firm-rules.html": "2fafbe3982ba4f7a6f1478f2ca7fec79e4c0cf03a892b983ca9a6233e77be4ac",
+    "how-to/read-a-footprint-chart.html": "2d17aedb3d634b38152b6e262d8488d088196a67512cebc8ed554122211c78aa",
+    "how-to/paper-trade-crypto.html": "dba16de4fbd30e09359653aef04c057e6a63fa0ec76a2b6afcd0936bf7796734",
+    "how-to/import-price-data-from-csv.html": "b2dcc42e21f6ea8158f11f1d435176c221a5690c08316102039f46d7b5910b58",
+    "how-to/turn-a-trading-idea-into-a-strategy.html": "72d98248cf84c1b9121ef1d4f412e8823fe184f9fe2266130ba69dc5cc26b41e"
   }
 }
