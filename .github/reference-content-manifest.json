@@ -409,15 +409,15 @@
     "community/indicators/volume-analysis-fixed-range/index.html": "5bef6f4e35fc9d633cb75e90f740ebaf4f73c96ca8614d5a20d2381cb1db470f",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "b149988e589b5e1fa05c939cecfc94de5d1ab06e56d85b5d9852a51c44a63787",
     "community/strategies/200-day-breakout-tested-on-es/index.html": "91ba9802ac6bf43b981dc0747c3d795392b372ef70406b39b584c95e805d17fd",
-    "how-to/backtest-a-strategy-without-code.html": "a7c5b2d90bdda6cceca8ca093cab9897eb3b5b47ce98e48474f76e81ceca5173",
-    "how-to/robustness-test-a-trading-strategy.html": "d94cfec6c5b6a2036df25423fa77b4823c24d0772fc7db749fa24e870f797de0",
+    "how-to/backtest-a-strategy-without-code.html": "331dcfd2f876aba714a77ff197bccff57458a61034651549ee398cb78ad76f1d",
+    "how-to/robustness-test-a-trading-strategy.html": "7a825ca7323d5b6254d54f74978d6758690c1f39670bf5dd8a002e291fa81cc9",
     "how-to/walk-forward-test-a-strategy.html": "06c2513e3dc4012201028f74e0878def3cba819f305986e1f45ca2ee0f233ba1",
     "how-to/backtest-pine-script-on-your-own-data.html": "55747b5e64ada2d5d6b0ab540f12285acfb55312fae3275093180981b9b86029",
     "how-to/export-a-strategy-to-pine-script.html": "40795607259a4c6153eecb8d6dcdb3d7723821b224ab553f970bf5f578281b16",
-    "how-to/test-a-strategy-against-prop-firm-rules.html": "2fafbe3982ba4f7a6f1478f2ca7fec79e4c0cf03a892b983ca9a6233e77be4ac",
-    "how-to/read-a-footprint-chart.html": "2d17aedb3d634b38152b6e262d8488d088196a67512cebc8ed554122211c78aa",
+    "how-to/test-a-strategy-against-prop-firm-rules.html": "924514ee6f11698fe56fcccafd5cdf8cd0c67c417df1bd62a4f855e560388247",
+    "how-to/read-a-footprint-chart.html": "7ab1078e1964b92282b78afde81ff8090a3342277401e3523799d5f505caa637",
     "how-to/paper-trade-crypto.html": "dba16de4fbd30e09359653aef04c057e6a63fa0ec76a2b6afcd0936bf7796734",
-    "how-to/import-price-data-from-csv.html": "c93a7a23adfa48e7f3b6392cbda22545df582b49c34f35aeda8f0046376a9f34",
+    "how-to/import-price-data-from-csv.html": "a08d9e3315b572c2429a2aa478b08e39f2051152e67a893fcbc752ca875d0015",
     "how-to/turn-a-trading-idea-into-a-strategy.html": "72d98248cf84c1b9121ef1d4f412e8823fe184f9fe2266130ba69dc5cc26b41e"
   }
 }
