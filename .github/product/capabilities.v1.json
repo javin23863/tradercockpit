@@ -18,7 +18,7 @@
       "shots": [
         {
           "src": "assets/features/run-reasons.webp",
-          "alt": "Builder’s list of why strategies were dropped in the same EURUSD search, with each reason’s share: profit factor 80.78%, the starting population’s filters 8.31%, no trades 5.95%, trades a month 3.37%, return over drawdown 1.57%, the fitness threshold 0.02%",
+          "alt": "Builder’s list of why strategies were dropped in a Builder search on EURUSD hourly bars, with each reason’s share: profit factor 80.78%, the starting population’s filters 8.31%, no trades 5.95%, trades a month 3.37%, return over drawdown 1.57%, the fitness threshold 0.02%",
           "w": 606,
           "h": 190
         },
@@ -142,7 +142,7 @@
       "shots": [
         {
           "src": "assets/features/charts.webp",
-          "alt": "An AAPL daily chart over six months with a VWAP price channel, a moving average and volume",
+          "alt": "An AAPL daily chart with a VWAP price channel, a moving average and volume",
           "w": 1800,
           "h": 1034,
           "phone": {
@@ -235,7 +235,7 @@
       "lead": "An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve.",
       "items": [
         "Describe an idea in plain words and get a Builder rule part, or a Pine script that's checked before you see it.",
-        "A strategy it drafts opens in Builder with one click, where you set the market and the stop loss. It asks before it compiles or starts a run.",
+        "A strategy it drafts opens in Builder from its Open in Builder button, where you set the market and the stop loss. It asks before it compiles or starts a run.",
         "It recommends a validation workflow for your market and timeframe, and reads your strategy's results with you: the same figures and trades you see.",
         "It proposes one chart change at a time, shown as a card you apply yourself.",
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
@@ -361,7 +361,7 @@
       "lead": "Your work stays on your PC, in a folder you own.",
       "items": [
         "Searches and backtests run on your computer, and your strategies, results, charts and data are saved in your own folder.",
-        "What you publish to the Community and what you ask Apollo are sent to our service."
+        "What you publish to the Community goes to our service, and what you ask Apollo is sent to the AI service that answers it."
       ]
     }
   ],
