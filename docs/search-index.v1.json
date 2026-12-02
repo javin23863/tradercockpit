@@ -153,7 +153,7 @@
       "title": "How-to guides",
       "path": "how-to/",
       "kind": "how-to",
-      "summary": "Step-by-step guides to reading a backtest: Monte Carlo results, validation reports, result metrics and chart evidence.",
+      "summary": "Step-by-step guides to building, backtesting and stress-testing a strategy in Trader Cockpit, and to reading the result.",
       "terms": [
         "tutorial",
         "video",
@@ -288,7 +288,7 @@
       "title": "Example: when the best backtest meets unseen data",
       "path": "examples/holdout-selection.html",
       "kind": "example",
-      "summary": "A worked example: 256 candidates, one winner, and what happens when the winner meets data it never saw.",
+      "summary": "A worked example: 256 made-up candidates, one winner, and the checks to run before you trust it on data it never saw.",
       "terms": [
         "research example",
         "holdout",
@@ -634,7 +634,7 @@
       "title": "How to read a footprint chart",
       "path": "how-to/read-a-footprint-chart.html",
       "kind": "how-to",
-      "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto or a live US stock chart and read it row by row.",
+      "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto, or for a US stock’s live 1, 5, 15 or 30 minute chart, and read it row by row.",
       "terms": [
         "footprint chart",
         "order flow",
@@ -682,7 +682,7 @@
       "title": "How to turn a trading idea into a strategy",
       "path": "how-to/turn-a-trading-idea-into-a-strategy.html",
       "kind": "how-to",
-      "summary": "Describe a trading idea in plain words and get a strategy you can backtest. Apollo drafts the rules and fills in Builder’s settings. You approve every change.",
+      "summary": "Describe a trading idea in plain words. Apollo drafts a strategy you can open in Builder, or asks a question first. You set the market and the stop loss.",
       "terms": [
         "ai strategy builder",
         "trading idea to strategy",
@@ -902,7 +902,7 @@
       "title": "Trader Cockpit FAQ",
       "path": "support/faq.html",
       "kind": "support",
-      "summary": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data, paper trading and how to read a result.",
+      "summary": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data and paper trading.",
       "terms": [
         "faq",
         "frequently asked questions",

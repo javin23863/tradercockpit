@@ -35,7 +35,7 @@
     {
       "id": "apollo",
       "label": "Apollo assistant",
-      "summary": "An assistant beside your work that turns an idea into a strategy you can test. You confirm every change."
+      "summary": "An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve."
     },
     {
       "id": "models",

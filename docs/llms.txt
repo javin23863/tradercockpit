@@ -10,7 +10,7 @@
 - [Portfolio](https://trader-cockpit.com/features/#portfolio): Combine your saved strategies and see their results together.
 - [Charts](https://trader-cockpit.com/features/#charts): A full charting workspace on real market data, with indicators, drawings, watchlists and your own Pine scripts.
 - [Order flow and profiles](https://trader-cockpit.com/features/#order-flow): See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected.
-- [Apollo assistant](https://trader-cockpit.com/features/#apollo): An assistant beside your work that turns an idea into a strategy you can test. You confirm every change.
+- [Apollo assistant](https://trader-cockpit.com/features/#apollo): An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve.
 - [Models](https://trader-cockpit.com/features/#models): Machine-learning research on your saved markets or a strategy's trades, judged on data held out from the fit.
 - [Community](https://trader-cockpit.com/features/#community): Indicators, strategies and ideas inside the app. Use one with a click, and publish your own.
 - [Journal](https://trader-cockpit.com/features/#journal): Review executions, research results, routines and decisions in one place, kept on your PC.
@@ -40,7 +40,7 @@
 ## Methods and how-tos
 
 - [Methods](https://trader-cockpit.com/methods/): assumptions and limits behind each calculation
-- [How-to guides](https://trader-cockpit.com/how-to/): reading backtest metrics, Monte Carlo results, staged validation and charts
+- [How-to guides](https://trader-cockpit.com/how-to/): building, backtesting and stress-testing a strategy, and reading the result
 - [Examples](https://trader-cockpit.com/examples/): worked cases on made-up data, marked as such
 
 ## How to do it in the app
@@ -51,10 +51,10 @@
 - [How to backtest Pine Script on your own data](https://trader-cockpit.com/how-to/backtest-pine-script-on-your-own-data.html): Run a Pine strategy on your own bars: put the data on a chart, open the Pine Script panel, paste the script and read the Strategy Tester’s list of trades.
 - [How to export a strategy to Pine Script](https://trader-cockpit.com/how-to/export-a-strategy-to-pine-script.html): Take a strategy you built without code to TradingView: save it as Pine Script v6, retest it on bar-close timing when it needs one, and see why an export can be refused.
 - [How to test a strategy against prop firm rules](https://trader-cockpit.com/how-to/test-a-strategy-against-prop-firm-rules.html): Replay your backtested trades against a futures prop firm challenge: profit target, maximum loss, daily loss limit and days to pass, with a pass chance.
-- [How to read a footprint chart](https://trader-cockpit.com/how-to/read-a-footprint-chart.html): A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto or a live US stock chart and read it row by row.
+- [How to read a footprint chart](https://trader-cockpit.com/how-to/read-a-footprint-chart.html): A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for crypto, or for a US stock’s live 1, 5, 15 or 30 minute chart, and read it row by row.
 - [How to paper trade crypto on live prices](https://trader-cockpit.com/how-to/paper-trade-crypto.html): Paper trade Bitcoin and other crypto on live prices with simulated money and no exchange account: market, limit and stop orders, exits, and an account record.
 - [How to import CSV price data for backtesting](https://trader-cockpit.com/how-to/import-price-data-from-csv.html): Bring your own price history into the app: import a CSV, TSV or TradingView chart export, check its columns and clock, save it and use it in charts and backtests.
-- [How to turn a trading idea into a strategy](https://trader-cockpit.com/how-to/turn-a-trading-idea-into-a-strategy.html): Describe a trading idea in plain words and get a strategy you can backtest. Apollo drafts the rules and fills in Builder’s settings. You approve every change.
+- [How to turn a trading idea into a strategy](https://trader-cockpit.com/how-to/turn-a-trading-idea-into-a-strategy.html): Describe a trading idea in plain words. Apollo drafts a strategy you can open in Builder, or asks a question first. You set the market and the stop loss.
 - [Bar Replay: practise on historical data](https://trader-cockpit.com/how-to/practise-trading-with-bar-replay.html): Replay a chart bar by bar and place paper orders that fill only on bars you have already seen. The steps, the fill rules, and how to pick a practice back up.
 - [Volume profile vs TPO market profile](https://trader-cockpit.com/how-to/volume-profile-vs-tpo-market-profile.html): Volume profile counts what traded at each price; TPO counts the time spent there. Add both to a chart, set the value area, and read where they disagree.
 - [How to add open-source Pine indicators](https://trader-cockpit.com/how-to/add-open-source-pine-indicators-to-a-chart.html): Nearly 1,000 open-source Pine indicators come with Trader Cockpit. Find one in Community or the Indicators dialog, add it to your chart, and edit its code.

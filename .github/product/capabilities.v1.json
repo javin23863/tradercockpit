@@ -124,7 +124,7 @@
         "Drawings: trend line, ray, extended line, rectangle, horizontal line and ray.",
         "VWAP with bands, anchored, rolling and from earnings dates; sessions, killzones and opening range breakouts in New York time; a smart-money study.",
         "Machine-learning buy and sell signals with a read-out of how they would have done on the visible bars.",
-        "Your own Pine v5 or v6 indicators and strategies run on the chart. Anything that can't run is listed by line.",
+        "Your own Pine v5 or v6 indicators and strategies run on the chart. Anything that can't run is listed with its line, or for the whole script.",
         "Ten ready-made strategies to run on any chart. The Strategy Tester shows returns, drawdowns, a buy-and-hold comparison and a sortable trade list you can download.",
         "Run a strategy on the daily chart of a future, a forex pair or a US share. Futures use the contract's own tick size and point value.",
         "Live US stock charts with your Alpaca account connected: today's daily candle as it forms, and 1, 5, 15 and 30 minute charts through the trading day.",
@@ -232,10 +232,10 @@
     {
       "id": "apollo",
       "title": "Apollo assistant",
-      "lead": "An assistant beside your work that turns an idea into a strategy you can test. You confirm every change.",
+      "lead": "An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve.",
       "items": [
         "Describe an idea in plain words and get a Builder rule part, or a Pine script that's checked before you see it.",
-        "It fills in Builder settings for you to review, and asks before it compiles or starts a run.",
+        "A strategy it drafts opens in Builder with one click, where you set the market and the stop loss. It asks before it compiles or starts a run.",
         "It recommends a validation workflow for your market and timeframe, and reads your strategy's results with you: the same figures and trades you see.",
         "It proposes one chart change at a time, shown as a card you apply yourself.",
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",

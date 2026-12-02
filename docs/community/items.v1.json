@@ -101,7 +101,7 @@
    "id": "3eb277e0d96318f3f6d1b284a444e5720f0f80e1fba54d4187cd281c4064cf17",
    "kind": "indicator",
    "title": "Relative Liquidity Index",
-   "description": "Trend indicator. Open-source Pine code under the MPL-2.0 licence. It draws in its own pane.",
+   "description": "Volatility indicator. Open-source Pine code under the MPL-2.0 licence. It draws in its own pane.",
    "author": {
     "name": "Trader Cockpit",
     "handle": "trader-cockpit-b2cfa4"

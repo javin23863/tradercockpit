@@ -22,7 +22,7 @@
  },
  "how-to/index.html": {
   "title": "How-To Guides: Backtest, Stress-Test and Read a Strategy",
-  "description": "Step-by-step guides to reading a backtest: Monte Carlo results, validation reports, result metrics and chart evidence.",
+  "description": "Step-by-step guides to building, backtesting and stress-testing a strategy in Trader Cockpit, and to reading the result.",
   "h1": "How-to guides"
  },
  "methods/index.html": {
@@ -45,7 +45,7 @@
  },
  "support/faq.html": {
   "title": "Trader Cockpit FAQ",
-  "description": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data, paper trading and how to read a result.",
+  "description": "Answers about Trader Cockpit: markets (stocks, ETFs, forex, futures, crypto), MetaTrader 5, plans, data and paper trading.",
   "h1": "Trader Cockpit FAQ"
  },
  "trust/index.html": {
@@ -161,7 +161,7 @@
  },
  "examples/holdout-selection.html": {
   "title": "Example: The Best Backtest Meets Unseen Data",
-  "description": "A worked example: 256 candidates, one winner, and what happens when the winner meets data it never saw.",
+  "description": "A worked example: 256 made-up candidates, one winner, and the checks to run before you trust it on data it never saw.",
   "h1": "Example: when the best backtest meets unseen data"
  },
  "examples/replay-boundary.html": {

@@ -35,7 +35,7 @@ def render_related(items: list[dict]) -> str:
 FEATURES = {
     "monte-carlo": ("results", "Results", "Results runs Monte Carlo tests on a strategy's own trades and shows the spread of outcomes."),
     "out-of-sample": ("workflows", "Workflows and robustness checks", "Workflows hold back out-of-sample periods and test a strategy on them without you setting up each run."),
-    "walk-forward": ("workflows", "Workflows and robustness checks", "Workflows run walk-forward windows and recompute them when you change the windows."),
+    "walk-forward": ("workflows", "Workflows and robustness checks", "A walk-forward test step saves its runs with the strategy. In Results, the Walk-forward tab lets you pick a run and see its periods; change the pass rule or the checks and it works the result out again."),
     "parameter-robustness": ("workflows", "Workflows and robustness checks", "Robustness checks retest a strategy on other markets, other timeframes and with slippage."),
     "drawdown": ("results", "Results", "Results shows each strategy's drawdown beside its trades, equity and results by period."),
     "selection-bias": ("workflows", "Workflows and robustness checks", "After a search, workflows put every kept strategy through tests it was not built on."),
