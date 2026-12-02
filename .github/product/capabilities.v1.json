@@ -63,7 +63,7 @@
         {
           "src": "assets/features/stress-tests.webp",
           "alt": "Builder’s stress tests in three groups: finer price data, Monte Carlo trades manipulation and a leave-out test; other markets, switched on here, and a Monte Carlo retest; walk-forward optimization, a walk-forward matrix and a settings sweep",
-          "w": 1305,
+          "w": 1320,
           "h": 655,
           "phone": {
             "src": "assets/features/stress-phone.webp",
@@ -170,9 +170,9 @@
         },
         {
           "src": "assets/features/watchlist.webp",
-          "alt": "The Markets watchlist beside a chart: indices, stocks and futures, each with its last daily close and the day’s change",
-          "w": 1000,
-          "h": 942
+          "alt": "The Markets watchlist: indices, stocks and futures, each with its last daily close and the day’s change",
+          "w": 280,
+          "h": 985
         },
         {
           "src": "assets/features/drawings-crop.webp",
