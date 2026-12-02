@@ -330,8 +330,8 @@
     },
     "sitemap.xml": {
       "before_sha256": "215884f91bd39f79113c7fa0171bd6c4de332562669700a2ea63f3b32797b6b7",
-      "after_sha256": "aac7b7aa3b69ab4de1beb2a80ab318638d23133a436c4c82078a1581ef8b79fe",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists."
+      "after_sha256": "e83c586cf0ca54fb7189a86047cabb651d25bab8773837b140a019d804337bd7",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists. S/R Levels taken off the site: its code carries its author's notice against redistribution"
     },
     "assets/site-search.js": {
       "before_sha256": "4bc0d26ee9e1e6f3bd35aaecb279c052573d213cf056b01a7d62b430d06ba486",
@@ -357,8 +357,8 @@
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "0883e219a4de4f54425ec5761f66b70924154505484c1a007cc949e0c53c6e21",
     "assets/features/footprint.webp": "0d11366033351595c33f283005b5147ad94f9ad962b05a86d467ab1dd6b3707e",
-    "community/index.html": "0ca094c4d12840e77d3c7491627e96999e59af1f0a5b4ec2eabcc9863cdea36b",
-    "community/items.v1.json": "52437c8f6d9aad233b6adc494b1d504073c7a0880d6e66ff62b5dfbbaf555f4e",
+    "community/index.html": "f35714ea16b00c027fd95b78a937d1cc39e64e0961e4fc6470ebb8d3090c5fd0",
+    "community/items.v1.json": "648075bc5042604dd69e7756506782a64bab11d3e3809c81a91c396a7865a898",
     "community/indicators/close-strength/index.html": "627f30d22d45e0ecb5b3147be12f8f0854790bdf648bb40150b4e5cc851f58bc",
     "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": "9ae1bbebaf51bebb3e02b3b8de7cb46f9c5be39901908f4092cdabfceb370886",
     "community/indicators/custom-session-ohl/index.html": "fbbdeaacf503b488a25f3d1211e1d6aabda0c3ae727c2ac905321551308fac44",
@@ -372,7 +372,6 @@
     "community/indicators/r2-adaptive-regression/index.html": "28e6521e719dddb2c9d330d6c83b91ab6c2a2f1f78fc52e477668587d93f42bd",
     "community/indicators/relative-liquidity-index/index.html": "4ba1bb8fe69e629e2b4e7aa7a2512dd1c1c0de922eb55f101dce7486d908a460",
     "community/indicators/rsi-emas-for-bootsie-strategy/index.html": "39585f3adbc57a1cf04d479dca02e2a4a0b07b49fe36d40a3ab1ecbc7fe92cc3",
-    "community/indicators/s-r-levels/index.html": "1309174cd7fba24fbf59ea6b13a820784dfdf758903d5d289a9bfda240d86556",
     "community/indicators/sma-50-100-150-200-ssma-360/index.html": "570aef1fde179a06994e86b716c339e36aa0975ab9d82ea0f8803a318a9a80c0",
     "community/indicators/standardized-ma-difference/index.html": "915b7a705c9cccdbc3cc0f23afddd63a11f9f9a4aa9e48b0bcb93c9e4f7d7afc",
     "community/indicators/super-trend-bands-stbands/index.html": "d8430de4e81af8d5cbe8d25c8abfeb2f2eadc518bd83e69f59befc60ac02544e",
@@ -400,7 +399,7 @@
     "community/img/063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413.png": "50c6055a7dc22b2297462b8e3adc29a9c70df3331dc44e0b157ed0938676efc1",
     "community/img/18dd2fabd8e3e2758e816a5515e2c519b12f4bd43f76059fb8f16d2515fcf8cb.png": "ce08a9a6aeabfe158870e9237ff219560e9ee5220c3bcb7cd142b35d2ffce780",
     "community/img/3644b0e48067969c2ccaf1d72009ef96394e93bbfa9791856c8ee795cd70c926.png": "4ba6df96c1c79616184791d4179fb8ec740cdfc808213ca122e935c5869b7526",
-    "community/authors/trader-cockpit-b2cfa4/index.html": "7eefba081984b6d781b9f39a45bffd433bc65f3de945ac94facf4b5eaaf700b8",
+    "community/authors/trader-cockpit-b2cfa4/index.html": "a7385298d0b093a601d108594af35221b6c566771b25b2fdfad7ca1126a80cb7",
     "community/strategies/bottom-of-the-10-day-range/index.html": "ac6912f9fd5166b9a8c0d01f865565585ca5905e13c727824d1262f3aa79dec0",
     "community/strategies/seven-day-low-in-an-uptrend/index.html": "765df9c7635aa85d90f587009248b4b8303b9935145c04e18642651d97f2d1c4",
     "community/strategies/sharp-drop-rebound/index.html": "7d3c19e604c47666a05a703078c3c379e6c22fdbdfdaf64721edaffe09933acb",
@@ -491,6 +490,7 @@
     "assets/site-v2.css",
     "community/img/0e9d01adfdd0378140b88f96c5732a70a66a1f5027f7c9439fe0a1078ae20f68.png",
     "community/img/1babc264140e5e32df702a2e0daf41ae04e084f62052edba31c55d3518b22d46.png",
+    "community/indicators/s-r-levels/index.html",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html",
     "community/strategies/200-day-breakout-tested-on-es/index.html"
   ]

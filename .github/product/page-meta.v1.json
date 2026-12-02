@@ -216,9 +216,6 @@
  "community/indicators/rsi-emas-for-bootsie-strategy/index.html": {
   "description": "Draws 6 lines and levels in its own pane under the chart: an RSI and five EMAs of price scaled to the same 0 to 100 range."
  },
- "community/indicators/s-r-levels/index.html": {
-  "description": "Draws marks on bars and levels on the price chart: a line and a price label at each swing high and swing low."
- },
  "community/indicators/sma-50-100-150-200-ssma-360/index.html": {
   "description": "Draws 5 lines on the price chart. Lines: SMA 50, SMA 100, SMA 150, SMA 200 and SSMA 360."
  },
