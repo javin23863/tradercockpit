@@ -157,13 +157,14 @@
         },
         {
           "src": "assets/features/charts-multi.webp",
-          "alt": "Four charts at once: ETH, BTC, SOL and XRP on hourly candles",
+          "alt": "Four live charts in one 2 by 2 layout: AAPL on 1-minute bars, EURUSD and US500 on 15-minute bars from a MetaTrader 5 demo account, and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
           "w": 1800,
-          "h": 1125,
+          "h": 1034,
           "phone": {
             "src": "assets/features/multi-phone.webp",
-            "w": 960,
-            "h": 630
+            "alt": "Two of the four charts in the layout: AAPL on 1-minute bars and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
+            "w": 727,
+            "h": 984
           }
         },
         {
@@ -185,16 +186,16 @@
           }
         },
         {
+          "src": "assets/features/alerts-crop.webp",
+          "alt": "The Create alert dialog on AAPL: an alert when RSI is greater than 70, once only, expiring after one month, with a toast, a sound and a Windows notice. Its own lines say alerts run while Trader Cockpit is open, and that an indicator alert checks each closed bar, so it never fires on a bar that is still forming.",
+          "w": 462,
+          "h": 874
+        },
+        {
           "src": "assets/features/drawings-crop.webp",
           "alt": "A trend line, a rectangle and a dashed horizontal line drawn on an AAPL daily chart",
           "w": 1500,
           "h": 722
-        },
-        {
-          "src": "assets/features/alerts-crop.webp",
-          "alt": "The alert dialog for a price alert on BTC/USD",
-          "w": 715,
-          "h": 1260
         },
         {
           "src": "assets/features/pine-editor.webp",
@@ -210,7 +211,7 @@
       "lead": "See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected.",
       "items": [
         "Footprint with per-bar delta and volume, value area, stacked imbalance and row size in ticks.",
-        "On a live US stock's 1, 5, 15 and 30 minute charts, a trade counts as a buy at or above the ask and a sell at or below the bid. Most of the shares it shows have no side. They count in volume and the profile but not in delta, and the chart's key says so.",
+        "On a live US stock's 1, 5, 15 and 30 minute charts while the market is open, the footprint reads one US exchange's trades: a trade counts as a buy at or above that exchange's ask and a sell at or below its bid at that moment. Most of the shares it shows have no side. They count in volume and the profile but not in delta, and the chart's key says so.",
         "TPO market profile, with letters, colours by time, volume, trades or delta, and trading hours.",
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
         "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
@@ -222,13 +223,26 @@
       "shots": [
         {
           "src": "assets/features/footprint.webp",
-          "alt": "A BTC/USD footprint chart with bid and ask volume inside each bar and stacked imbalances marked",
-          "w": 1540,
-          "h": 690,
+          "alt": "A BTC/USD footprint on a 1-minute chart: sell and buy volume at each price inside every bar, the busiest price and the value area marked, and under each bar its sell and buy totals, delta and volume",
+          "w": 1447,
+          "h": 605,
           "phone": {
-            "src": "assets/features/footprint-crop.webp",
-            "w": 890,
-            "h": 380
+            "src": "assets/features/footprint-phone.webp",
+            "alt": "The latest four bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
+            "w": 481,
+            "h": 232
+          }
+        },
+        {
+          "src": "assets/features/footprint-crop.webp",
+          "alt": "A footprint on AAPL’s live 1-minute chart while the US market is open: five bars with the shares sold and bought at each price, and under each bar its sell and buy totals, delta and volume, such as 549 sold, 18 bought, delta −531 and volume 11K",
+          "w": 377,
+          "h": 478,
+          "tile": {
+            "src": "assets/features/footprint-tile.webp",
+            "alt": "Five bars of an AAPL 1-minute footprint: the shares sold and bought at each price, and under each bar its delta and volume",
+            "w": 377,
+            "h": 260
           }
         },
         {
@@ -556,13 +570,14 @@
     {
       "label": "Charts",
       "src": "assets/features/charts-multi.webp",
-      "alt": "Four charts at once in Trader Cockpit: ETH, BTC, SOL and XRP on hourly candles",
+      "alt": "Four live charts in one 2 by 2 layout: AAPL on 1-minute bars, EURUSD and US500 on 15-minute bars from a MetaTrader 5 demo account, and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
       "w": 1800,
-      "h": 1125,
+      "h": 1034,
       "phone": {
         "src": "assets/features/multi-phone.webp",
-        "w": 960,
-        "h": 630
+        "alt": "Two of the four charts in the layout: AAPL on 1-minute bars and BTC/USD on 15-minute bars from Coinbase, each with its latest price on the scale",
+        "w": 727,
+        "h": 984
       }
     },
     {
@@ -588,13 +603,14 @@
     {
       "label": "Order flow",
       "src": "assets/features/footprint.webp",
-      "alt": "A BTC/USD footprint chart with bid and ask volume inside each bar and stacked imbalances marked",
-      "w": 1540,
-      "h": 690,
+      "alt": "A BTC/USD footprint on a 1-minute chart: sell and buy volume at each price inside every bar, the busiest price and the value area marked, and under each bar its sell and buy totals, delta and volume",
+      "w": 1447,
+      "h": 605,
       "phone": {
-        "src": "assets/features/footprint-crop.webp",
-        "w": 890,
-        "h": 380
+        "src": "assets/features/footprint-phone.webp",
+        "alt": "The latest four bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
+        "w": 481,
+        "h": 232
       }
     }
   ],

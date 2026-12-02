@@ -152,7 +152,7 @@ HOME_BANDS=[
     ('Take it with you','Your own Pine scripts run on the chart. Strategies go out the other way: retest on TradingView’s bar-close timing and export as Pine, or take the rules as MetaTrader or EasyLanguage code.','exports','assets/features/pine-editor.webp','split'),
 ]
 HOME_TRIO=[
-    ('order-flow','assets/features/footprint-crop.webp','Order flow','Footprint on crypto and live US stock charts. TPO and volume profiles and an order book heatmap on crypto.'),
+    ('order-flow','assets/features/footprint-tile.webp','Order flow','Footprint on crypto and live US stock charts. TPO and volume profiles and an order book heatmap on crypto.'),
     ('paper','assets/features/paper-tile.webp','Paper trading','Buy and sell from the chart with simulated money at live prices, or practice on history in Bar Replay.'),
     ('charts','assets/features/watchlist-tile.webp','Watchlists','Several lists with live prices, flags and notes, and one click to the chart.'),
 ]
