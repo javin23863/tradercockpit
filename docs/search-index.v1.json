@@ -544,7 +544,7 @@
     },
     {
       "id": "how-to.backtest-a-strategy-without-code",
-      "title": "How to Backtest a Strategy Without Code",
+      "title": "How to backtest a strategy without code",
       "path": "how-to/backtest-a-strategy-without-code.html",
       "kind": "how-to",
       "summary": "Backtest without writing code: save a market, enter your real costs, let Builder search rule combinations, then read every trade before you trust a result.",
@@ -558,7 +558,7 @@
     },
     {
       "id": "how-to.robustness-test-a-trading-strategy",
-      "title": "How to Robustness Test a Trading Strategy",
+      "title": "How to robustness test a trading strategy",
       "path": "how-to/robustness-test-a-trading-strategy.html",
       "kind": "how-to",
       "summary": "Run a strategy through held-back dates, other markets, other timeframes, worse slippage and Monte Carlo, in order, and see why each weak one dropped out.",
@@ -574,7 +574,7 @@
     },
     {
       "id": "how-to.walk-forward-test-a-strategy",
-      "title": "How to Walk-Forward Test a Trading Strategy",
+      "title": "How to walk-forward test a trading strategy",
       "path": "how-to/walk-forward-test-a-strategy.html",
       "kind": "how-to",
       "summary": "Walk-forward testing re-fits a strategy on one window and trades it on the next, over and over. How to set the windows, run it and read the score.",
@@ -588,7 +588,7 @@
     },
     {
       "id": "how-to.backtest-pine-script-on-your-own-data",
-      "title": "How to Backtest Pine Script on Your Own Data",
+      "title": "How to backtest Pine Script on your own data",
       "path": "how-to/backtest-pine-script-on-your-own-data.html",
       "kind": "how-to",
       "summary": "Run a Pine strategy on your own bars: put the data on a chart, open the Pine Script panel, paste the script and read the Strategy Tester’s list of trades.",
@@ -602,7 +602,7 @@
     },
     {
       "id": "how-to.export-a-strategy-to-pine-script",
-      "title": "How to Export a Strategy to Pine Script",
+      "title": "How to export a strategy to Pine Script",
       "path": "how-to/export-a-strategy-to-pine-script.html",
       "kind": "how-to",
       "summary": "Take a strategy you built without code to TradingView: retest it on bar-close timing, save it as Pine Script v6, and see why an export can be refused.",
@@ -616,7 +616,7 @@
     },
     {
       "id": "how-to.test-a-strategy-against-prop-firm-rules",
-      "title": "How to Test a Strategy Against Prop Firm Rules",
+      "title": "How to test a strategy against prop firm rules",
       "path": "how-to/test-a-strategy-against-prop-firm-rules.html",
       "kind": "how-to",
       "summary": "Replay your backtested trades against a futures prop firm challenge: profit target, maximum loss, daily loss limit and days to pass, with a pass chance.",
@@ -631,7 +631,7 @@
     },
     {
       "id": "how-to.read-a-footprint-chart",
-      "title": "How to Read a Footprint Chart",
+      "title": "How to read a footprint chart",
       "path": "how-to/read-a-footprint-chart.html",
       "kind": "how-to",
       "summary": "A footprint chart shows what traded at each price inside a bar, split into selling and buying. Turn one on for Bitcoin and other crypto and read it row by row.",
@@ -647,7 +647,7 @@
     },
     {
       "id": "how-to.paper-trade-crypto",
-      "title": "How to Paper Trade Crypto on Live Prices",
+      "title": "How to paper trade crypto on live prices",
       "path": "how-to/paper-trade-crypto.html",
       "kind": "how-to",
       "summary": "Paper trade Bitcoin and other crypto on live prices with simulated money and no exchange account: market, limit and stop orders, exits, and an account record.",
@@ -663,7 +663,7 @@
     },
     {
       "id": "how-to.import-price-data-from-csv",
-      "title": "How to Import CSV Price Data for Backtesting",
+      "title": "How to import CSV price data for backtesting",
       "path": "how-to/import-price-data-from-csv.html",
       "kind": "how-to",
       "summary": "Bring your own price history into the app: import a CSV, TSV or TradingView chart export, set the time zone, save it and use it in charts and backtests.",
@@ -679,7 +679,7 @@
     },
     {
       "id": "how-to.turn-a-trading-idea-into-a-strategy",
-      "title": "How to Turn a Trading Idea Into a Strategy",
+      "title": "How to turn a trading idea into a strategy",
       "path": "how-to/turn-a-trading-idea-into-a-strategy.html",
       "kind": "how-to",
       "summary": "Describe a trading idea in plain words and get a strategy you can backtest. Apollo drafts the rules and fills in Builder’s settings. You approve every change.",
@@ -694,7 +694,7 @@
     },
     {
       "id": "how-to.practise-trading-with-bar-replay",
-      "title": "Bar Replay: Practise on Historical Data",
+      "title": "Bar Replay: practise on historical data",
       "path": "how-to/practise-trading-with-bar-replay.html",
       "kind": "how-to",
       "summary": "Replay a chart bar by bar and place paper orders that fill only on bars you have already seen. The steps, the fill rules, and how to pick a practice back up.",
@@ -709,7 +709,7 @@
     },
     {
       "id": "how-to.volume-profile-vs-tpo-market-profile",
-      "title": "Volume Profile vs TPO Market Profile",
+      "title": "Volume profile vs TPO market profile",
       "path": "how-to/volume-profile-vs-tpo-market-profile.html",
       "kind": "how-to",
       "summary": "Volume profile counts what traded at each price; TPO counts the time spent there. Add both to a chart, set the value area, and read where they disagree.",
@@ -726,7 +726,7 @@
     },
     {
       "id": "how-to.add-open-source-pine-indicators-to-a-chart",
-      "title": "How to Add Open-Source Pine Indicators",
+      "title": "How to add open-source Pine indicators",
       "path": "how-to/add-open-source-pine-indicators-to-a-chart.html",
       "kind": "how-to",
       "summary": "Nearly 1,000 open-source Pine indicators come with Trader Cockpit. Find one in Community or the Indicators dialog, add it to your chart, and edit its code.",
@@ -740,7 +740,7 @@
     },
     {
       "id": "how-to.download-free-crypto-historical-data",
-      "title": "How to Download Free Crypto Historical Data",
+      "title": "How to download free crypto historical data",
       "path": "how-to/download-free-crypto-historical-data.html",
       "kind": "how-to",
       "summary": "Save Coinbase or Kraken candles at any timeframe with no exchange account, then chart them, download them as CSV or backtest them. Steps and the real limits.",
@@ -755,7 +755,7 @@
     },
     {
       "id": "how-to.read-an-order-book-heatmap",
-      "title": "How to Read an Order Book Heatmap",
+      "title": "How to read an order book heatmap",
       "path": "how-to/read-an-order-book-heatmap.html",
       "kind": "how-to",
       "summary": "Add an order book heatmap to a Coinbase or Kraken chart: resting bids and offers at each price over time, executed volume dots, walls, pulls and sweeps.",
@@ -771,7 +771,7 @@
     },
     {
       "id": "how-to.cumulative-volume-delta-explained",
-      "title": "Cumulative Volume Delta (CVD) Explained",
+      "title": "Cumulative volume delta (CVD) explained",
       "path": "how-to/cumulative-volume-delta-explained.html",
       "kind": "how-to",
       "summary": "Delta is buying minus selling inside a bar; CVD adds it up through the session. How to get the trade prints, add delta and CVD to a chart, and read them.",
@@ -787,7 +787,7 @@
     },
     {
       "id": "how-to.build-a-portfolio-of-trading-strategies",
-      "title": "How to Build a Portfolio of Trading Strategies",
+      "title": "How to build a portfolio of trading strategies",
       "path": "how-to/build-a-portfolio-of-trading-strategies.html",
       "kind": "how-to",
       "summary": "Combine saved strategies into one portfolio: let Auto build search for low-correlation sets, or set each weight in Compose and find the best weights.",
@@ -802,7 +802,7 @@
     },
     {
       "id": "how-to.keep-a-trading-journal",
-      "title": "How to Keep a Trading Journal",
+      "title": "How to keep a trading journal",
       "path": "how-to/keep-a-trading-journal.html",
       "kind": "how-to",
       "summary": "Record every trade in a journal on your PC: paper fills land by themselves, statements import, and each trade gets a rating, tags, mistakes and notes.",
@@ -818,7 +818,7 @@
     },
     {
       "id": "how-to.genetic-algorithm-strategy-search",
-      "title": "How to Run a Genetic Algorithm Strategy Search",
+      "title": "How to run a genetic algorithm strategy search",
       "path": "how-to/genetic-algorithm-strategy-search.html",
       "kind": "how-to",
       "summary": "Set Builder’s search to Genetic evolution, choose the rule parts and keep rules, and run it. Each generation crosses and mutates the fittest strategies.",
@@ -833,7 +833,7 @@
     },
     {
       "id": "how-to.set-commission-spread-and-slippage",
-      "title": "Commission, Spread and Slippage in a Backtest",
+      "title": "Commission, spread and slippage in a backtest",
       "path": "how-to/set-commission-spread-and-slippage.html",
       "kind": "how-to",
       "summary": "Where to set commission, spread, slippage and swap for a backtest, what Use this market fills in, and how to stress-test a strategy against worse costs.",

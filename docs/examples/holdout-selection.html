@@ -22,13 +22,7 @@
       <article class="article-main">
         <section class="article-section" id="question"><h2>Define the question before seeing the reserved evidence.</h2><p>Suppose a researcher compares 256 synthetic candidates and chooses one using a development-only score. The question is not “did the winner look good?” The question is whether the selected candidate still looks structurally consistent when evaluated on information that did not participate in selection.</p></section>
         <section class="article-section" id="selection"><h2>One winner came from a family of 256.</h2><p>The selected candidate is shown in context because the number of alternatives matters. A best-looking synthetic score can become more extreme simply because more candidates were searched.</p>
-          <div class="example-flow" aria-label="Synthetic research evidence chain">
-            <div class="example-stage"><b>256</b><span>synthetic candidates searched</span></div>
-            <div class="example-arrow" aria-hidden="true">→</div>
-            <div class="example-stage"><b>1</b><span>development-selected candidate</span></div>
-            <div class="example-arrow" aria-hidden="true">→</div>
-            <div class="example-stage"><b>0</b><span>holdout feedback loops before selection</span></div>
-          </div>
+          <ul><li><strong>256</strong> synthetic candidates searched</li><li><strong>1</strong> development-selected candidate</li><li><strong>0</strong> holdout feedback loops before selection</li></ul>
         </section>
         <section class="article-section" id="holdout"><h2>Keep the evaluation information on the other side of the boundary.</h2><p>In this example, the held-out region is not consulted while the candidate family is being compared. That preserves the meaning of the later check better than repeatedly peeking at the holdout and then changing the selection.</p></section>
         <section class="article-section" id="walk-forward"><h2>One holdout split is not the whole argument.</h2><p>The case then asks whether the conclusion depends heavily on one cutoff. Rolling and anchored synthetic windows provide several ordered train/evaluate partitions so consistency across time can be inspected without pretending those partitions are independent copies of the future.</p></section>        <section class="article-section" id="monte-carlo"><h2>Ask how much the conclusion depends on one ordering.</h2><p>Monte Carlo or resampling methods can explore alternative synthetic paths under stated assumptions. In this case they are used to ask a sensitivity question about sequence and distribution—not to produce a forecast or probability of profit.</p><a class="deep-link" href="../how-to/read-monte-carlo.html">Use the Monte Carlo interpretation How-To</a></section>

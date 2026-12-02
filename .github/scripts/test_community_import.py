@@ -55,4 +55,9 @@ class ImportTests(unittest.TestCase):
         g.import_items('https://accounts.example.com/v1/community/items')
         self.assertEqual([r['id'] for r in self.items()],[A])
 
+    def test_shown_titles_lose_credits(self):
+        self.assertEqual(g.shown('John F. Ehlers - Zero Mean Roofing Filter'),'Zero Mean Roofing Filter')
+        self.assertEqual(g.shown('Colored ADX & DI Crossings w/ Options - Llipe'),'Colored ADX & DI Crossings with Options')
+        for keep in ('trend-line and res-line','SMA 50 / 100 / 150 / 200 / SSMA 360','Detrended CVD (Z-Score Oscillator)'):self.assertEqual(g.shown(keep),keep)
+
 if __name__=='__main__':unittest.main(verbosity=2)

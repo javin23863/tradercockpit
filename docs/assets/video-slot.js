@@ -27,4 +27,14 @@
   }
 
   document.querySelectorAll('[data-video-slot]').forEach(initVideoSlot);
+
+  // Home's recorded clip plays only when asked: no browser controls over the picture, no autoplay.
+  document.querySelectorAll('[data-clip-play]').forEach((button) => {
+    const video = button.closest('figure').querySelector('video');
+    if (!video) return;
+    button.hidden = false;
+    button.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
+    video.addEventListener('play', () => { button.textContent = 'Pause'; });
+    video.addEventListener('pause', () => { button.textContent = 'Play'; });
+  });
 })();

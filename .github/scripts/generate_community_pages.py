@@ -47,6 +47,13 @@ def link_text(text):
     """Plain text with newlines kept; https links become links."""
     return re.sub(r'https://[^\s<>"]+',lambda m:f'<a href="{m[0]}" rel="nofollow ugc noopener">{m[0]}</a>',e(text)).replace('\n','<br>')
 
+def shown(title):
+    """Everything shown is Trader Cockpit's: a title loses a credit ("John F. Ehlers - ", " - Llipe") and "w/". The page path keeps the stored title.
+    shortcut: matches a 2-3 word capitalised name before " - " or one word after it; a new credit pattern needs a line here."""
+    t=re.sub(r'\s+w/\s+',' with ',title)
+    t=re.sub(r'^(?:[A-Z][\w.]*\s+){2,3}-\s+','',t)
+    return re.sub(r'\s+-\s+\w+$','',t)
+
 def where(i):return ' · '.join(x for x in (i.get('market'),i.get('timeframe')) if x)
 
 def shell(rel,title,desc,main):
@@ -66,7 +73,7 @@ def href(frm,rel):return '../'*frm.count('/')+url_of(rel)
 def card(i,frm):
     pic=f'<figure class="shot"><img src="{href(frm,"community/"+i["image"])}" alt="" loading="lazy"></figure>' if i.get('image') else ''
     meta=where(i) or (f'Pine indicator, {i["indicator"]["licence"]}' if i['kind']=='indicator' and i.get('indicator',{}).get('licence') else '')
-    return f'<li><a href="{href(frm,i["_rel"])}">{pic}<strong>{e(i["title"])}</strong><span>by {e(i["author"]["name"])}'+(f'. {e(meta)}' if meta else '')+'</span></a></li>'
+    return f'<li><a href="{href(frm,i["_rel"])}">{pic}<strong>{e(shown(i["title"]))}</strong><span>by {e(i["author"]["name"])}'+(f'. {e(meta)}' if meta else '')+'</span></a></li>'
 
 def note(kind,frm):
     """The web shows a few of the app's indicators; the count of all of them comes from capabilities.v1.json."""
@@ -114,15 +121,15 @@ def described(i):
 
 def item_page(i):
     rel=i['_rel'];root='../'*rel.count('/')
-    a=i['author'];pic=f'<figure class="shot"><img src="{root}community/{e(i["image"])}" alt="{e(i["title"])}"></figure>' if i.get('image') else ''
+    a=i['author'];pic=f'<figure class="shot"><img src="{root}community/{e(i["image"])}" alt="{e(shown(i["title"]))}"></figure>' if i.get('image') else ''
     meta=''.join(f'<span>{e(v)}</span>' for v in (day(i['published_at']),where(i)) if v)
     go,label=cta(root)
-    main=(f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><p class="breadcrumb"><a href="{root}community/#{FOLDER[i["kind"]]}">{KINDS[i["kind"]]}</a></p><h1>{e(i["title"])}</h1>'
+    main=(f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><p class="breadcrumb"><a href="{root}community/#{FOLDER[i["kind"]]}">{KINDS[i["kind"]]}</a></p><h1>{e(shown(i["title"]))}</h1>'
           f'<p class="lead">{link_text(described(i))}</p><p class="article-meta"><span>by <a href="{href(rel,author_rel(a))}">{e(a["name"])}</a></span>{meta}</p>'
           f'<div class="actions"><a class="btn primary" href="{go}">{label}</a></div></header><div class="prose">{pic}{body(i)}</div></div></main>')
     # The description is the item's own first sentence, so each page's preview says what it is.
-    first=re.split(r'(?<=[.!?])\s',i.get('description','').replace('\n',' ').strip())[0][:155] or f'{i["title"]} on Trader Cockpit Community.'
-    return rel,shell(rel,i['title']+(': Pine Indicator' if i['kind']=='indicator' else ': Strategy Backtest' if i['kind']=='strategy' else '')+' | Trader Cockpit',first,main)
+    first=re.split(r'(?<=[.!?])\s',i.get('description','').replace('\n',' ').strip())[0][:155] or f'{shown(i["title"])} on Trader Cockpit Community.'
+    return rel,shell(rel,shown(i['title'])+(': Pine Indicator' if i['kind']=='indicator' else ': Strategy Backtest' if i['kind']=='strategy' else '')+' | Trader Cockpit',first,main)
 
 def author_rel(a):return f'community/authors/{a["handle"]}/index.html'
 
