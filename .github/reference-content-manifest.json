@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "a1437cf5158d768ccb8f77d1ef85fe214e71b91b2132500308037a9403a20da7",
+  "home_sha256": "3d8581f7d5f369cb8d1b5e6eeaf68ae827a1dfcc4cdfcf8fd67fb4360d7b5bda",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -352,7 +352,7 @@
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "199f2b3f92e01131e88d838f0531d6f44aaaec663ec39bcc30f427e70a446afa",
-    "features/index.html": "a20f6ae9995d8225184028f30438f0455afcf53b52dffba27bda51719169c135",
+    "features/index.html": "dd0a4bf3aaa01e4b447dd25e100dc206ea876d4e95cf375e98ef0652b8619ccc",
     "early-access.html": "70eb476a81a6b1800d7fff97e2e517915217c035b917e1b07ad9d63f2a263767",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "0883e219a4de4f54425ec5761f66b70924154505484c1a007cc949e0c53c6e21",

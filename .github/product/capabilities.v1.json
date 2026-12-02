@@ -53,12 +53,12 @@
         {
           "src": "assets/features/workflow-steps.webp",
           "alt": "A copy of the ready-made EUR/USD 1-hour workflow, stopped, with its 16 steps in order. Each card says how many times its step ran. Past OOS dropped the one strategy that reached it, and the checks after it had nothing to test or were switched off, so no strategy came through.",
-          "caption": "A copy of the ready-made EUR/USD 1-hour workflow, run on saved EURUSD hourly bars from November 2017 to November 2023, with its build set to stop at 8 strategies. The build kept 8. One passed the later held-back period and none passed the earlier one, so the remaining checks had nothing to test. A card’s passes count how many times that step ran, not strategies.",
+          "caption": "A copy of the ready-made EUR/USD 1-hour workflow, run on six years of saved EURUSD hourly bars, with its build set to stop at 8 strategies. The build kept 8. One passed the later held-back period and none passed the earlier one, so the remaining checks had nothing to test. A card’s passes count how many times that step ran, not strategies.",
           "w": 1546,
           "h": 354,
           "phone": {
             "src": "assets/features/workflow-phone.webp",
-            "alt": "The first six step cards: Build strategies ran twice and Future OOS once, Past OOS dropped the one strategy that reached it, and the Monte Carlo steps below had nothing to test or were switched off.",
+            "alt": "Six of the 16 step cards, steps 1 to 3 and 9 to 11: Build strategies ran twice and Future OOS once, Past OOS dropped the one strategy that reached it, and the Monte Carlo steps below had nothing to test or were switched off.",
             "w": 530,
             "h": 300
           }
