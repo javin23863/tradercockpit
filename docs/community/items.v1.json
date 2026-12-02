@@ -304,27 +304,6 @@
    }
   },
   {
-   "id": "1d0055dd87406da0826e3e2af8bf92717caf754e11b4df9dd67ecb3c15705706",
-   "kind": "indicator",
-   "title": "S/R Levels",
-   "description": "Levels and structure indicator. Open-source Pine code under the MPL-2.0 licence. It draws on the price chart.",
-   "author": {
-    "name": "Trader Cockpit",
-    "handle": "tradercockpit"
-   },
-   "published_at": "2026-03-16T14:33:19Z",
-   "market": null,
-   "timeframe": null,
-   "image": null,
-   "indicator": {
-    "code": "// This source code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/\n// ©Trade Confident\n\n// License Agreement: You are granted a personal license agreement to the following script for use on ONE TrdingView account. \n// You may NOT resell or distribute this script in any way, this is strictly prohibited and is tracked on TradingView.\n// PLEASE READ: We will take legal action if this script is shared with another TradingView account or modified and reposted on TradingView IN ANY WAY.\n\n//@version=5\nindicator('S/R Levels', overlay=true)\nclrup = input.color(#ee2323,\"\",inline = \"ree\")\nclrdown = input.color(#20e482,\"\",inline = \"ree\")\n\n// Inputs\nlen = input(12, title='Pivot Length')\ndist = input(0.5, title='Distance from price to labels')\n// Pivot Points\nph = ta.pivothigh(len, len)\npl = ta.pivotlow(len, len)\n// Continuous Pivot Points Values\nph_fix = ta.valuewhen(ph, high[len], 0)\npl_fix = ta.valuewhen(pl, low[len], 0)\n// ATR\natr = ta.atr(21)\n// Pivot Labels\nph_val = math.round_to_mintick(high[len])\npl_val = math.round_to_mintick(low[len])\n\nline linph = na,linph := linph[1]\nline linpl = na,linpl := linpl[1]\nvar arrLin = array.new_line(0)\nif ph\n    label.new(bar_index[len], high[len] + atr * dist, style=label.style_label_down, color=color.rgb(29, 42, 57), textcolor=color.rgb(255, 255, 255), size=size.normal, text=str.tostring(ph_val, format.mintick))\n    linph := line.new(bar_index[len],high[len],bar_index,high[len],width = 2, color = clrup)\n    array.insert(arrLin,0,linph)\n\nif pl\n    label.new(bar_index[len], low[len] - atr * dist, style=label.style_label_up, color=color.rgb(29, 42, 57), textcolor=color.rgb(255, 255, 255), size=size.normal, text=str.tostring(pl_val, format.mintick))\n    linpl := line.new(bar_index[len],low[len],bar_index,low[len],width = 2,color = clrdown)\n    array.insert(arrLin,0,linpl)\n\n// Pivot Lines Plots\n//plot(ph_fix, offset=-len, style=plot.style_circles, color=color.new(color.red, 0), linewidth=2, title='Resistance')\n//plot(pl_fix, offset=-len, style=plot.style_circles, color=color.new(color.green, 0), linewidth=2, title='Support')\nline.set_x2(linph,bar_index-len)    \nline.set_x2(linpl,bar_index-len)    \n\nif array.size(arrLin) > 0\n    for i = 0  to array.size(arrLin) -1 \n        p  = array.get(arrLin,i)\n        if line.get_y1(p) >= close  \n            line.set_color(p,clrup)\n        else\n            line.set_color(p,clrdown)\n        ",
-    "licence": "MPL-2.0",
-    "version": "5",
-    "use_count": 0,
-    "code_link": "https://github.com/alboogycOdR/dev-projects/blob/main/tradingviewlabs/_SOURCECODES_/Pro_Indicator_Pack%20TradingView%2015%20indicators/Support-Resistance%20Levels.txt"
-   }
-  },
-  {
    "id": "c638c5d26fc84a9436f2ecfdaa45ae4918d6829379f25a0e051bb252ded6e48e",
    "kind": "indicator",
    "title": "Vaultfy Sentiment Apex",
