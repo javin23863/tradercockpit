@@ -22,16 +22,16 @@ KINDS={'strategy':'Strategies','indicator':'Indicators','idea':'Ideas'};FOLDER={
 BACKTEST_NOTE='Hypothetical backtest, not actual trading. Past results don’t predict future ones. Not financial advice.'
 ID=re.compile(r'[0-9a-f]{64}');HANDLE=re.compile(r'[a-z0-9-]{1,40}');IMAGE_TYPES={'image/png':'png','image/jpeg':'jpg'}
 MAX_IMAGE=5_000_000
-# Old live addresses with no page now: (old path, where it went, the link's words). Each gets a stub that sends visitors on.
-MOVED=(('community/strategies/200-day-breakout-tested-on-es/index.html','community/#strategies','See the strategies'),
-       ('community/strategies/20-50-moving-average-cross-tested-on-es/index.html','community/#strategies','See the strategies'),
-       ('community/authors/tradercockpit/index.html','community/authors/trader-cockpit-b2cfa4/','See everything Trader Cockpit published'))
+# Old live addresses with no page now: (old path, where it went, the link's words, the stub's heading). Each gets a stub that sends visitors on.
+MOVED=(('community/strategies/200-day-breakout-tested-on-es/index.html','community/#strategies','See the strategies','This strategy is no longer listed'),
+       ('community/strategies/20-50-moving-average-cross-tested-on-es/index.html','community/#strategies','See the strategies','This strategy is no longer listed'),
+       ('community/authors/tradercockpit/index.html','community/authors/trader-cockpit-b2cfa4/','See everything Trader Cockpit published','This page has moved'))
 # A search result's description for an item whose first sentence it shares with others, by item id. Kept here, not in
 # items.v1.json, because --import rebuilds service items from the service's own fields.
 SUMMARIES={
-    '3644b0e48067969c2ccaf1d72009ef96394e93bbfa9791856c8ee795cd70c926':'Buys MES, MNQ and MYM after a close in the bottom tenth of the 10-day range, only above the 200-day average. Rules and a 20-year daily backtest.',
-    '063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413':'Buys MES, MNQ and MYM after the lowest close in 7 days, only above the 200-day average; sells after the highest close in 7 days. 20-year daily backtest.',
-    '18dd2fabd8e3e2758e816a5515e2c519b12f4bd43f76059fb8f16d2515fcf8cb':'Buys MES, MNQ and MYM after a one-day fall of more than 1.5 ATR, only above the 200-day average. Rules and a 20-year daily backtest.',
+    '3644b0e48067969c2ccaf1d72009ef96394e93bbfa9791856c8ee795cd70c926':'Buys MES, MNQ and MYM after a close in the bottom tenth of the 10-day range, only above the 200-day average. 20-year daily test; micros began in 2019.',
+    '063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413':'Buys MES, MNQ and MYM after the lowest close in 7 days, above the 200-day average; sells after the highest. 20-year daily test; micros began in 2019.',
+    '18dd2fabd8e3e2758e816a5515e2c519b12f4bd43f76059fb8f16d2515fcf8cb':'Buys MES, MNQ and MYM after a one-day fall of more than 1.5 ATR, only above the 200-day average. Rules and a 20-year daily test; micros began in 2019.',
 }
 
 def slugify(text):return re.sub(r'[^a-z0-9]+','-',text.lower()).strip('-')[:60].strip('-')
@@ -166,11 +166,11 @@ def sitemap(rels):
     t=t.replace('</urlset>',''.join(f'  <url>\n    <loc>{SITE}{url_of(r)}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>\n' for r in rels)+'</urlset>')
     return search_metadata.sitemap(search_metadata.config(),t)
 
-def stub(old,target,words):
+def stub(old,target,words,heading):
     """A moved page: sends visitors on and names the new address as canonical. Not in the sitemap or the search index."""
     return (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url={href(old,target)}">\n'
-            f'<link rel="canonical" href="{SITE}{target.split("#")[0]}">\n<title>This page has moved | Trader Cockpit</title>\n</head>\n<body>\n'
-            f'<main><h1>This page has moved</h1><p><a href="{href(old,target)}">{words}</a></p></main>\n</body>\n</html>\n')
+            f'<link rel="canonical" href="{SITE}{target.split("#")[0]}">\n<title>{heading} | Trader Cockpit</title>\n</head>\n<body>\n'
+            f'<main><h1>{heading}</h1><p><a href="{href(old,target)}">{words}</a></p></main>\n</body>\n</html>\n')
 
 def build():
     items=with_paths(load());out={}
@@ -179,9 +179,9 @@ def build():
     for i in items:handles.setdefault(i['author']['handle'],[]).append(i)
     pages+=[author_page(h,rows) for h,rows in sorted(handles.items())]
     for rel,text in pages:out[rel]=text
-    for old,target,words in MOVED:
+    for old,target,words,heading in MOVED:
         assert old not in out and target.split('#')[0]+'index.html' in out,'a moved page must not be built and its target must be: '+old
-        out[old]=stub(old,target,words)
+        out[old]=stub(old,target,words,heading)
     out['sitemap.xml']=sitemap([r for r,_ in pages])
     return out
 

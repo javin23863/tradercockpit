@@ -44,7 +44,7 @@ FEATURES = {
     "regime-map": ("results", "Results", "Results breaks a strategy's results down by period and by market."),
 }
 # The how-to guide that does each idea in the app, linked in the guide's own h1 from "Do this in Trader Cockpit".
-GUIDES = {"walk-forward": "walk-forward-test-a-strategy", "monte-carlo": "robustness-test-a-trading-strategy", "parameter-robustness": "robustness-test-a-trading-strategy",
+GUIDES = {"walk-forward": "walk-forward-test-a-strategy", "monte-carlo": "robustness-test-a-trading-strategy",
           "out-of-sample": "robustness-test-a-trading-strategy", "selection-bias": "robustness-test-a-trading-strategy", "drawdown": "test-a-strategy-against-prop-firm-rules"}
 
 

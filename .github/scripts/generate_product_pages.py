@@ -99,7 +99,7 @@ def broker_lists(data):
 def a_id(area):return e(area['id'])
 
 # The how-to guide that does each Features area in the app (an area with no matching guide has none).
-AREA_GUIDES={'builder':'backtest-a-strategy-without-code','workflows':'robustness-test-a-trading-strategy','results':'test-a-strategy-against-prop-firm-rules',
+AREA_GUIDES={'builder':'backtest-a-strategy-without-code','workflows':'robustness-test-a-trading-strategy','results':'read-result-metrics',
              'portfolio':'build-a-portfolio-of-trading-strategies','charts':'backtest-pine-script-on-your-own-data','order-flow':'read-a-footprint-chart',
              'apollo':'turn-a-trading-idea-into-a-strategy','community':'add-open-source-pine-indicators-to-a-chart','journal':'keep-a-trading-journal',
              'data':'import-price-data-from-csv','exports':'export-a-strategy-to-pine-script','paper':'paper-trade-crypto'}
