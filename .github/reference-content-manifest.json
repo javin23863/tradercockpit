@@ -223,9 +223,9 @@
     "refund-policy.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "427dbd7d33a45c376dacee264f98169b33fe26aa7274cc40339b5ba91e856752",
-      "after_sha256": "d628f5ceb4bcb20509d1d17d2542876a3397cdf8346dd05335ce742d20af3f07",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list.",
-      "corrected_unwrapped_sha256": "d253db8819b5bf2ece4f725b0f1f6e21c6fd72d175612ee8c82d88ddb4b94b96"
+      "after_sha256": "6c6cf0775be155df3cb390b86700c85668bed6d5693de4ae52a4c282e767148b",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Purchases and refunds page uses the same page frame as the other small pages, so its text no longer sits on the window's left edge",
+      "corrected_unwrapped_sha256": "8b7eb901e31f9408be566de8f5a1247f5074f8bb4d2fa7b11cbd59f0b1904d99"
     },
     "strategy-claim-audit-checklist.html": {
       "kind": "corrected_reading_shell",
