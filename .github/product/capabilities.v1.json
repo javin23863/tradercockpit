@@ -187,7 +187,7 @@
         },
         {
           "src": "assets/features/alerts-crop.webp",
-          "alt": "The Create alert dialog on AAPL: an alert when RSI is greater than 70, once only, expiring after one month, with a toast, a beep and a Windows notification ticked. Its own lines say alerts run while Trader Cockpit is open, and that an indicator alert checks each closed bar, so it never fires on a bar that is still forming.",
+          "alt": "The Create alert dialog on AAPL: an alert when RSI is greater than 70, once only, expiring after one month, its Notifications line reading Toast, Sound: Beep and Windows. Its own lines say alerts run while Trader Cockpit is open, and that an indicator alert checks each closed bar, so it never fires on a bar that is still forming.",
           "w": 462,
           "h": 874
         },
