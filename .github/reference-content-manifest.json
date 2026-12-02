@@ -237,9 +237,9 @@
     "support/faq.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "38591ddbb9fb80de6c4f21d2bf29e2a30b12d9c633167c7b7b6567aa7636bcbf",
-      "after_sha256": "6246d5aa4ba891a0272b46b19d7fd29c6300f02ed661c50814141909c9bcef17",
+      "after_sha256": "fb88ca3b2dbde1e1bf6367f9e3ce47f5d49f64fd22382f99533dd24e9751f975",
       "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Site text matches the app: no workflow time limit, stock footprint, MetaTrader 5 live charts, symbols and paper trading, alerts on any live chart, Backtest this market on any saved market, Builder on any US stock or ETF, linked charts, order safety Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Site text to the frozen app: workflow move, stock indicator alerts, cumulative delta on crypto, Models latest bars, free download days, MetaTrader 5 closed bars, paper start size Site text: workflow move dates and the download's missing weekdays in plainer words Site text narrowed after a sentence-by-sentence check against the frozen app Three Features claims the frozen app does not back: sequential search, Python code, PDF attachments Rest-of-site fact check of 2 December: corrected sentences Sentences narrowed after the separate read of 2 December Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list.",
-      "corrected_unwrapped_sha256": "4eaff7f4fa776757af88353aa5319bcda0af0431b7f2a417f4cdc47d4784ce0a"
+      "corrected_unwrapped_sha256": "76c6b7e30fca915b26706edccf34fac1020d7e96a8a4591f3c566c842e384e53"
     },
     "support/index.html": {
       "kind": "corrected_reading_shell",
@@ -444,7 +444,7 @@
     "community/authors/tradercockpit/index.html": "3906910a8db030dbd14caa7dd8360f41789e6f402970130fc082e77d28502abd",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
     "community/strategies/200-day-breakout-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
-    "download/index.html": "df34c0ecf3d8682b55431e73a6b89971e066289bed23baecd9d1e4372c495890"
+    "download/index.html": "5a8740a8ab74509d04a4607f011388a799a66ce814cfd919570ed3535531e03a"
   },
   "removed_files": [
     "assets/faq-status.mjs",

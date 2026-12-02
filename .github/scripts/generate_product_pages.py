@@ -224,7 +224,7 @@ def faq_main(data):
     ]
     href,label=cta('../')
     items=''.join(f'<details class="qa"><summary>{e(q)}</summary><div><p>{e(a)}</p>'+(f'<p><a href="{l}">{e(t)}</a></p>' if l else '')+'</div></details>' for q,a,l,t in qa)
-    items+=f'<details class="qa"><summary>How do I get it?</summary><div><p>{"Download it for Windows and install it. Sign in with your Google account on our website, paste your free product key into the app, and you start on the Free plan. Paid plans and credit packs are bought inside the app." if data["live"] else "The Windows app is in early access. Leave your email on the early access list and we tell you when it opens."}</p><p><a href="{href}">{label}</a></p></div></details>'
+    items+=f'<details class="qa"><summary>How do I get it?</summary><div><p>{"Download it for Windows and install it. The app’s first screen links to your account page: sign in there with your Google account, paste your free product key into the app, and you start on the Free plan. Paid plans and credit packs are bought inside the app." if data["live"] else "The Windows app is in early access. Leave your email on the early access list and we tell you when it opens."}</p><p><a href="{href}">{label}</a></p></div></details>'
     return f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Trader Cockpit FAQ</h1><p class="lead">Short answers about the app, the plans and how to get it.</p></header><div class="measure">{items}</div><section class="band stack"><h2>Ask us</h2><p>Write to <a href="mailto:support@trader-cockpit.com">support@trader-cockpit.com</a>.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../pricing/">See the plans</a></div></section></div></main>'
 
 DOWNLOAD_SHELL=('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/reference-site/mark.svg" type="image/svg+xml">\n'
@@ -240,7 +240,7 @@ def download_main():
             f'<p class="facts" id="download-facts">{f}, version {e(d["version"])}, {d["sizeMb"]} MB.</p></header>'
             '<div class="prose">'
             f'<section id="install"><h2>Install and sign in</h2><ol><li>Run {f}. Windows may show “Windows protected your PC”, because the installer has no publisher certificate. Select “More info”, then “Run anyway”.</li>'
-            '<li>Open Trader Cockpit. Its first screen links to your account page on our website. Sign in there with your Google account and copy your free product key.</li>'
+            '<li>Open Trader Cockpit. Its first screen links to your account page. Sign in there with your Google account and copy your free product key.</li>'
             '<li>Paste the key into the app. The app keeps it on your PC.</li></ol></section>'
             '<section id="needs"><h2>What you need</h2><ul><li>Windows 10 or 11, 64-bit.</li><li>A Google account, to sign in.</li><li>An internet connection, so the app can check your plan.</li></ul></section>'
             '<section id="plans"><h2>Plans</h2><p>Installing the app and using the Free plan cost nothing. A paid plan or an Apollo credit pack is bought inside the app, under Settings, Plan &amp; billing, and paid by card.</p>'
