@@ -8,7 +8,7 @@ import argparse
 import json
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from site_chrome import apply as chrome, cta
+from site_chrome import apply as chrome, cta, page_line
 
 REPO = Path(__file__).resolve().parents[2]
 DOCS = REPO / "docs"
@@ -43,6 +43,9 @@ FEATURES = {
     "distribution-shape": ("results", "Results", "Results shows trade excursions and results by period, so you see more than the average."),
     "regime-map": ("results", "Results", "Results breaks a strategy's results down by period and by market."),
 }
+# The how-to guide that does each idea in the app, linked in the guide's own h1 from "Do this in Trader Cockpit".
+GUIDES = {"walk-forward": "walk-forward-test-a-strategy", "monte-carlo": "robustness-test-a-trading-strategy", "parameter-robustness": "robustness-test-a-trading-strategy",
+          "out-of-sample": "robustness-test-a-trading-strategy", "selection-bias": "robustness-test-a-trading-strategy", "drawdown": "test-a-strategy-against-prop-firm-rules"}
 
 
 def render(entry: dict) -> str:
@@ -59,6 +62,7 @@ def render(entry: dict) -> str:
     modified = entry.get('dateModified')
     authorship = '<p class="micro">By <a href="../../trust/#authorship">the Trader Cockpit team</a>. Educational material, not financial advice.</p>'
     feature, feature_name, feature_line = FEATURES[slug]
+    guide = f'<a class="deep-link" href="../../how-to/{GUIDES[slug]}.html">{esc(page_line(DOCS / "how-to" / (GUIDES[slug] + ".html"))[0])}</a>' if slug in GUIDES else ""
     example = f'<section class="article-section" id="example"><h2>{esc(entry.get("exampleTitle") or "An example")}</h2><p>{esc(entry["example"])}</p></section>' if entry.get('example') else ''
     example_link = '<li><a href="#example">Example</a></li>' if entry.get('example') else ''
     assumptions = '<section class="article-section" id="assumptions"><h2>What the test assumes</h2><ul>'+render_list(entry['assumptions'])+'</ul></section>' if entry.get('assumptions') else ''
@@ -94,7 +98,7 @@ def render(entry: dict) -> str:
   <main id="main" tabindex="-1">
     <section class="article-hero">
       <div class="shell article-hero-inner">
-        <div class="breadcrumb"><a href="../">Learn</a><span>/</span><span>Concepts</span><span>/</span><span>{esc(title)}</span></div>
+        <div class="breadcrumb"><a href="../">Learn</a><span>/</span><span>{esc(title)}</span></div>
         <h1>{esc(title)}</h1>
         <p>{esc(entry['description'])}</p>
         {authorship}
@@ -134,7 +138,7 @@ def render(entry: dict) -> str:
           <section class="article-section" id="in-the-app">
             <h2>Do this in Trader Cockpit</h2>
             <p>{feature_line}</p>
-            <div class="article-actions"><a class="deep-link" href="../../features/#{feature}">{feature_name}</a><a class="deep-link" href="../../pricing/">Pricing</a><a class="deep-link" href="{cta_href}">{cta_label}</a></div>
+            <div class="article-actions"><a class="deep-link" href="../../features/#{feature}">{feature_name}</a>{guide}<a class="deep-link" href="../../pricing/">Pricing</a><a class="deep-link" href="{cta_href}">{cta_label}</a></div>
           </section>
           <section class="article-section" id="related">
             <h2>Related concepts</h2>

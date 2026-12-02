@@ -8,7 +8,7 @@ from html import escape as e
 from pathlib import Path
 import json,re,sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from site_chrome import apply,cta,read
+from site_chrome import apply,cta,page_line,read
 
 ROOT=Path(__file__).resolve().parents[2];DOCS=ROOT/'docs';PRODUCT=ROOT/'.github/product'
 
@@ -82,8 +82,8 @@ def find_shot(data,src):
                 if v and v['src']==src:return {'alt':s['alt'],**v}
     raise SystemExit('No shot in capabilities.v1.json: '+src)
 
-def shots(area,root):
-    rows=''.join(shot(s,root,link=True) for s in area.get('shots',[]))
+def shots(area,root,first=False):
+    rows=''.join(shot(s,root,first=first and n==0,link=True) for n,s in enumerate(area.get('shots',[])))
     return f'<div class="shots">{rows}</div>' if len(area.get('shots',[]))>1 else rows
 
 def ticks(items,cls=''):
@@ -98,6 +98,16 @@ def broker_lists(data):
 
 def a_id(area):return e(area['id'])
 
+# The how-to guide that does each Features area in the app (an area with no matching guide has none).
+AREA_GUIDES={'builder':'backtest-a-strategy-without-code','workflows':'robustness-test-a-trading-strategy','results':'test-a-strategy-against-prop-firm-rules',
+             'portfolio':'build-a-portfolio-of-trading-strategies','charts':'backtest-pine-script-on-your-own-data','order-flow':'read-a-footprint-chart',
+             'apollo':'turn-a-trading-idea-into-a-strategy','community':'add-open-source-pine-indicators-to-a-chart','journal':'keep-a-trading-journal',
+             'data':'import-price-data-from-csv','exports':'export-a-strategy-to-pine-script','paper':'paper-trade-crypto'}
+
+def guide_link(slug,root):
+    """A link to a how-to guide, in the guide's own h1."""
+    return f'<a class="more" href="{root}how-to/{slug}.html">{e(page_line(DOCS/"how-to"/f"{slug}.html")[0])}</a>'
+
 def features_main(data):
     rail=''.join(f'<a href="#{a_id(a)}">{e(a["title"])}</a>' for a in data['areas'])
     sections=''
@@ -105,7 +115,8 @@ def features_main(data):
         brokers=area['id']=='brokers'
         inner=f'<div class="cols-2">{broker_lists(data)}</div>' if brokers else ticks(area['items'])
         lead=area['lead']+(' '+area['how'] if brokers else '')
-        sections+=f'<section class="area" id="{a_id(area)}" aria-labelledby="h-{a_id(area)}"><div><h2 id="h-{a_id(area)}">{e(area["title"])}</h2><p class="lead">{e(lead)}</p></div>{shots(area,"../")}{inner}</section>'
+        guide=guide_link(AREA_GUIDES[area['id']],'../') if area['id'] in AREA_GUIDES else ''
+        sections+=f'<section class="area" id="{a_id(area)}" aria-labelledby="h-{a_id(area)}"><div><h2 id="h-{a_id(area)}">{e(area["title"])}</h2><p class="lead">{e(lead)}</p>{guide}</div>{shots(area,"../",first=area is data["areas"][0])}{inner}</section>'
     href,label=cta('../')
     return f'''<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Everything Trader Cockpit does.</h1><p class="lead">Every part of the Windows app, area by area.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../pricing/">See the plans</a></div></header><div class="with-rail"><nav class="rail" aria-label="Feature areas">{rail}</nav><div>{sections}</div></div></div></main>'''
 
@@ -141,7 +152,7 @@ def pricing_main(data):
     heads=''.join(f'<th scope="col">{e(p["name"])}</th>' for p in data['plans'])
     href,label=cta('../')
     closed='' if data['live'] else ' Checkout isn’t open yet.'
-    return f'''<main id="main" tabindex="-1"><div class="wrap"><header class="page-head split"><div class="stack"><h1>A Free plan and four monthly plans.</h1><p class="lead">Every paid plan includes every feature. They differ in Apollo credits a month, Apollo tasks at a time and Models batch size. {e(fill("{unmetered}",facts()))}{closed}</p><p class="facts">Prices in US dollars, billed monthly. For Windows.</p></div>{shot(find_shot(data,"assets/features/charts-multi.webp"),"../",caption=f"Free includes {dict(data['plans'][0]['facts'])['Charts at once']} charts at once and {dict(data['plans'][0]['facts'])['Indicators per chart']} indicators on each.")}</header>{plan_cards(data,"",2)}<section class="band stack" aria-label="What each plan includes"><h2>What each plan includes</h2><div class="plan-list">{details}</div></section><section class="band stack" aria-labelledby="compare-title"><h2 id="compare-title">Compare plans</h2><div class="table-scroll"><table><thead><tr><th scope="col">Area</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div></section><section class="band stack loose"><h2>Before you choose</h2><p class="lead">Trader Cockpit is research software. No plan can make a historical result predict the future or guarantee returns.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../features/">See every feature</a></div></section></div></main>'''
+    return f'''<main id="main" tabindex="-1"><div class="wrap"><header class="page-head split"><div class="stack"><h1>A Free plan and four monthly plans.</h1><p class="lead">Every paid plan includes every feature. They differ in Apollo credits a month, Apollo tasks at a time and Models batch size. {e(fill("{unmetered}",facts()))}{closed}</p><p class="facts">Prices in US dollars, billed monthly. For Windows.</p></div>{shot(find_shot(data,"assets/features/charts-multi.webp"),"../",first=True,caption=f"Free includes {dict(data['plans'][0]['facts'])['Charts at once']} charts at once and {dict(data['plans'][0]['facts'])['Indicators per chart']} indicators on each.")}</header>{plan_cards(data,"",2)}<section class="band stack" aria-label="What each plan includes"><h2>What each plan includes</h2><div class="plan-list">{details}</div></section><section class="band stack" aria-labelledby="compare-title"><h2 id="compare-title">Compare plans</h2><div class="table-scroll"><table><thead><tr><th scope="col">Area</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div></section><section class="band stack loose"><h2>Before you choose</h2><p class="lead">Trader Cockpit is research software. No plan can make a historical result predict the future or guarantee returns.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../features/">See every feature</a></div></section></div></main>'''
 
 # Home's bands: what the app is best at, each with the part of a real screen its sentence is about.
 # (title, text, area the link opens, screen, layout: "wide" stacks the screen under the text, "split" sets them side by side)
@@ -189,7 +200,7 @@ def home_main(data):
 <section class="band tint" aria-labelledby="band-brokers"><div class="wrap stack loose"><div class="stack"><h2 id="band-brokers">Connect your broker</h2><p class="lead">{b["open"]} brokers connect to Trader Cockpit. You sign in with your broker in your own browser, and your password never goes into the app.</p></div><div class="cols-2">{broker_lists(data)}</div></div></section>
 <section class="band" aria-labelledby="pricing-title"><div class="wrap stack loose"><div class="stack"><h2 id="pricing-title">A Free plan and four monthly plans</h2><p class="lead">Every paid plan includes every feature. {e(fill("{unmetered}",facts()))}</p></div>{plan_cards(data,"pricing/",3)}</div></section>
 <section class="band tint" aria-labelledby="all-title"><div class="wrap"><h2 id="all-title">Everything in the app</h2><nav class="index-list" aria-label="What Trader Cockpit does">{index}</nav></div></section>
-<section class="band last" aria-label="Community and guides"><div class="wrap cols-2"><div class="stack"><h2>Community</h2><p class="lead">Strategies with their rules and backtests, and open-source Pine indicators. Open one in the app with a click, and publish your own.</p>{shot(find_shot(data,data["communityPicture"]),"")}<a class="more" href="community/">Browse the Community</a></div><div class="stack"><h2>Guides</h2><p class="lead">Out-of-sample testing, Monte Carlo, walk-forward and the ways a backtest can mislead you.</p><p class="actions"><a class="more" href="learn/">Read the guides</a><a class="more" href="strategy-claim-audit-checklist.html">Open the backtest checklist</a></p></div></div></section>
+<section class="band last" aria-label="Community and guides"><div class="wrap cols-2"><div class="stack"><h2>Community</h2><p class="lead">Strategies with their rules and backtests, and open-source Pine indicators. Open one in the app with a click, and publish your own.</p>{shot(find_shot(data,data["communityPicture"]),"")}<a class="more" href="community/">Browse the Community</a></div><div class="stack"><h2>Guides</h2><p class="lead">Out-of-sample testing, Monte Carlo, walk-forward and the ways a backtest can mislead you.</p><p class="actions"><a class="more" href="learn/">Read the guides</a><a class="more" href="strategy-claim-audit-checklist.html">Open the backtest checklist</a>{"".join(guide_link(g,"") for g in ("backtest-a-strategy-without-code","robustness-test-a-trading-strategy","backtest-pine-script-on-your-own-data"))}</p></div></div></section>
 </main>'''
 
 def faq_main(data):

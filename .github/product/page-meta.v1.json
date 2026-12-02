@@ -4,7 +4,7 @@
   "description": "Build and backtest trading strategies without code on stocks, ETFs, forex, futures and crypto, then stress-test the ones that pass. A Windows app."
  },
  "features/index.html": {
-  "title": "Features: Strategy Builder, Backtests, Charts, Order Flow",
+  "title": "Trader Cockpit Features: Builder, Charts, Order Flow, Pine",
   "description": "Build and backtest strategies on stocks, ETFs, forex, futures and crypto. Robustness checks, Pine on the chart, footprint, paper trading and MetaTrader 5."
  },
  "pricing/index.html": {
@@ -41,7 +41,7 @@
  },
  "support/index.html": {
   "title": "Trader Cockpit Support",
-  "description": "Help with Trader Cockpit: guides, FAQ and how to reach us."
+  "description": "Help with Trader Cockpit: how-to guides, answers to common questions, and how to reach us by email."
  },
  "support/faq.html": {
   "title": "Trader Cockpit FAQ",

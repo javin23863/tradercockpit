@@ -27,7 +27,7 @@ PAGES = [
     DOCS / "examples" / "holdout-selection.html",
     DOCS / "updates" / "index.html",
     DOCS / "help.html",
-] + sorted((DOCS / "learn" / "concepts").glob("*.html")) + sorted((DOCS / "community").rglob("index.html"))
+] + sorted((DOCS / "learn" / "concepts").glob("*.html")) + sorted(p for p in (DOCS / "community").rglob("index.html") if 'http-equiv="refresh"' not in p.read_text(encoding="utf-8"))  # a moved page's stub is not a page
 REGISTRY = DOCS / "help-registry.v1.json"
 SEARCH_INDEX = DOCS / "search-index.v1.json"
 CONTENT_REGISTRY = DOCS / "content-registry.v1.json"

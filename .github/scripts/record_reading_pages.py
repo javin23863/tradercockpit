@@ -48,6 +48,8 @@ def main():
     # Community files come and go with docs/community/items.v1.json, so they are listed from the folder.
     community=[p.relative_to(DOCS).as_posix() for p in (DOCS/'community').rglob('*') if p.is_file()]
     for name in [n for n in added if n.startswith('community/') and n not in community]:added.pop(name);changed.append(name)
+    # A removed path that is published again (a moved page's stub) is no longer removed.
+    if 'removed_files' in m:m['removed_files']=[n for n in m['removed_files'] if not (DOCS/n).is_file()]
     for name in dict.fromkeys(list(added)+args.add+community):
         p=DOCS/name
         if not p.is_file():raise SystemExit('Missing added file: '+name)

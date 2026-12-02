@@ -25,8 +25,8 @@ LOGO = SITE + 'assets/social/tradercockpit-logo.png'
 SAME_AS = ['https://www.youtube.com/@Thetradercockpit']
 ALT_NAMES = ['TraderCockpit', 'Trader-Cockpit']
 START, END = '<!-- search-meta:start -->', '<!-- search-meta:end -->'
-SECTIONS = {'learn': 'Learn', 'methods': 'Methods', 'how-to': 'How-to guides', 'examples': 'Examples', 'docs': 'Documentation',
-            'support': 'Support', 'trust': 'About', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community'}
+SECTIONS = {'learn': 'Learn', 'methods': 'Methods', 'how-to': 'How-Tos', 'examples': 'Examples', 'docs': 'Documentation',
+            'support': 'Support', 'trust': 'Trust', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community'}
 SKIP = {'404.html', 'confirmed.html', 'thanks.html', 'help.html'}
 
 

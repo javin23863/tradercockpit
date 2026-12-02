@@ -10,7 +10,7 @@ from datetime import date
 from html import escape as e
 from pathlib import Path
 from urllib.parse import urlsplit
-import json,re,shutil,sys,urllib.request
+import json,re,shutil,struct,sys,urllib.request
 
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE))
 import search_metadata
@@ -22,6 +22,17 @@ KINDS={'strategy':'Strategies','indicator':'Indicators','idea':'Ideas'};FOLDER={
 BACKTEST_NOTE='Hypothetical backtest, not actual trading. Past results don’t predict future ones. Not financial advice.'
 ID=re.compile(r'[0-9a-f]{64}');HANDLE=re.compile(r'[a-z0-9-]{1,40}');IMAGE_TYPES={'image/png':'png','image/jpeg':'jpg'}
 MAX_IMAGE=5_000_000
+# Old live addresses with no page now: (old path, where it went, the link's words). Each gets a stub that sends visitors on.
+MOVED=(('community/strategies/200-day-breakout-tested-on-es/index.html','community/#strategies','See the strategies'),
+       ('community/strategies/20-50-moving-average-cross-tested-on-es/index.html','community/#strategies','See the strategies'),
+       ('community/authors/tradercockpit/index.html','community/authors/trader-cockpit-b2cfa4/','See everything Trader Cockpit published'))
+# A search result's description for an item whose first sentence it shares with others, by item id. Kept here, not in
+# items.v1.json, because --import rebuilds service items from the service's own fields.
+SUMMARIES={
+    '3644b0e48067969c2ccaf1d72009ef96394e93bbfa9791856c8ee795cd70c926':'Buys MES, MNQ and MYM after a close in the bottom tenth of the 10-day range, only above the 200-day average. Rules and a 20-year daily backtest.',
+    '063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413':'Buys MES, MNQ and MYM after the lowest close in 7 days, only above the 200-day average; sells after the highest close in 7 days. 20-year daily backtest.',
+    '18dd2fabd8e3e2758e816a5515e2c519b12f4bd43f76059fb8f16d2515fcf8cb':'Buys MES, MNQ and MYM after a one-day fall of more than 1.5 ATR, only above the 200-day average. Rules and a 20-year daily backtest.',
+}
 
 def slugify(text):return re.sub(r'[^a-z0-9]+','-',text.lower()).strip('-')[:60].strip('-')
 
@@ -70,8 +81,18 @@ def shell(rel,title,desc,main):
 
 def href(frm,rel):return '../'*frm.count('/')+url_of(rel)
 
+def size(name):
+    """width and height attributes from a PNG or JPEG header (the two types an import keeps); none if unreadable."""
+    b=(COMMUNITY/name).read_bytes()
+    if b[:8]==b'\x89PNG\r\n\x1a\n' and len(b)>=24:return ' width="%d" height="%d"'%struct.unpack('>II',b[16:24])
+    i=2
+    while b[:2]==b'\xff\xd8' and i+9<=len(b):  # JPEG: walk the segments to the frame header
+        if b[i+1] in (0xc0,0xc1,0xc2):h,w=struct.unpack('>HH',b[i+5:i+9]);return f' width="{w}" height="{h}"'
+        i+=2+struct.unpack('>H',b[i+2:i+4])[0]
+    return ''
+
 def card(i,frm):
-    pic=f'<figure class="shot"><img src="{href(frm,"community/"+i["image"])}" alt="" loading="lazy"></figure>' if i.get('image') else ''
+    pic=f'<figure class="shot"><img src="{href(frm,"community/"+i["image"])}" alt="{e(shown(i["title"]))}"{size(i["image"])} loading="lazy"></figure>' if i.get('image') else ''
     meta=where(i) or (f'Pine indicator, {i["indicator"]["licence"]}' if i['kind']=='indicator' and i.get('indicator',{}).get('licence') else '')
     return f'<li><a href="{href(frm,i["_rel"])}">{pic}<strong>{e(shown(i["title"]))}</strong><span>by {e(i["author"]["name"])}'+(f'. {e(meta)}' if meta else '')+'</span></a></li>'
 
@@ -121,14 +142,14 @@ def described(i):
 
 def item_page(i):
     rel=i['_rel'];root='../'*rel.count('/')
-    a=i['author'];pic=f'<figure class="shot"><img src="{root}community/{e(i["image"])}" alt="{e(shown(i["title"]))}"></figure>' if i.get('image') else ''
+    a=i['author'];pic=f'<figure class="shot"><img src="{root}community/{e(i["image"])}" alt="{e(shown(i["title"]))}"{size(i["image"])}></figure>' if i.get('image') else ''
     meta=''.join(f'<span>{e(v)}</span>' for v in (day(i['published_at']),where(i)) if v)
     go,label=cta(root)
-    main=(f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><p class="breadcrumb"><a href="{root}community/#{FOLDER[i["kind"]]}">{KINDS[i["kind"]]}</a></p><h1>{e(shown(i["title"]))}</h1>'
+    main=(f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><p class="breadcrumb"><a href="{root}community/#{FOLDER[i["kind"]]}">Community</a></p><h1>{e(shown(i["title"]))}</h1>'
           f'<p class="lead">{link_text(described(i))}</p><p class="article-meta"><span>by <a href="{href(rel,author_rel(a))}">{e(a["name"])}</a></span>{meta}</p>'
           f'<div class="actions"><a class="btn primary" href="{go}">{label}</a></div></header><div class="prose">{pic}{body(i)}</div></div></main>')
-    # The description is the item's own first sentence, so each page's preview says what it is.
-    first=re.split(r'(?<=[.!?])\s',i.get('description','').replace('\n',' ').strip())[0][:155] or f'{shown(i["title"])} on Trader Cockpit Community.'
+    # The description is the item's own first sentence, so each page's preview says what it is, unless SUMMARIES has one.
+    first=SUMMARIES.get(i['id']) or re.split(r'(?<=[.!?])\s',i.get('description','').replace('\n',' ').strip())[0][:155] or f'{shown(i["title"])} on Trader Cockpit Community.'
     return rel,shell(rel,shown(i['title'])+(': Pine Indicator' if i['kind']=='indicator' else ': Strategy Backtest' if i['kind']=='strategy' else '')+' | Trader Cockpit',first,main)
 
 def author_rel(a):return f'community/authors/{a["handle"]}/index.html'
@@ -145,6 +166,12 @@ def sitemap(rels):
     t=t.replace('</urlset>',''.join(f'  <url>\n    <loc>{SITE}{url_of(r)}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>\n' for r in rels)+'</urlset>')
     return search_metadata.sitemap(search_metadata.config(),t)
 
+def stub(old,target,words):
+    """A moved page: sends visitors on and names the new address as canonical. Not in the sitemap or the search index."""
+    return (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url={href(old,target)}">\n'
+            f'<link rel="canonical" href="{SITE}{target.split("#")[0]}">\n<title>This page has moved | Trader Cockpit</title>\n</head>\n<body>\n'
+            f'<main><h1>This page has moved</h1><p><a href="{href(old,target)}">{words}</a></p></main>\n</body>\n</html>\n')
+
 def build():
     items=with_paths(load());out={}
     pages=[index_page(items)]+[item_page(i) for i in items]
@@ -152,6 +179,9 @@ def build():
     for i in items:handles.setdefault(i['author']['handle'],[]).append(i)
     pages+=[author_page(h,rows) for h,rows in sorted(handles.items())]
     for rel,text in pages:out[rel]=text
+    for old,target,words in MOVED:
+        assert old not in out and target.split('#')[0]+'index.html' in out,'a moved page must not be built and its target must be: '+old
+        out[old]=stub(old,target,words)
     out['sitemap.xml']=sitemap([r for r,_ in pages])
     return out
 

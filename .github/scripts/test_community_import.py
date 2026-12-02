@@ -55,6 +55,12 @@ class ImportTests(unittest.TestCase):
         g.import_items('https://accounts.example.com/v1/community/items')
         self.assertEqual([r['id'] for r in self.items()],[A])
 
+    def test_picture_size_from_png_or_jpeg_header(self):
+        (g.COMMUNITY/'a.png').write_bytes(b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'+(640).to_bytes(4,'big')+(360).to_bytes(4,'big'))
+        (g.COMMUNITY/'b.jpg').write_bytes(b'\xff\xd8\xff\xe0\x00\x04ab\xff\xc0\x00\x11\x08'+(200).to_bytes(2,'big')+(300).to_bytes(2,'big'))
+        (g.COMMUNITY/'c.png').write_bytes(b'png')
+        self.assertEqual([g.size(n) for n in ('a.png','b.jpg','c.png')],[' width="640" height="360"',' width="300" height="200"',''])
+
     def test_shown_titles_lose_credits(self):
         self.assertEqual(g.shown('John F. Ehlers - Zero Mean Roofing Filter'),'Zero Mean Roofing Filter')
         self.assertEqual(g.shown('Colored ADX & DI Crossings w/ Options - Llipe'),'Colored ADX & DI Crossings with Options')
