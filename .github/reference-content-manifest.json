@@ -342,8 +342,8 @@
     },
     "sitemap.xml": {
       "before_sha256": "215884f91bd39f79113c7fa0171bd6c4de332562669700a2ea63f3b32797b6b7",
-      "after_sha256": "9ffd78eb6175248916412e5ea45a2d51eadd9998cadda80be0b88191675f80c1",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's."
+      "after_sha256": "48a9751aadc7ca1614da1e187e836ba91f6c9d22c5f9c440c99a89b3a98cd3ee",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. S/R Levels taken off the site: its code carries its author's notice against redistribution"
     },
     "assets/site-search.js": {
       "before_sha256": "4bc0d26ee9e1e6f3bd35aaecb279c052573d213cf056b01a7d62b430d06ba486",
@@ -376,11 +376,11 @@
     "assets/features/tpo.webp": "dcb62a0ff08660ffc3a12d8687b496cb4e3b963d7745408169da039435257ec0",
     "assets/features/footprint.webp": "0d11366033351595c33f283005b5147ad94f9ad962b05a86d467ab1dd6b3707e",
     "assets/features/journal.webp": "f2af3b581c57e450030b52e10a8a2524d7fc6d2965943b9fe4bbe0f991a04326",
-    "community/index.html": "70deca12d6e13d8e38b4a1fef4ec1a2cfe16484a7e64b272067eda6f434647e1",
-    "community/items.v1.json": "f67ba0a64d129355c2e0fd3f198c363eb41976c09feb59ac915b9848fab5f6e7",
+    "community/index.html": "809df63c27ad1cfe3da63c4b9a9bc9a357985d6461fc967c8f9f70ca25a98137",
+    "community/items.v1.json": "3d34289274e5f52f5f60cb1750855151de12396fcbc34f9d3515136df314911b",
     "community/img/0e9d01adfdd0378140b88f96c5732a70a66a1f5027f7c9439fe0a1078ae20f68.png": "1c8b832b7f1139f41b9d1121b68be92f5f6e2ae066a507bb804ff6f2ba532308",
     "community/img/1babc264140e5e32df702a2e0daf41ae04e084f62052edba31c55d3518b22d46.png": "8628503364585e8a8d6ea5d0244c9c3284a04f30bd2c6096f7b60d3d93b43f4a",
-    "community/authors/tradercockpit/index.html": "12f3d150bdff1d772bf7c3a007f128bad5cb4a1e5c54db50e02ea4cf225f0214",
+    "community/authors/tradercockpit/index.html": "dc0fa491f60b85ca023836379eda2506d2e34b60bac9ea000b999921cdbc978b",
     "community/indicators/close-strength/index.html": "82ad83d55404ff05f1f287ca6c5207430529d56be45023d7acbce248242f5398",
     "community/indicators/colored-adx-di-crossings-w-options-llipe/index.html": "64c856ac5e06905f1569a103b2abeb5dee047cf740f4b00c376094807e17579f",
     "community/indicators/custom-session-ohl/index.html": "577ffc27fb80246ac80da25cd326ca193a2d6a3631c96aabbefdd0436ae45cb0",
@@ -394,7 +394,6 @@
     "community/indicators/r2-adaptive-regression/index.html": "29b1085383b51bc673b5a1d4d541f4e1d3bd3847530554b82104e7e5a3b7f094",
     "community/indicators/relative-liquidity-index/index.html": "4649c82bd364930b387acbb21f0b3d9bba51706c176e5dae6e801a75bf816cd9",
     "community/indicators/rsi-emas-for-bootsie-strategy/index.html": "fc27e2bd3a42594ddda38cd2c818908d629f60831112aedb8068d20d603a187f",
-    "community/indicators/s-r-levels/index.html": "f32d1d3119f2059481ca718086401984643b69fe052cc969e4621012ea3355cd",
     "community/indicators/sma-50-100-150-200-ssma-360/index.html": "9f40ac6daf881e7c0584a1ff63d5bd361b51441da4825d2df072c29b75c485a9",
     "community/indicators/standardized-ma-difference/index.html": "96115907c6bf83999e00871095562e37e2e627e5ec24a6521fc2d72f5fd4d4d3",
     "community/indicators/super-trend-bands-stbands/index.html": "3bca8e58ebdeb3bca5761d3acb1a076ed590b74247db27cd55445fc8d1a8e0cb",
