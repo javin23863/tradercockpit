@@ -250,6 +250,146 @@
       "status": "public"
     },
     {
+      "id": "how-to.backtest-a-strategy-without-code",
+      "kind": "how-to",
+      "path": "how-to/backtest-a-strategy-without-code.html",
+      "title": "How to Backtest a Strategy Without Code",
+      "status": "public"
+    },
+    {
+      "id": "how-to.robustness-test-a-trading-strategy",
+      "kind": "how-to",
+      "path": "how-to/robustness-test-a-trading-strategy.html",
+      "title": "How to Robustness Test a Trading Strategy",
+      "status": "public"
+    },
+    {
+      "id": "how-to.walk-forward-test-a-strategy",
+      "kind": "how-to",
+      "path": "how-to/walk-forward-test-a-strategy.html",
+      "title": "How to Walk-Forward Test a Trading Strategy",
+      "status": "public"
+    },
+    {
+      "id": "how-to.backtest-pine-script-on-your-own-data",
+      "kind": "how-to",
+      "path": "how-to/backtest-pine-script-on-your-own-data.html",
+      "title": "How to Backtest Pine Script on Your Own Data",
+      "status": "public"
+    },
+    {
+      "id": "how-to.export-a-strategy-to-pine-script",
+      "kind": "how-to",
+      "path": "how-to/export-a-strategy-to-pine-script.html",
+      "title": "How to Export a Strategy to Pine Script",
+      "status": "public"
+    },
+    {
+      "id": "how-to.test-a-strategy-against-prop-firm-rules",
+      "kind": "how-to",
+      "path": "how-to/test-a-strategy-against-prop-firm-rules.html",
+      "title": "How to Test a Strategy Against Prop Firm Rules",
+      "status": "public"
+    },
+    {
+      "id": "how-to.read-a-footprint-chart",
+      "kind": "how-to",
+      "path": "how-to/read-a-footprint-chart.html",
+      "title": "How to Read a Footprint Chart",
+      "status": "public"
+    },
+    {
+      "id": "how-to.paper-trade-crypto",
+      "kind": "how-to",
+      "path": "how-to/paper-trade-crypto.html",
+      "title": "How to Paper Trade Crypto on Live Prices",
+      "status": "public"
+    },
+    {
+      "id": "how-to.import-price-data-from-csv",
+      "kind": "how-to",
+      "path": "how-to/import-price-data-from-csv.html",
+      "title": "How to Import CSV Price Data for Backtesting",
+      "status": "public"
+    },
+    {
+      "id": "how-to.turn-a-trading-idea-into-a-strategy",
+      "kind": "how-to",
+      "path": "how-to/turn-a-trading-idea-into-a-strategy.html",
+      "title": "How to Turn a Trading Idea Into a Strategy",
+      "status": "public"
+    },
+    {
+      "id": "how-to.practise-trading-with-bar-replay",
+      "kind": "how-to",
+      "path": "how-to/practise-trading-with-bar-replay.html",
+      "title": "Bar Replay: Practise on Historical Data",
+      "status": "public"
+    },
+    {
+      "id": "how-to.volume-profile-vs-tpo-market-profile",
+      "kind": "how-to",
+      "path": "how-to/volume-profile-vs-tpo-market-profile.html",
+      "title": "Volume Profile vs TPO Market Profile",
+      "status": "public"
+    },
+    {
+      "id": "how-to.add-open-source-pine-indicators-to-a-chart",
+      "kind": "how-to",
+      "path": "how-to/add-open-source-pine-indicators-to-a-chart.html",
+      "title": "How to Add Open-Source Pine Indicators",
+      "status": "public"
+    },
+    {
+      "id": "how-to.download-free-crypto-historical-data",
+      "kind": "how-to",
+      "path": "how-to/download-free-crypto-historical-data.html",
+      "title": "How to Download Free Crypto Historical Data",
+      "status": "public"
+    },
+    {
+      "id": "how-to.read-an-order-book-heatmap",
+      "kind": "how-to",
+      "path": "how-to/read-an-order-book-heatmap.html",
+      "title": "How to Read an Order Book Heatmap",
+      "status": "public"
+    },
+    {
+      "id": "how-to.cumulative-volume-delta-explained",
+      "kind": "how-to",
+      "path": "how-to/cumulative-volume-delta-explained.html",
+      "title": "Cumulative Volume Delta (CVD) Explained",
+      "status": "public"
+    },
+    {
+      "id": "how-to.build-a-portfolio-of-trading-strategies",
+      "kind": "how-to",
+      "path": "how-to/build-a-portfolio-of-trading-strategies.html",
+      "title": "How to Build a Portfolio of Trading Strategies",
+      "status": "public"
+    },
+    {
+      "id": "how-to.keep-a-trading-journal",
+      "kind": "how-to",
+      "path": "how-to/keep-a-trading-journal.html",
+      "title": "How to Keep a Trading Journal",
+      "status": "public"
+    },
+    {
+      "id": "how-to.genetic-algorithm-strategy-search",
+      "kind": "how-to",
+      "path": "how-to/genetic-algorithm-strategy-search.html",
+      "title": "How to Run a Genetic Algorithm Strategy Search",
+      "status": "public"
+    },
+    {
+      "id": "how-to.set-commission-spread-and-slippage",
+      "kind": "how-to",
+      "path": "how-to/set-commission-spread-and-slippage.html",
+      "title": "Commission, Spread and Slippage in a Backtest",
+      "status": "public"
+    },
+    {
       "id": "support",
       "kind": "landing",
       "path": "support/",
