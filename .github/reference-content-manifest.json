@@ -55,9 +55,9 @@
     "how-to/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "4cb4f858ae50b24a50fde6dc09514cd3490150f2486315e783156256d4930c1c",
-      "after_sha256": "f5b67d453f948fad37178dc015e516ebfc2e66172f7ef3ca2948b025b3b610bf",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed.",
-      "corrected_unwrapped_sha256": "7a8a86f0afb1f8fb73bc51af8e39a0a876546a109bf8dcdc2ea59ef360f27e53"
+      "after_sha256": "840960832f08035cf942e85df3ee08277fe73955b4292f2c18e2103eb96b4170",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists.",
+      "corrected_unwrapped_sha256": "213e0bbd21900855071bd42677a6c5d82622ce0326ca731ce9e0c9792c4738b5"
     },
     "how-to/read-chart-evidence.html": {
       "kind": "corrected_reading_shell",
@@ -160,9 +160,9 @@
     "learn/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "56f6163320b79bcd78110e210b78f4a875c3cad03e36fbd8b5b2cfde1a339b31",
-      "after_sha256": "27b3a136fdc9093d7fe8f55d389637b883c2cb7221b1af5e4f83a5205bc71169",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed.",
-      "corrected_unwrapped_sha256": "edec1d135596875d27d6aceafa05d7fb5f15bf8aed98187dae237bd899f32157"
+      "after_sha256": "fa1f78e1140d92d0ac673776fd14c626ee95922d5ebeb4b6946ce6213921b3ae",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists.",
+      "corrected_unwrapped_sha256": "6624a0398cb77d30919a192a1a137f38f626ce56285b3d092b0da21a4c185dca"
     },
     "learn/start-here.html": {
       "kind": "corrected_reading_shell",
@@ -290,8 +290,8 @@
     },
     "content-registry.v1.json": {
       "before_sha256": "83b02fda5bb273fada943bc672386d6d2f12cb5bc19a18f511b7e443dc180382",
-      "after_sha256": "f37f775438ddbe0dcc1236de78a7fb898c85df75f04ce2947d7520d6c58b761f",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed."
+      "after_sha256": "ab4cb7805b8f7f10aeaa1796dd984d2b59a7aeb4e4de99f134e36b1dba72a87d",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists."
     },
     "help-registry.v1.json": {
       "before_sha256": "00836b9f92d92fb780b603d80e1cbb587b8d3a436dea0d1e140ce69c9b227271",
@@ -325,13 +325,13 @@
     },
     "search-index.v1.json": {
       "before_sha256": "325cca6c385630d0fed97771188df697ad75abef53b530d18a244b0ab5ad8d6a",
-      "after_sha256": "ebe7e8f50e6e7d9a1a2cf056c6a52a7d6e1a6dea83464947866f0b77ef23c10d",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs"
+      "after_sha256": "8551049d93e1e9542483a3043ce7f66bab049560e4df96d9a0fee0f737fe2fc6",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Current development-build captures, plain-language wording and Apollo Pro naming (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Public wording sweep: no suppliers or background Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists."
     },
     "sitemap.xml": {
       "before_sha256": "215884f91bd39f79113c7fa0171bd6c4de332562669700a2ea63f3b32797b6b7",
-      "after_sha256": "3db5cc9e243c8fdd79ddc3b0d5a786743b9c96a382febfa750687623a53789d5",
-      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed."
+      "after_sha256": "aac7b7aa3b69ab4de1beb2a80ab318638d23133a436c4c82078a1581ef8b79fe",
+      "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists."
     },
     "assets/site-search.js": {
       "before_sha256": "4bc0d26ee9e1e6f3bd35aaecb279c052573d213cf056b01a7d62b430d06ba486",
@@ -351,7 +351,7 @@
     "trust/terms.html": "b3d3144a116439d637f77e7136d0757020f4fc7d48d3e49c93decf0e7b4b4fed",
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
-    "llms.txt": "edd1778c18968e9e17271b097f32a6366798e34e73ed74bc0490b8440db1325f",
+    "llms.txt": "84f808456687cea1fcc83aa4ff3bd85962fe24bf6d773f064574dedd372fde4d",
     "features/index.html": "bc9ab877e137ae3434c09e9555c8438fe0e527e488136b11c6133429fee8cc5f",
     "early-access.html": "d04eab390147ffc0660864920ca989d9901ba3374f8e1e4e1c026ebad8c6888a",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
@@ -416,7 +416,27 @@
     "assets/features/builder-phone.webp": "3638ece6ee8c891207cccf1d66ad7f0cfcf4b5ba66c78a52fdd387955df25a76",
     "assets/features/run-reasons.webp": "d0a608397dcbd5fcd53f20a511eb57ac2fac5d74715ea496352f82aeae6958a7",
     "assets/features/builder-search.mp4": "0677afbe40058d50f3278a49721519b17d6e6253d639bd8c2b980f0431463641",
-    "assets/features/builder-search-poster.webp": "21b4eb8bb82ae9b7ca703d2ead3141a6917a28d9856eedeefa0ad6990c7315a0"
+    "assets/features/builder-search-poster.webp": "21b4eb8bb82ae9b7ca703d2ead3141a6917a28d9856eedeefa0ad6990c7315a0",
+    "how-to/add-open-source-pine-indicators-to-a-chart.html": "d0523c3b1faf18ff72ee7c5dfb8744d46c4fa83b8f23de97cf64f3f0793786c7",
+    "how-to/backtest-a-strategy-without-code.html": "c6c09b9aebd404bdfddc971a99ae453cb79ee68ba83475618f388bfc1802ea61",
+    "how-to/backtest-pine-script-on-your-own-data.html": "b59e147c0b3530b5b53425c166523ee58fe6b0eec23f85142c9c7c5853d0daf7",
+    "how-to/build-a-portfolio-of-trading-strategies.html": "10d1fe552908ebc68e66a9c22e9f5d3f28612e7ed5d142f4c15ea22e8c25e472",
+    "how-to/cumulative-volume-delta-explained.html": "7b1d057afbfdecf57d42b7c85dfd319b025fe1cfb1b459f7d470b0d443a23bd6",
+    "how-to/download-free-crypto-historical-data.html": "51b1872b6a498b1d2bcb7d94161796a6166ed59141b24363645183c55bd75752",
+    "how-to/export-a-strategy-to-pine-script.html": "da0e2e7be712f7e7953551c288b12ec1723d2a8cd0a6e3bb9cea9a58773b3897",
+    "how-to/genetic-algorithm-strategy-search.html": "c1b8e2107a91facd1fecf07e0b974a359f1ec5e8571f7a3d0b62cbb7fee01ac9",
+    "how-to/import-price-data-from-csv.html": "e44d9113d9e007de761c740e0aea413bb98cac4cbc58e954ce58316c1231886c",
+    "how-to/keep-a-trading-journal.html": "85d34e7f8e3b705ca6de4db5aa378d4e039b4acdfe695723224209d3289ed46b",
+    "how-to/paper-trade-crypto.html": "c730ca2899a59c54622f9929642401a1e03d56585663077a94d824e985548088",
+    "how-to/practise-trading-with-bar-replay.html": "186646a173592a7e6740d2ffe877bc1bd7a35308df3ae70f197387fce8fef326",
+    "how-to/read-a-footprint-chart.html": "fcbfe5d925dd8fc9b520f92abd3f17f9c18f96c47a620ded505b498f70be95b7",
+    "how-to/read-an-order-book-heatmap.html": "b909389d3c57c3a123a4f3c773d3354edf8d3ebfea7500cdb0e9da898e121289",
+    "how-to/robustness-test-a-trading-strategy.html": "be4f0638e8c0d3bb41806c2ab7be874d42e656229a1dfb7ed5294e0edf7cd863",
+    "how-to/set-commission-spread-and-slippage.html": "a1487675ccfb22e7b121ac1ed5fd5ce0fb1c3e964d9a82fb4544fc3c4bec82b9",
+    "how-to/test-a-strategy-against-prop-firm-rules.html": "17f109210540a5ea2a3f0cb94ba2031ae2ed974c81daa66c36d6e8a83ca552c9",
+    "how-to/turn-a-trading-idea-into-a-strategy.html": "982758300f7af02a16912173dd07c35e7777ddd06c6399f9e609f5a879729a9e",
+    "how-to/volume-profile-vs-tpo-market-profile.html": "a39b3e4873f7907834fb8c7ec62befcaf9cf5d1ea8059754a4673295390dd94b",
+    "how-to/walk-forward-test-a-strategy.html": "e10ba866c6ef2ae0addb54273ca1270d0de348721314ce857960524c35a276a2"
   },
   "removed_files": [
     "assets/faq-status.mjs",
