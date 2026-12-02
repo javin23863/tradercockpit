@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "fa6f8f300639a09e04fcc5c94252cbdc66224847f6355bc1c32dae2421e054e2",
+  "home_sha256": "a1437cf5158d768ccb8f77d1ef85fe214e71b91b2132500308037a9403a20da7",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -352,7 +352,7 @@
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "199f2b3f92e01131e88d838f0531d6f44aaaec663ec39bcc30f427e70a446afa",
-    "features/index.html": "5624cadf386ed5c63daf5ab144261e40b916a711da44ac602cf1147405581e16",
+    "features/index.html": "a20f6ae9995d8225184028f30438f0455afcf53b52dffba27bda51719169c135",
     "early-access.html": "70eb476a81a6b1800d7fff97e2e517915217c035b917e1b07ad9d63f2a263767",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "0883e219a4de4f54425ec5761f66b70924154505484c1a007cc949e0c53c6e21",
@@ -383,15 +383,15 @@
     "community/indicators/vaultfy-sentiment-apex/index.html": "57504bde60e46e5b573f0da6d39a6db0bb1208d3a9466f4a131901766753346a",
     "community/indicators/volatility-adjusted-momentum-oscillator-vamo/index.html": "a66b78c841759e91178f323d2a85028038a0b4965e1a0154e154412291a80b44",
     "community/indicators/volume-analysis-fixed-range/index.html": "bc6bb4b2a86773b4ba4f4f98819e9a1f164e7a507efc1173da90abdc60d31d37",
-    "assets/site.css": "74ff070b07bbbd5e9c6fcac61b119ba4c89b4bc016127f2642132008f5c27f72",
+    "assets/site.css": "137525068da3f444dda180ec4b832f421d95ecd7233166f56e5842f3f204e720",
     "assets/replay-boundary-example.css": "09e1a823f7968719898c1923d36061e201038d0e786294d1055c7bf21dd11bd6",
     "assets/help-resolver.js": "2ac3d825bec3e26b1fbaa922830f69700706308bac4f499d3d1274a613df7cc2",
     "assets/features/charts.webp": "bb4cfb17eafd4be2acb044d523063806bee31b18023247709f46aeb06fe856d1",
     "assets/features/charts-multi.webp": "0d31fc76333c3e50337175391c5aa99cb78022df1d7e612c77a15aa5caee4b7e",
     "assets/features/stress-tests.webp": "3bbe4cc7ac944eca567ab63903bd4840e757f1e20f44ef9f2f79ae57a19a36d5",
-    "assets/features/stress-phone.webp": "05b6ea87dd1be943015b446a0716a92dcedbed248f2c806b840e41c4ed38b5bb",
-    "assets/features/workflow-steps.webp": "ee7407fd32ce07005bc4e745b0e2d7d56e2a9cc6112ba50a66fe6521e980829a",
-    "assets/features/workflow-phone.webp": "f57e5a31a4562613e8e8e4af8142638b887309c74d1f9726dc23d341ced56838",
+    "assets/features/stress-phone.webp": "a616d54db8583a35f2686a4132a02a1dfdfa4392c2c32861e350b6e8715dcc84",
+    "assets/features/workflow-steps.webp": "7eeb0355cf394ea5a8ca5c4275e0d27b97accceb83aecd3d03df556b1042a342",
+    "assets/features/workflow-phone.webp": "913f1c2d27d69b7cfa5ee3fe3633e4df16d2d6f8b50bd9347e7ef105c156aa27",
     "assets/features/verdict.webp": "650ad913400aeb04b1f7af8ac2c373f3ec98e8818b46abc32da0dcbccb406ce2",
     "assets/features/verdict-phone.webp": "cf10cbbe8bcfb2f62eb3c2fd7f67a21bc1e9fc179afca8026642e868a754e8cd",
     "assets/features/pine-editor.webp": "ab61cfcce67751d8ad492e8c7eea324b0f43444b848ccf881bfd7d6e727718e2",
@@ -404,7 +404,7 @@
     "community/strategies/seven-day-low-in-an-uptrend/index.html": "765df9c7635aa85d90f587009248b4b8303b9935145c04e18642651d97f2d1c4",
     "community/strategies/sharp-drop-rebound/index.html": "7d3c19e604c47666a05a703078c3c379e6c22fdbdfdaf64721edaffe09933acb",
     "assets/features/journal-crop.webp": "61ad9fc94e1472c16d504a8f9701f7d07d3edb725f25b816dfb65b5a11f180ad",
-    "assets/features/paper-crop.webp": "c0736cd4073a05865f2d645336121d4cc1d295a215171f046b66e95b09381972",
+    "assets/features/paper-crop.webp": "6f07f86aac9121cf6d5674f5bf0789be9e9e94ba846fc53a893d26853fc503dd",
     "assets/features/footprint-crop.webp": "5c69d0f0524c1349d3f2e85be6e95ad197f59b67b1923767130537263d7a8725",
     "assets/features/chart-phone.webp": "9ad0a1653944750933d5a470a13bd0573c589952ab947589fef11b0c64628fdc",
     "assets/features/multi-phone.webp": "37c953a8d51428c80de5979512517d90caf886628d99bc5b939a8433e78ad1f1",
@@ -435,7 +435,9 @@
     "how-to/test-a-strategy-against-prop-firm-rules.html": "09e73ad23444139e5e6057e6e99e887a39fe170f14f08c6c2a2199a9fde9332b",
     "how-to/turn-a-trading-idea-into-a-strategy.html": "0945b9030542973c1b1c76aa6ae7ad94ebfad5ea9c19c976d46581d0f0e5d8e3",
     "how-to/volume-profile-vs-tpo-market-profile.html": "9a3e5c97c754b1023d8aec470a56bb72321fe2eb54044a6944bd8b0c80b9cc5a",
-    "how-to/walk-forward-test-a-strategy.html": "37f8d57735749f13b8dd00c4079b02e8667eb949e956c2f925a5eef8b8d1dcb4"
+    "how-to/walk-forward-test-a-strategy.html": "37f8d57735749f13b8dd00c4079b02e8667eb949e956c2f925a5eef8b8d1dcb4",
+    "assets/features/paper-tile.webp": "1333e8152bb65f816b899c4752b9313da754c466e18c8c9796e98eaf14fb94ed",
+    "assets/features/watchlist-tile.webp": "00acd89245ee2e935336175131969f6dc8acf64d4ff731137e96e3b8badce6a7"
   },
   "removed_files": [
     "assets/faq-status.mjs",

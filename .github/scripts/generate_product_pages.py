@@ -64,8 +64,13 @@ def shot(s,root,first=False,link=False,caption=''):
     On Features a screen opens at full size."""
     load_attr=' fetchpriority="high"' if first else ' loading="lazy"'
     img=f'<img src="{root}{e(s["src"])}" alt="{e(s["alt"])}" width="{s["w"]}" height="{s["h"]}"{load_attr}>'
-    if s.get('phone'):
-        ph=s['phone'];img=f'<picture><source media="(max-width:600px)" srcset="{root}{e(ph["src"])}" width="{ph["w"]}" height="{ph["h"]}">{img}</picture>'
+    ph=s.get('phone')
+    if ph and ph.get('alt'):
+        # A phone crop that shows less has its own words, so two pictures switch at 600px (a <picture> has one alt).
+        img=img.replace('<img ','<img class="wide" ',1)+f'<img class="narrow" src="{root}{e(ph["src"])}" alt="{e(ph["alt"])}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy">'
+    elif ph:
+        img=f'<picture><source media="(max-width:600px)" srcset="{root}{e(ph["src"])}" width="{ph["w"]}" height="{ph["h"]}">{img}</picture>'
+    caption=caption or s.get('caption','')
     cap=f'<figcaption>{e(caption)}</figcaption>' if caption else ''
     return f'<figure class="shot">'+(f'<a href="{root}{e(s["src"])}">{img}</a>' if link else img)+cap+'</figure>'
 
@@ -73,7 +78,8 @@ def find_shot(data,src):
     for a in data['areas']:
         for s in a.get('shots',[]):
             if s['src']==src:return s
-            if s.get('phone',{}).get('src')==src:return {'src':src,'alt':s['alt'],'w':s['phone']['w'],'h':s['phone']['h']}
+            for v in (s.get('phone'),s.get('tile')):  # a tighter crop, with its own alt when it shows less
+                if v and v['src']==src:return {'alt':s['alt'],**v}
     raise SystemExit('No shot in capabilities.v1.json: '+src)
 
 def shots(area,root):
@@ -141,14 +147,14 @@ def pricing_main(data):
 # (title, text, area the link opens, screen, layout: "wide" stacks the screen under the text, "split" sets them side by side)
 HOME_BANDS=[
     ('Search without code','Pick a market and set your costs. Builder builds and backtests thousands of strategies on your own PC, keeps the ones that pass your rules, and shows why the rest were dropped.','builder','assets/features/run-reasons.webp','split'),
-    ('Break it before you trade it','Ready-made workflows run out-of-sample periods, other markets, slippage, Monte Carlo and walk-forward on their own. You see why each strategy dropped out.','workflows','assets/features/workflow-steps.webp','wide'),
+    ('Break it before you trade it','Ready-made workflows put the strategies Builder keeps through out-of-sample periods, other markets, slippage, Monte Carlo and walk-forward, one step after another. Each step shows how many strategies it tested and why it dropped the ones that failed.','workflows','assets/features/workflow-steps.webp','wide'),
     ('A straight verdict','Every strategy gets one grade and the reasons behind it. A backtest can look strong and still fail out of sample or under Monte Carlo, and the verdict says so.','results','assets/features/verdict.webp','wide'),
     ('Take it with you','Your own Pine scripts run on the chart. Strategies go out the other way: retest on TradingView’s bar-close timing and export as Pine, or take the rules as MetaTrader or EasyLanguage code.','exports','assets/features/pine-editor.webp','split'),
 ]
 HOME_TRIO=[
     ('order-flow','assets/features/footprint-crop.webp','Order flow','Footprint on crypto and live US stock charts. TPO and volume profiles and an order book heatmap on crypto.'),
-    ('paper','assets/features/paper-crop.webp','Paper trading','Buy and sell from the chart with simulated money at live prices, or practice on history in Bar Replay.'),
-    ('charts','assets/features/watchlist.webp','Watchlists','Several lists, flags and notes, the day’s change at a glance, and one click to the chart.'),
+    ('paper','assets/features/paper-tile.webp','Paper trading','Buy and sell from the chart with simulated money at live prices, or practice on history in Bar Replay.'),
+    ('charts','assets/features/watchlist-tile.webp','Watchlists','Several lists with live prices, flags and notes, and one click to the chart.'),
 ]
 
 def run_proof(r):

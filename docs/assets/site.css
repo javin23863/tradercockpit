@@ -70,6 +70,8 @@ thead th{font:600 var(--small)/1.3 var(--text);color:var(--ink);border-bottom-co
 /* ---------- product screens ---------- */
 .shot{margin:0;background:var(--raised);border:1px solid var(--line);border-radius:var(--r3);padding:clamp(6px,1vw,12px)}
 .shot img{display:block;margin-inline:auto;border-radius:var(--r1)}
+.shot .narrow{display:none}
+@media (max-width:600px){.shot .wide{display:none}.shot .narrow{display:block}}
 .shot a{display:block}
 .shot a:hover img{outline:1px solid var(--gold)}
 .shot figcaption{padding:var(--s3) var(--s2) var(--s1);font-size:var(--small);color:var(--ink-2)}

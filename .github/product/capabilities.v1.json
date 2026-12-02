@@ -29,6 +29,7 @@
           "h": 588,
           "phone": {
             "src": "assets/features/builder-phone.webp",
+            "alt": "Builder’s setup on a saved EURUSD hourly file: the menu with the market, trading rules and money management, beside the market and dates",
             "w": 508,
             "h": 386
           }
@@ -51,13 +52,15 @@
       "shots": [
         {
           "src": "assets/features/workflow-steps.webp",
-          "alt": "A ready-made Library workflow after a full run on EURUSD hourly bars: 136 strategies built, 13 passed the later held-back period, 4 the earlier one, 1 the first Monte Carlo test and none the second",
-          "w": 1800,
-          "h": 463,
+          "alt": "A copy of the ready-made EUR/USD 1-hour workflow, stopped, with its 16 steps in order. Each card says how many times its step ran. Past OOS dropped the one strategy that reached it, and the checks after it had nothing to test or were switched off, so no strategy came through.",
+          "caption": "A copy of the ready-made EUR/USD 1-hour workflow, run on saved EURUSD hourly bars from November 2017 to November 2023, with its build set to stop at 8 strategies. The build kept 8. One passed the later held-back period and none passed the earlier one, so the remaining checks had nothing to test. A card’s passes count how many times that step ran, not strategies.",
+          "w": 1546,
+          "h": 354,
           "phone": {
             "src": "assets/features/workflow-phone.webp",
-            "w": 329,
-            "h": 870
+            "alt": "The first six step cards: Build strategies ran twice and Future OOS once, Past OOS dropped the one strategy that reached it, and the Monte Carlo steps below had nothing to test or were switched off.",
+            "w": 530,
+            "h": 300
           }
         },
         {
@@ -68,7 +71,7 @@
           "phone": {
             "src": "assets/features/stress-phone.webp",
             "w": 470,
-            "h": 655
+            "h": 595
           }
         }
       ]
@@ -96,6 +99,7 @@
           "h": 340,
           "phone": {
             "src": "assets/features/verdict-phone.webp",
+            "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, and out of sample 2.85 on 69 trades with profit factor 1",
             "w": 800,
             "h": 340
           }
@@ -172,7 +176,13 @@
           "src": "assets/features/watchlist.webp",
           "alt": "The Markets watchlist: indices, stocks and futures, each with its last daily close and the day’s change",
           "w": 280,
-          "h": 985
+          "h": 985,
+          "tile": {
+            "src": "assets/features/watchlist-tile.webp",
+            "alt": "A watchlist named Live markets: EURUSD, XAUUSD and US500 at their live bid, and BTC/USD at 59,606.21, down 2.53%",
+            "w": 272,
+            "h": 256
+          }
         },
         {
           "src": "assets/features/drawings-crop.webp",
@@ -344,9 +354,15 @@
       "shots": [
         {
           "src": "assets/features/paper-crop.webp",
-          "alt": "A BTC/USD chart with the paper order ticket: bid, ask, market, limit and stop orders",
-          "w": 1135,
-          "h": 650
+          "alt": "The paper order ticket on EURUSD with the built-in Paper Trading account: bid 1.08558 and ask 1.08561 on one line, live from MetaTrader 5, a quantity of 0.01 lots at 100,000 units per lot, and market, limit, stop and stop limit orders",
+          "w": 326,
+          "h": 790,
+          "tile": {
+            "src": "assets/features/paper-tile.webp",
+            "alt": "The paper order ticket on EURUSD with the built-in Paper Trading account: bid 1.08558 and ask 1.08561, live from MetaTrader 5, with sell and buy at those prices",
+            "w": 326,
+            "h": 290
+          }
         }
       ]
     },
@@ -557,6 +573,7 @@
       "h": 340,
       "phone": {
         "src": "assets/features/verdict-phone.webp",
+        "alt": "A strategy from a 10-minute Builder search on EURUSD hourly bars: grade A on 249 trades, “Strong on the checks it has data for”, net profit 2,231.11, and out of sample 2.85 on 69 trades with profit factor 1",
         "w": 800,
         "h": 340
       }
@@ -564,9 +581,9 @@
     {
       "label": "Paper trading",
       "src": "assets/features/paper-crop.webp",
-      "alt": "A BTC/USD chart with the paper order ticket: bid, ask, market, limit and stop orders",
-      "w": 1135,
-      "h": 650
+      "alt": "The paper order ticket on EURUSD with the built-in Paper Trading account: bid 1.08558 and ask 1.08561 on one line, live from MetaTrader 5, a quantity of 0.01 lots at 100,000 units per lot, and market, limit, stop and stop limit orders",
+      "w": 326,
+      "h": 790
     },
     {
       "label": "Order flow",
