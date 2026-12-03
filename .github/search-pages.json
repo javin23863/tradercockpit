@@ -15,6 +15,14 @@
       "published": "2026-09-10",
       "modified": "2026-12-02"
     },
+    "download/index.html": {
+      "published": "2026-12-03",
+      "modified": "2026-12-03"
+    },
+    "early-access.html": {
+      "published": "2026-09-10",
+      "modified": "2026-12-03"
+    },
     "examples/replay-boundary.html": {
       "published": "2026-09-11",
       "modified": "2026-12-02"
@@ -157,7 +165,11 @@
     },
     "pricing/index.html": {
       "published": "2026-09-10",
-      "modified": "2026-12-02"
+      "modified": "2026-12-03"
+    },
+    "refund-policy.html": {
+      "published": "2026-09-10",
+      "modified": "2026-12-03"
     },
     "strategy-claim-audit-checklist.html": {
       "published": "2026-07-21",
@@ -165,7 +177,7 @@
     },
     "support/faq.html": {
       "published": "2026-09-10",
-      "modified": "2026-12-02"
+      "modified": "2026-12-03"
     },
     "trust/index.html": {
       "published": "2026-09-10",
@@ -173,11 +185,15 @@
     },
     "trust/privacy.html": {
       "published": "2026-09-10",
-      "modified": "2026-12-02"
+      "modified": "2026-12-03"
     },
     "trust/terms.html": {
       "published": "2026-10-12",
-      "modified": "2026-12-02"
+      "modified": "2026-12-03"
+    },
+    "updates/index.html": {
+      "published": "2026-09-10",
+      "modified": "2026-12-03"
     }
   }
 }

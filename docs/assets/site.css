@@ -25,6 +25,7 @@ a{color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
 code,pre,kbd{font-family:var(--mono);font-size:.9em}
+code{overflow-wrap:anywhere}
 pre{overflow-x:auto;padding:var(--s5);background:var(--panel);border:1px solid var(--line);border-radius:var(--r2);line-height:1.5;color:var(--ink)}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:var(--s3) var(--s4);border-bottom:1px solid var(--line);vertical-align:top}

@@ -1,6 +1,6 @@
 {
   "schema": "product-manifest/v1",
-  "status": "waitlist",
+  "status": "available",
   "verifiedCapabilities": [
     {
       "id": "builder",
@@ -82,12 +82,12 @@
     "Windows desktop"
   ],
   "cta": {
-    "label": "Join the early access list",
-    "url": "https://trader-cockpit.com/early-access.html"
+    "label": "Download for Windows",
+    "url": "https://trader-cockpit.com/download/"
   },
   "product": {
     "name": "Trader Cockpit",
-    "summary": "Trader Cockpit for Windows isn’t on general release yet. Join the early access list and we’ll tell you when it opens."
+    "summary": "Download Trader Cockpit for Windows and start on the Free plan. Paid plans start inside the app."
   },
   "brokers": {
     "connectable": 31,

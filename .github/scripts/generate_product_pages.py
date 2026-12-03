@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Features, Pricing and the homepage from .github/product/capabilities.v1.json.
+"""Build Features, Pricing, the FAQ, Download and the homepage from .github/product/capabilities.v1.json.
 
 Plan prices come from docs/commerce-public.v1.json and brokers from .github/product/brokers.v1.json, so the three pages can't disagree.
 usage: generate_product_pages.py [--check]
@@ -151,7 +151,7 @@ def pricing_main(data):
         rows+=f'<tr><th scope="row"><a href="../features/#{a_id(area)}">{e(area["title"])}</a></th><td>{f}</td>'+f'<td>{e(data["paidByArea"].get(area["id"],"Yes"))}</td>'*len(paid)+'</tr>'
     heads=''.join(f'<th scope="col">{e(p["name"])}</th>' for p in data['plans'])
     href,label=cta('../')
-    closed='' if data['live'] else ' Checkout isn’t open yet.'
+    closed=' Paid plans start inside the app.' if data['live'] else ' Checkout isn’t open yet.'
     return f'''<main id="main" tabindex="-1"><div class="wrap"><header class="page-head split"><div class="stack"><h1>A Free plan and four monthly plans.</h1><p class="lead">Every paid plan includes every feature. They differ in Apollo credits a month, Apollo tasks at a time and Models batch size. {e(fill("{unmetered}",facts()))}{closed}</p><p class="facts">Prices in US dollars, billed monthly. For Windows.</p></div>{shot(find_shot(data,"assets/features/charts-multi.webp"),"../",caption=f"Free includes {dict(data['plans'][0]['facts'])['Charts at once']} charts at once and {dict(data['plans'][0]['facts'])['Indicators per chart']} indicators on each.")}</header>{plan_cards(data,"",2)}<section class="band stack" aria-label="What each plan includes"><h2>What each plan includes</h2><div class="plan-list">{details}</div></section><section class="band stack" aria-labelledby="compare-title"><h2 id="compare-title">Compare plans</h2><div class="table-scroll"><table><thead><tr><th scope="col">Area</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div></section><section class="band stack loose"><h2>Before you choose</h2><p class="lead">Trader Cockpit is research software. No plan can make a historical result predict the future or guarantee returns.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../features/">See every feature</a></div></section></div></main>'''
 
 # Home's bands: what the app is best at, each with the part of a real screen its sentence is about.
@@ -224,12 +224,36 @@ def faq_main(data):
     ]
     href,label=cta('../')
     items=''.join(f'<details class="qa"><summary>{e(q)}</summary><div><p>{e(a)}</p>'+(f'<p><a href="{l}">{e(t)}</a></p>' if l else '')+'</div></details>' for q,a,l,t in qa)
-    items+=f'<details class="qa"><summary>How do I get it?</summary><div><p>{"Download it for Windows." if data["live"] else "The Windows app is in early access. Leave your email on the early access list and we tell you when it opens."}</p><p><a href="{href}">{label}</a></p></div></details>'
+    items+=f'<details class="qa"><summary>How do I get it?</summary><div><p>{"Download it for Windows and install it. The app’s first screen links to your account page: sign in there with your Google account, paste your free product key into the app, and you start on the Free plan. Paid plans and credit packs are bought inside the app." if data["live"] else "The Windows app is in early access. Leave your email on the early access list and we tell you when it opens."}</p><p><a href="{href}">{label}</a></p></div></details>'
     return f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Trader Cockpit FAQ</h1><p class="lead">Short answers about the app, the plans and how to get it.</p></header><div class="measure">{items}</div><section class="band stack"><h2>Ask us</h2><p>Write to <a href="mailto:support@trader-cockpit.com">support@trader-cockpit.com</a>.</p><div class="actions"><a class="btn primary" href="{href}">{label}</a><a class="more" href="../pricing/">See the plans</a></div></section></div></main>'
+
+DOWNLOAD_SHELL=('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/reference-site/mark.svg" type="image/svg+xml">\n'
+                '<title>Download</title><meta name="description" content="">\n<link rel="canonical" href="https://trader-cockpit.com/download/"><meta data-reference-shell="theme" name="theme-color" content="#080b0b"></head>\n'
+                '<body><a class="skip-link" href="#main">Skip to content</a><nav class="site-nav"></nav>\n<main id="main"></main>\n<footer></footer></body></html>\n')
+
+def download_main():
+    """The installer's facts all come from .github/product/download.v1.json, so go-live sets them in one place."""
+    d=json.loads(read(PRODUCT/'download.v1.json'));f=e(d['file'])
+    return (f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Download Trader Cockpit for Windows.</h1>'
+            '<p class="lead">Free to install. You start on the Free plan, and paid plans start inside the app.</p>'
+            f'<div class="actions"><a class="btn primary" id="download-installer" href="{e(d["url"])}">Download for Windows</a><a class="more" href="../pricing/">See the plans</a></div>'
+            f'<p class="facts" id="download-facts">{f}, version {e(d["version"])}, {d["sizeMb"]} MB.</p></header>'
+            '<div class="prose">'
+            f'<section id="install"><h2>Install and sign in</h2><ol><li>Run {f}. Windows may show “Windows protected your PC”, because the installer has no publisher certificate. Select “More info”, then “Run anyway”.</li>'
+            '<li>Open Trader Cockpit. Its first screen links to your account page. Sign in there with your Google account, choose Create product key, and copy the key. It is shown once.</li>'
+            '<li>Paste the key into the app. The app keeps it on your PC.</li></ol></section>'
+            '<section id="needs"><h2>What you need</h2><ul><li>Windows 10 (version 2004 or later) or Windows 11, 64-bit.</li><li>Microsoft’s WebView2 runtime. Windows 11 includes it, and so does Windows 10 with current updates.</li><li>A Google account, to sign in.</li><li>An internet connection, so the app can check your plan.</li></ul></section>'
+            '<section id="plans"><h2>Plans</h2><p>Installing the app and using the Free plan cost nothing. A paid plan or an Apollo credit pack is bought inside the app, under Settings, Plan &amp; billing.</p>'
+            '<p class="actions"><a class="more" href="../pricing/">What each plan includes</a><a class="more" href="../refund-policy.html">Purchases and refunds</a></p></section>'
+            f'<section id="check"><h2>Check the file</h2><p>The file’s SHA-256 is:</p><p><code id="download-sha256">{e(d["sha256"])}</code></p>'
+            f'<p>In PowerShell, in the folder you saved it to, run <code>Get-FileHash {f}</code>. The Hash it prints should match, letter for letter; capital letters there are the same as the small ones here. If it differs, don’t run the file, and write to <a href="mailto:support@trader-cockpit.com">support@trader-cockpit.com</a>.</p></section>'
+            '</div></div></main>')
 
 def build():
     data=load()
     out={}
+    dl=DOCS/'download/index.html'
+    out['download/index.html']=re.sub(r'<main id="main".*?</main>',lambda m:download_main(),read(dl) if dl.is_file() else DOWNLOAD_SHELL,count=1,flags=re.S)
     faq=read(DOCS/'support/faq.html')
     out['support/faq.html']=re.sub(r'<main id="main".*?</main>',lambda m:faq_main(data),faq,count=1,flags=re.S)
     features=read(DOCS/'features/index.html')
@@ -253,9 +277,9 @@ def main():
     stale=[]
     for name,text in build().items():
         p=DOCS/name
-        if read(p)!=text:
+        if not p.is_file() or read(p)!=text:
             stale.append(name)
-            if not check:p.write_bytes(text.encode('utf-8'))
+            if not check:p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(text.encode('utf-8'))
     if check and stale:
         print('PRODUCT PAGES: FAIL stale: '+', '.join(stale));return 1
     print('PRODUCT PAGES: '+('PASS' if check else f'wrote {len(stale)} pages'));return 0
