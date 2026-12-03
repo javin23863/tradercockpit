@@ -223,9 +223,9 @@
     "refund-policy.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "427dbd7d33a45c376dacee264f98169b33fe26aa7274cc40339b5ba91e856752",
-      "after_sha256": "6c6cf0775be155df3cb390b86700c85668bed6d5693de4ae52a4c282e767148b",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Purchases and refunds page uses the same page frame as the other small pages, so its text no longer sits on the window's left edge",
-      "corrected_unwrapped_sha256": "8b7eb901e31f9408be566de8f5a1247f5074f8bb4d2fa7b11cbd59f0b1904d99"
+      "after_sha256": "230fcb178f7656fae73c160c721a5a5855592290cc28790c0f87fd8bee685169",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Purchases and refunds page uses the same page frame as the other small pages, so its text no longer sits on the window's left edge The separate reader's corrections: Windows version, the web view need, the product key step, no payment-method claim, the Manage plan button",
+      "corrected_unwrapped_sha256": "756481f9b3824d4468ac5f5772ac5232e0a7fa1611e2ed07cdbd6373068b77ff"
     },
     "strategy-claim-audit-checklist.html": {
       "kind": "corrected_reading_shell",
@@ -348,7 +348,7 @@
     "assets/analytics.mjs": "b119f9825e54e34edc7542084c403ea7c6b0fb971a044a4cd0c41fc45b93a959",
     "BingSiteAuth.xml": "a44787436e972d0fac6afbc2024ba31e31e066fbd622fa124e7cfd2d6fedb12d",
     "CNAME": "9313e2519f057f2811630b279ade88b9ce8fdf31ab6f02f56e3f9f8be6335613",
-    "trust/terms.html": "e04ea38367828a00a2b1062c11cfa90ca100586cfa3120a5efdad2516d310f24",
+    "trust/terms.html": "239495991b59c0f94a56fbde527d1bc9f71bdd9618464a61deb7fc6e0cbd8e52",
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "40de42d8fa755b051f53de926f14acbc539ada0950817054654773e725b553eb",
@@ -444,7 +444,7 @@
     "community/authors/tradercockpit/index.html": "3906910a8db030dbd14caa7dd8360f41789e6f402970130fc082e77d28502abd",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
     "community/strategies/200-day-breakout-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
-    "download/index.html": "c27b3d5fcac9e6c31c77fffb0f10fec7309a37077e7d76d306fa04b7fe79de22"
+    "download/index.html": "483cdb30dbba8f3d808b2f4fcaea7600263fab3cd2010744b26495bf8203fe7c"
   },
   "removed_files": [
     "assets/faq-status.mjs",
