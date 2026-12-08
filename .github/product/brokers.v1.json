@@ -43,6 +43,14 @@
     }
    }
   },
+  "capital-one": {
+   "name": "Capital One",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
   "chase": {
    "name": "Chase",
    "routes": {
@@ -53,6 +61,14 @@
   },
   "cibc": {
    "name": "CIBC Investor's Edge",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
+  "citi": {
+   "name": "Citi",
    "routes": {
     "live": {
      "trading": false
@@ -77,6 +93,14 @@
   },
   "degiro": {
    "name": "DEGIRO",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
+  "edward-jones": {
+   "name": "Edward Jones",
    "routes": {
     "live": {
      "trading": false
@@ -115,6 +139,14 @@
     }
    }
   },
+  "hargreaves-lansdown": {
+   "name": "Hargreaves Lansdown",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
   "ibkr": {
    "name": "Interactive Brokers (reports)",
    "routes": {
@@ -139,11 +171,35 @@
     }
    }
   },
+  "national-bank-direct-brokerage": {
+   "name": "National Bank Direct Brokerage",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
+  "pnc": {
+   "name": "PNC",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
   "public": {
    "name": "Public.com",
    "routes": {
     "live": {
      "trading": true
+    }
+   }
+  },
+  "qtrade-direct-investing": {
+   "name": "Qtrade Direct Investing",
+   "routes": {
+    "live": {
+     "trading": false
     }
    }
   },
@@ -157,6 +213,14 @@
   },
   "robinhood": {
    "name": "Robinhood",
+   "routes": {
+    "live": {
+     "trading": false
+    }
+   }
+  },
+  "schwab": {
+   "name": "Charles Schwab",
    "routes": {
     "live": {
      "trading": false
@@ -195,6 +259,14 @@
     },
     "live": {
      "trading": true
+    }
+   }
+  },
+  "transamerica": {
+   "name": "Transamerica",
+   "routes": {
+    "live": {
+     "trading": false
     }
    }
   },

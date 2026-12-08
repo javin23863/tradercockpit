@@ -44,17 +44,17 @@ def main() -> int:
     plan = commerce.get("plan") or {}
     if not isinstance(plan.get("unitAmount"), int) or plan.get("unitAmount", 0) <= 0: problems.append("public commerce plan must expose a positive integer unitAmount")
 
-    if manifest.get("status") != "waitlist":
-        problems.append(f"expected current public status waitlist, got {manifest.get('status')!r}")
+    if manifest.get("status") != "available":
+        problems.append(f"expected current public status available, got {manifest.get('status')!r}")
     if not manifest.get("verifiedCapabilities"):
-        problems.append("early access manifest must list its verified capabilities")
+        problems.append("the manifest must list its verified capabilities")
 
-    if 'href="early-access.html"' not in home:
-        problems.append("homepage must offer the early access list while the app is not available")
+    if 'href="download/"' not in home:
+        problems.append("homepage must offer the download")
     if 'action="https://app.kit.com/forms/10131311/subscriptions"' not in read(DOCS / "early-access.html"):
         problems.append("early access form must post to the approved list only")
     if 'type="email"' in home:
-        problems.append("the email form belongs on the early access page, not the homepage")
+        problems.append("the email form belongs on the product news page, not the homepage")
     if 'href="strategy-claim-audit-checklist.html"' not in home:
         problems.append("homepage must link to the educational checklist")
 
@@ -62,7 +62,7 @@ def main() -> int:
     for path in public_files:
         text = read(path).lower()
         for retired in ('app.kit.com', 'email_address', 'trackconfirmedsignup', 'bindwaitlistsubmit', 'waitlist-form'):
-            # Only the early access page may post to the email provider, and only these two tokens.
+            # Only the product news page (early-access.html) may post to the email provider, and only these two tokens.
             if retired in text and not (path == DOCS / "early-access.html" and retired in ("app.kit.com", "email_address")):
                 problems.append(f"retired signup wiring {retired!r}: {path.relative_to(REPO)}")
         for phrase in RISKY_PHRASES:

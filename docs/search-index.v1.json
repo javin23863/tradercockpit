@@ -1014,7 +1014,7 @@
     },
     {
       "id": "commerce.pricing",
-      "title": "A Free plan and four monthly plans.",
+      "title": "Simple plans. Every feature on every paid plan.",
       "path": "pricing/",
       "kind": "reference",
       "summary": "A Free plan with charts and unlimited paper trading. Four monthly plans from $19.99 add Strategy Builder, backtests, Apollo and every other feature.",
@@ -1046,14 +1046,31 @@
       ]
     },
     {
+      "id": "product.download",
+      "title": "Download Trader Cockpit for Windows.",
+      "path": "download/",
+      "kind": "reference",
+      "summary": "Download Trader Cockpit for Windows. Install it, sign in with your Google account and start on the Free plan.",
+      "terms": [
+        "download",
+        "install",
+        "installer",
+        "windows",
+        "sign in",
+        "product key",
+        "sha-256"
+      ]
+    },
+    {
       "id": "product.early-access",
-      "title": "Get early access",
+      "title": "Product news",
       "path": "early-access.html",
       "kind": "reference",
-      "summary": "Join the Trader Cockpit early access list and hear when the Windows app opens.",
+      "summary": "Get an email when a new version of Trader Cockpit comes out. You can unsubscribe from any email.",
       "terms": [
-        "early access",
-        "waitlist",
+        "product news",
+        "newsletter",
+        "email",
         "sign up",
         "list",
         "join"

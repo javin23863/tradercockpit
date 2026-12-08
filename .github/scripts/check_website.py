@@ -26,6 +26,7 @@ PAGES = [
     DOCS / "examples" / "index.html",
     DOCS / "examples" / "holdout-selection.html",
     DOCS / "updates" / "index.html",
+    DOCS / "download" / "index.html",
     DOCS / "help.html",
 ] + sorted((DOCS / "learn" / "concepts").glob("*.html")) + sorted(p for p in (DOCS / "community").rglob("index.html") if 'http-equiv="refresh"' not in p.read_text(encoding="utf-8"))  # a moved page's stub is not a page
 REGISTRY = DOCS / "help-registry.v1.json"
@@ -158,9 +159,19 @@ def main() -> int:
     if "pricing-tier-tab" in pricing_text or ">+ Future tier<" in pricing_text or "Reserved future pricing tier" in pricing_text or "Reserved pricing expansion slot" in pricing_text:
         problems.append("pricing must expose only the verified current plan, with no unfinished expansion controls")
     if 'type="email"' in home_text:
-        problems.append("the email form belongs on the early access page, not the homepage")
+        problems.append("the email form belongs on the product news page, not the homepage")
     if 'href="strategy-claim-audit-checklist.html"' not in home_text or 'href="features/"' not in home_text or 'href="pricing/' not in home_text:
         problems.append("the homepage must link Features, Pricing and the backtest checklist without JavaScript")
+    # The Download page's link, printed file name and version all come from one data file; they must agree.
+    installer = json.loads((REPO / ".github/product/download.v1.json").read_text(encoding="utf-8"))
+    download_text = (DOCS / "download" / "index.html").read_text(encoding="utf-8") if (DOCS / "download" / "index.html").is_file() else ""
+    if urlsplit(installer["url"]).path.split("/")[-2:] != [installer["version"], installer["file"]]:
+        problems.append(f"installer file name, link and version disagree in download.v1.json: {installer['file']}, {installer['url']}, {installer['version']}")
+    if not re.fullmatch(r"[0-9a-f]{64}", installer["sha256"]):
+        problems.append("installer SHA-256 must be 64 lowercase hex characters")
+    for marker in (f'href="{installer["url"]}"', f"Run {installer['file']}.", f"Get-FileHash {installer['file']}", f"version {installer['version']},", installer["sha256"]):
+        if marker not in download_text:
+            problems.append(f"Download page does not show the installer's {marker!r}")
     for legacy_id in ("initiate", "rungrid", "phases", "verdict", "chips"):
         if f'id="{legacy_id}"' in home_text:
             problems.append(f"legacy homepage simulation remains present: #{legacy_id}")
