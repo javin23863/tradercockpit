@@ -5,27 +5,27 @@
     {
       "id": "builder",
       "label": "Strategy Builder",
-      "summary": "Search thousands of rule combinations on the market you pick, with the costs and rules you set."
+      "summary": "Test thousands of rule ideas on your market with your own costs and risk rules, all on your PC."
     },
     {
       "id": "workflows",
       "label": "Workflows and robustness checks",
-      "summary": "Put a strategy through ordered steps, unattended, and see why strategies drop out."
+      "summary": "Chain your build and robustness checks into unattended workflows, and see which rules hold up."
     },
     {
       "id": "results",
       "label": "Results",
-      "summary": "See how a strategy really traded, with a plain verdict that says so when it's weak."
+      "summary": "See how a strategy really traded, with a straight verdict that calls out weak spots."
     },
     {
       "id": "portfolio",
       "label": "Portfolio",
-      "summary": "Combine your saved strategies and see their results together."
+      "summary": "Combine your saved strategies into one portfolio and see how they trade together."
     },
     {
       "id": "charts",
       "label": "Charts",
-      "summary": "A full charting workspace on real market data, with indicators, drawings, watchlists and your own Pine scripts."
+      "summary": "Fast multi-chart workspace on live market data, with indicators, drawings, watchlists and your own Pine scripts."
     },
     {
       "id": "order-flow",
@@ -35,12 +35,12 @@
     {
       "id": "apollo",
       "label": "Apollo assistant",
-      "summary": "An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve."
+      "summary": "Describe a setup in plain English and Apollo drafts the rules, indicators or Pine code. Nothing changes on your chart or in Builder until you approve it."
     },
     {
       "id": "models",
       "label": "Models",
-      "summary": "Machine-learning research on your saved markets or a strategy's trades, judged on data held out from the fit."
+      "summary": "Test ML signals and trade filters on your own markets or strategy history, always scored on unseen data."
     },
     {
       "id": "community",
@@ -50,7 +50,7 @@
     {
       "id": "journal",
       "label": "Journal",
-      "summary": "Review executions, research results, routines and decisions in one place, kept on your PC."
+      "summary": "Track your trades, research notes, playbooks and daily routines in one place, kept locally on your PC."
     },
     {
       "id": "data",
@@ -75,7 +75,7 @@
     {
       "id": "save",
       "label": "Your work stays on your PC",
-      "summary": "Your work stays on your PC, in a folder you own."
+      "summary": "Backtests run on your machine, and every strategy, chart layout and dataset lives in your local folder."
     }
   ],
   "platforms": [

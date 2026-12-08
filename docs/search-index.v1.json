@@ -1014,7 +1014,7 @@
     },
     {
       "id": "commerce.pricing",
-      "title": "A Free plan and four monthly plans.",
+      "title": "Simple plans. Every feature on every paid plan.",
       "path": "pricing/",
       "kind": "reference",
       "summary": "A Free plan with charts and unlimited paper trading. Four monthly plans from $19.99 add Strategy Builder, backtests, Apollo and every other feature.",

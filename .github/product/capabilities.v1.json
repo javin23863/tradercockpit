@@ -4,16 +4,17 @@
     {
       "id": "builder",
       "title": "Strategy Builder",
-      "lead": "Search thousands of rule combinations on the market you pick, with the costs and rules you set.",
+      "lead": "Test thousands of rule ideas on your market with your own costs and risk rules, all on your PC.",
       "items": [
-        "Genetic or random search over the rule space, with progress you can watch as it runs.",
+        "Genetic or random search over the rule space, with live progress as it runs.",
         "Rule parts for conditions and price levels, built on the app's own indicator math.",
-        "Your own trading rules, costs and money management on each step, with a reset to default for any part.",
-        "Strategy templates and build recipes to start from, with a template's rules shown in plain lines before you use it.",
-        "Crypto markets get sensible starting exits and costs, and the app tells you what it changed.",
+        "Your own trading rules, costs and money management on each step, with one-click reset to defaults.",
+        "Strategy templates and build recipes to start from, with every template's rules shown in plain lines before you use it.",
+        "Sensible starting exits, costs and trade sizes across stocks, futures, forex, indices, MetaTrader 5 copies and crypto, with a note telling you what the app set or kept.",
         "Any US stock or ETF, on any exchange, such as SPY.",
+        "Sort your Kept strategies by clicking any metric or name column: Fitness, Net Profit, Max Drawdown, Sharpe, Trades, in-sample or out-of-sample.",
         "Saved research ideas and candidates, and a retest of any strategy with its saved settings.",
-        "One button on the first screen saves the day's prices, opens Builder on BTC/USD and starts a strategy search."
+        "One button on the first screen opens Builder on the first supported market in your watchlist (or BTC/USD), saving fresh daily prices when needed, ready to start a strategy search."
       ],
       "shots": [
         {
@@ -21,6 +22,12 @@
           "alt": "Builder’s list of why strategies were dropped in a Builder search on EURUSD hourly bars, with each reason’s share: profit factor 80.78%, the starting population’s filters 8.31%, no trades 5.95%, trades a month 3.37%, return over drawdown 1.57%, the fitness threshold 0.02%",
           "w": 606,
           "h": 190
+        },
+        {
+          "src": "assets/features/builder-kept-list.webp",
+          "alt": "Builder’s Strategies tab showing six kept BTC/USD daily strategies with equity curves, Fitness, Net Profit, Trades and list actions",
+          "w": 2561,
+          "h": 1295
         },
         {
           "src": "assets/features/builder-setup.webp",
@@ -39,29 +46,22 @@
     {
       "id": "workflows",
       "title": "Workflows and robustness checks",
-      "lead": "Put a strategy through ordered steps, unattended, and see why strategies drop out.",
+      "lead": "Chain your build and robustness checks into unattended workflows, and see which rules hold up.",
       "items": [
-        "Ordered steps that run on their own: create, edit, save and reopen a workflow.",
-        "A library of ready-made validation workflows and strategy recipes, with search by market and timeframe.",
-        "Robustness checks on your results: out-of-sample periods, other markets, higher and lower timeframes, slippage and Monte Carlo.",
-        "Walk-forward windows, with a recompute when you change them.",
-        "Move a copy of a workflow to your saved market in one click: each step takes the market, its costs and its dates in the new range, keeps its own timeframe where the bars allow, and tells you when it can't. A step that also retests other markets can ask you to pick saved ones there, or turn that test off, before you start.",
-        "Retest steps for other markets and extra held-back periods.",
-        "Repeating workflows with no time limit. Run from this step empties only the lists it refills, so no strategy is counted twice."
+        "Build, edit, save and run multi-step workflows unattended from start to finish.",
+        "A ready-made Library of validation workflows and strategy templates with plain-English titles, searchable by market and timeframe.",
+        "Robustness checks on what survives: out-of-sample windows, extra markets, higher and lower timeframes, slippage and Monte Carlo.",
+        "Walk-forward windows that recompute as soon as you adjust them.",
+        "Clone any workflow onto your own saved market in one click: main-market steps pick up the new symbol, costs and date range automatically, while cross-market retest steps let you pick your saved markets or turn them off.",
+        "Extra retest steps for additional markets and held-back periods.",
+        "Repeating workflows with no time cap. Run from this step clears only the lists it refills, so no strategy is counted twice."
       ],
       "shots": [
         {
-          "src": "assets/features/workflow-steps.webp",
-          "alt": "A copy of the ready-made EUR/USD 1-hour workflow, stopped, with its 16 steps in order. Each card says how many times its step ran. Past OOS dropped the one strategy that reached it, and the checks after it had nothing to test or were switched off, so no strategy came through.",
-          "caption": "A copy of the ready-made EUR/USD 1-hour workflow, run on six years of saved EURUSD hourly bars, with its build set to stop at 8 strategies. The next step tested the 8 strategies the build gave it. One passed the later held-back period and none passed the earlier one, so the checks after it that were switched on had nothing to test. A card’s passes count how many times that step ran, not strategies.",
-          "w": 1546,
-          "h": 354,
-          "phone": {
-            "src": "assets/features/workflow-phone.webp",
-            "alt": "Four of the 16 step cards, steps 2, 3, 10 and 11: Future OOS ran once, Past OOS ran once and dropped the one strategy that reached it, and MC Random History and MC Slippage and Spread below them are switched off, with 0 passes.",
-            "w": 334,
-            "h": 274
-          }
+          "src": "assets/features/library-workflows.webp",
+          "alt": "The Workflows Library listing ready-made validation workflows with plain-English titles by market and timeframe, search filters and a Use this workflow button",
+          "w": 2561,
+          "h": 1335
         },
         {
           "src": "assets/features/stress-tests.webp",
@@ -79,7 +79,7 @@
     {
       "id": "results",
       "title": "Results",
-      "lead": "See how a strategy really traded, with a plain verdict that says so when it's weak.",
+      "lead": "See how a strategy really traded, with a straight verdict that calls out weak spots.",
       "items": [
         "One verdict for a strategy, with the reasons behind it.",
         "Summary, trades, equity, results by period and by market, and trade excursions.",
@@ -109,7 +109,7 @@
     {
       "id": "portfolio",
       "title": "Portfolio",
-      "lead": "Combine your saved strategies and see their results together.",
+      "lead": "Combine your saved strategies into one portfolio and see how they trade together.",
       "items": [
         "Auto build: build portfolios from your saved strategies, and send strategies straight from Results.",
         "Compose: pick strategies yourself, with a weight for each, and see the combined results.",
@@ -120,7 +120,7 @@
     {
       "id": "charts",
       "title": "Charts",
-      "lead": "A full charting workspace on real market data, with indicators, drawings, watchlists and your own Pine scripts.",
+      "lead": "Fast multi-chart workspace on live market data, with indicators, drawings, watchlists and your own Pine scripts.",
       "items": [
         "Chart types: bars, candles, hollow candles, volume candles, line, line with markers, step line, area, HLC area, baseline, columns, high-low, Heikin Ashi, Renko, line break, Kagi and range.",
         "One grouped indicator list: the standard built-in indicators at their usual settings, the Builder's own indicators, patterns and profiles, and your own.",
@@ -130,15 +130,15 @@
         "Machine-learning buy and sell signals with a read-out of how they would have done on the visible bars.",
         "Your own Pine v5 or v6 indicators and strategies run on the chart. Anything that can't run is listed with its line, or for the whole script.",
         "Ten ready-made strategies to run on any chart. The Strategy Tester shows returns, drawdowns, a buy-and-hold comparison and a sortable trade list you can download.",
-        "Run a strategy on the daily chart of a future, a forex pair or a US share. Futures use the contract's own tick size and point value.",
-        "Live US stock charts with your Alpaca account connected: today's daily candle as it forms, and 1, 5, 15 and 30 minute charts through the trading day.",
-        "Live charts and live watchlist prices for forex pairs, metals and indices from your own MetaTrader 5 terminal. The symbol search finds your broker's own symbols, such as US500.",
+        "Run Pine strategies on minute, hour, day, week or month intervals across US stocks, MetaTrader 5, OANDA, crypto and saved files. Futures use each contract’s own tick size and point value.",
+        "Live US stock charts with your Alpaca account connected: today’s daily bar as it builds, plus any minute or hour interval under a day through the trading session.",
+        "Live charts, closed-bar tick volume and watchlist prices for forex, metals and indices from your own MetaTrader 5 terminal, using your broker’s own symbols such as US500.",
         "When a live price falls behind, the chart says how old it is, timed by the market's own clock.",
         "Symbol search across markets: type a stock, future, forex pair, index or coin, including micro and mini futures by name.",
         "Watchlists for any market: your own columns, grouping by exchange or kind of market, flags, notes, several lists, an alert on a whole list, and hotlists that rank a whole exchange. Right-click a row to add it to another list, and move with the arrow keys. Import, export or copy a list as text.",
-        "Live stock prices in the watchlist with your Alpaca account connected: the last price and the day’s change.",
+        "Live watchlist prices and day’s change across crypto, MetaTrader 5, OANDA and Alpaca US stocks.",
         "A ready-made Markets list of stocks, indices, forex pairs and futures. One click opens the daily chart with up to twenty years of history.",
-        "Alerts on price, values, indicator lines and drawings, with notices and sounds, and a log of what fired. Price and drawing alerts work on any live chart, US stocks and MetaTrader 5 markets included. A stock's alert watches only trades inside the trading session. Indicator alerts such as RSI also work on a live US stock's 1, 5, 15 and 30 minute charts, except indicators that use volume.",
+        "Price, drawing and indicator alerts with sounds, desktop notices and a fired-alert log, live across crypto, MetaTrader 5, OANDA and intraday US stocks (non-volume indicators on US stocks).",
         "Side panels that drag wider or fold away: a data window and an object tree for your drawings and indicators.",
         "Backtest this market: one button on a chart opens Builder on that market's saved bars. On a Coinbase or Kraken chart its fees are already set.",
         "Bar Replay, saved views, compare charts, and up to 16 charts at once on a paid plan, with the symbol, the crosshair, the bars in view and the chart settings linked across them."
@@ -211,7 +211,7 @@
       "lead": "See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected.",
       "items": [
         "Footprint with per-bar delta and volume, value area, stacked imbalance and row size in ticks.",
-        "On a live US stock's 1, 5, 15 and 30 minute charts while the market is open, the footprint reads one US exchange's trades: a trade counts as a buy at or above that exchange's ask and a sell at or below its bid at that moment. Most of the shares it shows have no side. They count in volume and the profile but not in delta, and the chart's key says so.",
+        "Live footprint on US stock charts up to 30 minutes (intervals that divide 30 minutes, such as 1, 5, 10, 15 or 30m) during market hours with your Alpaca account connected, and 24/7 on crypto exchanges, showing buy and sell volume at each price, delta and value area.",
         "TPO market profile, with letters, colours by time, volume, trades or delta, and trading hours.",
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
         "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
@@ -231,16 +231,10 @@
             "alt": "The latest three bars of a BTC/USD 1-minute footprint: sell and buy volume at each price, and under each bar its delta and volume",
             "w": 388,
             "h": 232
-          }
-        },
-        {
-          "src": "assets/features/footprint-crop.webp",
-          "alt": "A footprint on AAPL’s live 1-minute chart while the US market is open: five bars with the shares sold and bought at each price, and under each bar its sell and buy totals, delta and volume, such as 549 sold, 18 bought, delta −531 and volume 11K",
-          "w": 377,
-          "h": 478,
+          },
           "tile": {
             "src": "assets/features/footprint-tile.webp",
-            "alt": "Five bars of an AAPL 1-minute footprint: the shares sold and bought at each price, and under each bar its delta and volume",
+            "alt": "BTC/USD 1-minute footprint bars showing sell and buy volume at each price, with delta and total volume under every bar",
             "w": 377,
             "h": 260
           }
@@ -262,7 +256,7 @@
     {
       "id": "apollo",
       "title": "Apollo assistant",
-      "lead": "An assistant beside your work that drafts a strategy from an idea in plain words. Changes it proposes wait for your Approve.",
+      "lead": "Describe a setup in plain English and Apollo drafts the rules, indicators or Pine code. Nothing changes on your chart or in Builder until you approve it.",
       "items": [
         "Describe an idea in plain words and get a Builder rule part, or a Pine script that's checked before you see it.",
         "A strategy it drafts opens in Builder from its Open in Builder button, where you set the market and the stop loss. It asks before it compiles or starts a run.",
@@ -277,13 +271,21 @@
     {
       "id": "models",
       "title": "Models",
-      "lead": "Machine-learning research on your saved markets or a strategy's trades, judged on data held out from the fit.",
+      "lead": "Test ML signals and trade filters on your own markets or strategy history, always scored on unseen data.",
       "items": [
-        "Studies with purged cross-validation, the deflated Sharpe ratio and triple-barrier labels.",
-        "Your chart indicators as features, or a strategy's own trades as the data.",
-        "Held-out forecasts shown on the chart, and a route from a model to a Builder strategy and a Library validation.",
-        "Any model you name, such as ARIMA or EGARCH, or one you describe to Apollo: fitted on the earlier bars, checked on the later bars against a baseline, and explained in plain words.",
-        "A sample study with clearly labelled made-up trades, so you can learn the page before using your own data."
+        "Quick 3-step setup with a built-in \"How Models works\" walkthrough and a sample study on clearly labelled made-up trades.",
+        "Purged cross-validation, deflated Sharpe ratio, triple-barrier labels and plain-English scores so you can tell real edge from luck.",
+        "Use your chart indicators as features, or a strategy’s own trades as the dataset.",
+        "Plot held-out forecasts right on the chart, then move a promising model straight into Builder and Workflows.",
+        "Run any named model like ARIMA or EGARCH, or describe one to Apollo: fitted on earlier bars, tested on unseen bars against a baseline and explained in plain English."
+      ],
+      "shots": [
+        {
+          "src": "assets/features/models-landing.webp",
+          "alt": "The Models workspace showing its three-step setup, the How Models works walkthrough and the clearly labelled sample study on made-up trades",
+          "w": 2561,
+          "h": 1335
+        }
       ]
     },
     {
@@ -296,7 +298,7 @@
         "Test a community strategy on your own chart, or re-run its published test on your PC and see your numbers under the published ones.",
         "Every community indicator shows a picture of what it draws and one line saying what it does.",
         "Editors’ picks, “Used by” counts on every card, and sorts for trending this week, most liked, most used and newest. Every author has a page.",
-        "Like an item, follow its author, comment and reply. Comments stay on markets and trading: insults, sales pitches and links are refused before they post, and anyone can report a comment.",
+        "Like, save, follow authors and discuss setups right inside the app, moderated to keep spam and pitches out.",
         "Star an item to keep it under Saved. A saved indicator also shows under Favorites in the chart’s indicator list.",
         "Publish your own indicator, chart idea or tested strategy. Each is reviewed before it goes public, and you can update it later.",
         "On a paid plan, publish a tested strategy straight from Results, or build a community strategy with Apollo."
@@ -313,7 +315,7 @@
     {
       "id": "journal",
       "title": "Journal",
-      "lead": "Review executions, research results, routines and decisions in one place, kept on your PC.",
+      "lead": "Track your trades, research notes, playbooks and daily routines in one place, kept locally on your PC.",
       "items": [
         "Trades, a calendar with daily notes, reports, a notebook, playbooks, routines and prop-firm tracking.",
         "Import statements from many broker file formats.",
@@ -333,14 +335,23 @@
       "title": "Market data and import",
       "lead": "Connect a broker or exchange, or bring your own files, checked row by row.",
       "items": [
-        "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes M2 to D5.",
+        "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes 2m to 5d.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
-        "Forex, metals and index history downloaded inside the app at no charge. The feed can leave days out: after a download the app shows the dates it saved and counts the weekdays in between with no bars.",
+        "Free in-app historical downloads for forex, metals and indices, with built-in date coverage and gap checks after every download.",
         "Your own price files: CSV in common layouts and TradingView's chart export, checked row by row.",
-        "MetaTrader 5 from your own terminal: history, live charts, and your broker's own symbols in the symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
+        "MetaTrader 5 from your own terminal: history, live charts with closed-bar tick volume and your broker's own symbols in symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
         "Daily bars cut on the exchange's own trading day from a futures or forex file of shorter bars, with holiday sessions handled. Futures files are matched to the exact contract (micro, mini or standard) and show its point value.",
+        "Manage saved files, exchange downloads, broker histories and Backtest data copies in My Data. Removing a saved file, broker history or Backtest data copy is blocked while a chart, alert, workflow or model still uses it.",
         "Saved history kept in your own data folder."
+      ],
+      "shots": [
+        {
+          "src": "assets/features/mydata-saved.webp",
+          "alt": "Data organization showing My Data with saved daily markets, date coverage, bar count, readiness badges and the Use in Builder button",
+          "w": 2561,
+          "h": 1335
+        }
       ]
     },
     {
@@ -361,7 +372,7 @@
       "items": [
         "Our own order simulator, with commission, leverage and shorting. Orders fill at the live bid and ask on crypto charts with no broker account.",
         "US stocks at the live bid and ask while the market is open, with an Alpaca paper account connected. The ticket shows how old its price is and won't open a position on a stale one.",
-        "Forex pairs at your MetaTrader 5 terminal's live bid and ask. The ticket shows how many units a lot holds. On a paper account it starts at the smallest size your broker takes, such as 0.01 lot, unless you set a size for that market. While the price is not live, new orders switch off and Close, Flatten and Cancel stay on. A shut market says when its last price came, on the broker's clock.",
+        "Paper trade forex, metals and indices at your MetaTrader 5 terminal’s live bid and ask, with automatic lot-unit sizing and stale-quote protection.",
         "Buy and sell on the chart, with order and position lines, take profit and stop loss, and a mark on the bar for each fill. Drag an entry line and exits set in ticks keep their distance and side.",
         "A price ladder beside the chart: click a price to place a limit or a stop, and buy or sell at market from the top.",
         "Right-click the chart or the price scale to buy or sell at that price.",
@@ -394,7 +405,7 @@
     {
       "id": "save",
       "title": "Your work stays on your PC",
-      "lead": "Your work stays on your PC, in a folder you own.",
+      "lead": "Backtests run on your machine, and every strategy, chart layout and dataset lives in your local folder.",
       "items": [
         "Searches and backtests run on your computer, and your strategies, results, charts and data are saved in your own folder.",
         "What you publish to the Community goes to our service, and what you ask Apollo is sent to the AI service that answers it."
@@ -417,7 +428,7 @@
       "id": "free",
       "name": "Free",
       "price": 0,
-      "summary": "Charts, order flow, paper trading, the Community and your Journal, after a free sign-in. No payment.",
+      "summary": "Charts (up to 4 at once), crypto order flow, unlimited paper trading, Community and Journal, free after sign-in.",
       "facts": [
         [
           "Charts at once",
@@ -474,7 +485,7 @@
       "id": "core",
       "commerce": "Core",
       "name": "Core",
-      "summary": "Everything, with one Apollo task at a time.",
+      "summary": "Every feature unlocked, with 4,000 monthly Apollo credits and unlimited local strategy building.",
       "credits": 4000,
       "jobs": 1,
       "modelsBatch": 1
@@ -483,7 +494,7 @@
       "id": "trader",
       "commerce": "Trader",
       "name": "Trader",
-      "summary": "Everything, with more Apollo credits and two Apollo tasks at a time.",
+      "summary": "Every feature unlocked, 10,000 monthly Apollo credits, 2 parallel Apollo tasks and 5-model batches.",
       "credits": 10000,
       "jobs": 2,
       "modelsBatch": 5
@@ -492,7 +503,7 @@
       "id": "quant",
       "commerce": "Quant",
       "name": "Quant",
-      "summary": "Everything, for heavier research with Apollo and Models.",
+      "summary": "Built for heavy research: 20,000 monthly Apollo credits, 4 parallel tasks and 20-model batches.",
       "credits": 20000,
       "jobs": 4,
       "modelsBatch": 20
@@ -501,7 +512,7 @@
       "id": "apollo-pro",
       "commerce": "ApolloPro",
       "name": "Apollo Pro",
-      "summary": "Everything, with the most Apollo credits and tasks at a time.",
+      "summary": "For the heaviest research workloads: 30,000 monthly Apollo credits, 6 parallel tasks and 50-model batches.",
       "credits": 30000,
       "jobs": 6,
       "modelsBatch": 50
@@ -629,7 +640,7 @@
   "facts": {
     "communityIndicators": "nearly 1,000",
     "financeMethods": "more than 50",
-    "unmetered": "Searches and backtests run on your PC with no count or credit limit on any paid plan. A repeating workflow runs until its own stop rules or until you stop it."
+    "unmetered": "Strategy searches and backtests run locally on your own PC with no run caps or credit burn. Leave a workflow running overnight until it hits your target."
   },
   "communityPicture": "community/img/063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413.png"
 }
