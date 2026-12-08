@@ -70,7 +70,7 @@
     {
       "id": "brokers",
       "label": "Connect your broker",
-      "summary": "31 brokers connect to Trader Cockpit, and your account activity comes into your Journal."
+      "summary": "40 brokers connect to Trader Cockpit, and your account activity comes into your Journal."
     },
     {
       "id": "save",
@@ -90,8 +90,8 @@
     "summary": "Download Trader Cockpit for Windows and start on the Free plan. Paid plans start inside the app."
   },
   "brokers": {
-    "connectable": 31,
+    "connectable": 40,
     "tradeFromChart": 10,
-    "seeAccount": 21
+    "seeAccount": 30
   }
 }

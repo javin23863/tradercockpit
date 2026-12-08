@@ -17,7 +17,7 @@
 - [Market data and import](https://trader-cockpit.com/features/#data): Connect a broker or exchange, or bring your own files, checked row by row.
 - [Exports](https://trader-cockpit.com/features/#exports): Take a strategy to your platform, or get a clear reason why it can't match.
 - [Paper trading](https://trader-cockpit.com/features/#paper): Practice with simulated money at live prices: on crypto charts, on forex pairs from your own MetaTrader 5 terminal, and on US stocks with an Alpaca paper account connected. Or practice on saved history in Bar Replay.
-- [Connect your broker](https://trader-cockpit.com/features/#brokers): 31 brokers connect to Trader Cockpit, and your account activity comes into your Journal.
+- [Connect your broker](https://trader-cockpit.com/features/#brokers): 40 brokers connect to Trader Cockpit, and your account activity comes into your Journal.
 - [Your work stays on your PC](https://trader-cockpit.com/features/#save): Backtests run on your machine, and every strategy, chart layout and dataset lives in your local folder.
 
 ## Guides: start here
