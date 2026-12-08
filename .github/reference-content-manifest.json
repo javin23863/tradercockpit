@@ -1,7 +1,7 @@
 {
   "schema": "tradercockpit.reference-reading-shell/v1",
   "base_commit": "aceeef931a54d230133e53296fb810d94e0dd0a7",
-  "home_sha256": "08597277d7c2cb89b3fa7d605d12b76e42687a7bc45f62e456f5362efd1da2d7",
+  "home_sha256": "b95ca8528c2e454784a13ab8951a4668eb38c2ac0902e6a1334a9070d39f8d1d",
   "files": {
     "404.html": {
       "kind": "corrected_reading_shell",
@@ -352,7 +352,7 @@
     "assets/social/tradercockpit-card.png": "6c706f67a589c7c670b3ede65dc41b7a32726f206f69b82f3da6207b61b69065",
     "assets/social/tradercockpit-logo.png": "64d3d40428ffd6a85014536b3552d12fa21d4e20e6c7631f73e9e2036eef5cf6",
     "llms.txt": "835242445a06890df27408aeee71eeec4d576ec0db856a534a396e9b1b313d20",
-    "features/index.html": "68e7a07163afc4e3503959bfcc13fbed551fc4843dbf3d18dbe8a6ee99d53041",
+    "features/index.html": "fea014e0fdfcc09859bc76229cc5f225d2023f6d73069a81522ec9c3286e2fd9",
     "early-access.html": "cb8bd8c1b4c2511a9a01b5c9c490c7c00a96e19a5b32b85c66ffd107e2c1752a",
     "assets/early-access.mjs": "88de202347c4e3028998df9d9fed3820519b20be97d58d262fea26e96d2c94ce",
     "assets/features/tpo.webp": "0883e219a4de4f54425ec5761f66b70924154505484c1a007cc949e0c53c6e21",
@@ -394,7 +394,7 @@
     "assets/features/workflow-phone.webp": "0019f61858e6d4548475bd6086e68bb92a348422d632ca0fc659b5d17cfc81a5",
     "assets/features/verdict.webp": "650ad913400aeb04b1f7af8ac2c373f3ec98e8818b46abc32da0dcbccb406ce2",
     "assets/features/verdict-phone.webp": "6fc72a52cd432ae5c1707645a0ab1a570dc7a06ed121a2f94d47d791e8544652",
-    "assets/features/pine-editor.webp": "ab61cfcce67751d8ad492e8c7eea324b0f43444b848ccf881bfd7d6e727718e2",
+    "assets/features/pine-editor.webp": "00ffe05c394c20ded6933dc2d27b7d264588dcc493d8d78aa7180212e161fc44",
     "assets/features/watchlist.webp": "9b0921ade2af337f623f42421389628ccf4e604113ab08a92a4f6f46af5c14b9",
     "community/img/063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413.png": "50c6055a7dc22b2297462b8e3adc29a9c70df3331dc44e0b157ed0938676efc1",
     "community/img/18dd2fabd8e3e2758e816a5515e2c519b12f4bd43f76059fb8f16d2515fcf8cb.png": "ce08a9a6aeabfe158870e9237ff219560e9ee5220c3bcb7cd142b35d2ffce780",
@@ -403,7 +403,7 @@
     "community/strategies/bottom-of-the-10-day-range/index.html": "dd71995fb41073bcd90287c261de958b105e77a9a3f50299d4eb168859c9290b",
     "community/strategies/seven-day-low-in-an-uptrend/index.html": "d5fd651b35dfc1a5c23024398f7f824c641db89112a82414e0d260c6d823dbe3",
     "community/strategies/sharp-drop-rebound/index.html": "bbe7dbc204859f81568edfbe129e0524f6d7797d56fd6096000199f8e1efbc3a",
-    "assets/features/journal-crop.webp": "61ad9fc94e1472c16d504a8f9701f7d07d3edb725f25b816dfb65b5a11f180ad",
+    "assets/features/journal-crop.webp": "d0e40da9ffd1463063efc9bd7d202a6cb3f9a163e94b241c2135ea1e61460963",
     "assets/features/paper-crop.webp": "6f07f86aac9121cf6d5674f5bf0789be9e9e94ba846fc53a893d26853fc503dd",
     "assets/features/footprint-crop.webp": "4090fb6ec90d76682b876334b12a9d57033a2f881a65c022913d2c875de857dd",
     "assets/features/chart-phone.webp": "3b4e4e0e034eceb60225010cd0ea1053b9c54f573f6feba5db413c0494c5f7c1",
@@ -411,8 +411,8 @@
     "assets/features/indicators-crop.webp": "784af117395ca0db5834d3b4c2798c0456a9b744111ac9ad848db9d789e08ab6",
     "assets/features/alerts-crop.webp": "087eca9947ba7e3d4b5b60580447d15357c0f113e1f7c7beee7d598aaffd3c5c",
     "assets/features/drawings-crop.webp": "8e2597efae6f52623e757ae670124fb1ac352731036455629a77a756e915b193",
-    "assets/features/builder-setup.webp": "20b3481322ee74c5b4908b61a472db2768fb993471d133dbdd29bf33dee66109",
-    "assets/features/builder-phone.webp": "f4fda6722426e8640cf9f24de81859fa830dd3101b3b2052ed4b5da2964d8972",
+    "assets/features/builder-setup.webp": "39c8731b826edb95e9f570c943ab14ef51324cc0c358f5dd6b82e42a61074a03",
+    "assets/features/builder-phone.webp": "e4641929bc8aa049755ecaa2064cae870482396897e8517fe89a25c3c7ec6fa6",
     "assets/features/run-reasons.webp": "562fe2e7c438edc9c53b00e6b9e16d0cb8aa68484c8573d1d0eca22f360442af",
     "assets/features/builder-search.mp4": "ca41da6586d3be4fd2a2c8131d47067bdb74c6d4ca61e23f4e9ba26295451408",
     "assets/features/builder-search-poster.webp": "489bbab7b3df062f164571ef3c91fc106c03d9986d1d3be7481bfa5b95304544",
@@ -448,7 +448,8 @@
     "assets/features/builder-kept-list.webp": "1315f5b451d7a81f7aa20df8352fae2af615b98b244808130fecf79ce7af7d38",
     "assets/features/library-workflows.webp": "47c61b21f0706cd776c002fc707bb1247d5383c2ef7feea340c092ed5dd80712",
     "assets/features/models-landing.webp": "2086e39c73ff86dc03d0b90bca173e642c36e3eeb1703cdffbef004e5b486097",
-    "assets/features/mydata-saved.webp": "76ba696e260ba7b14a64094163d3f094712a4291bfa44260e7e2a8ffcc5f6588"
+    "assets/features/mydata-saved.webp": "76ba696e260ba7b14a64094163d3f094712a4291bfa44260e7e2a8ffcc5f6588",
+    "assets/features/apollo-workspace.webp": "fc1e319d240c8d66d5a1e14aca5e9d9f3081b06dd3f2b0ca06d18b022a7d5288"
   },
   "removed_files": [
     "assets/faq-status.mjs",

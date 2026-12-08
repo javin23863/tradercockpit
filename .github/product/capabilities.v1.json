@@ -31,14 +31,14 @@
         },
         {
           "src": "assets/features/builder-setup.webp",
-          "alt": "Builder’s setup on a saved EURUSD hourly file: the menu with the market, trading rules and money management, MetaTrader 4 rules, and the market picker listing MetaTrader 5 markets",
-          "w": 1540,
-          "h": 588,
+          "alt": "Builder’s setup on saved BTC/USD daily bars: setup menu with Market data, Trading rules, Money management, Rule parts, Search, Scoring and filters and Stress tests, Crypto exchange rules, percentage stop and target defaults, and the market picker listing saved 1m, 1h and 1d Coinbase histories",
+          "w": 1380,
+          "h": 780,
           "phone": {
             "src": "assets/features/builder-phone.webp",
-            "alt": "Builder’s setup menu on a saved EURUSD hourly file: market data, trading rules, money management, what to search for, rule parts, partial exits, the search, scoring and filters, stress tests with 1 of 8 on, strategy lists and notes",
-            "w": 223,
-            "h": 604
+            "alt": "Builder’s setup menu on saved BTC/USD daily bars: market data, trading rules, money management, what to search for, rule parts, partial exits, search, scoring and filters, stress tests, strategy lists and notes",
+            "w": 232,
+            "h": 610
           }
         }
       ]
@@ -199,9 +199,9 @@
         },
         {
           "src": "assets/features/pine-editor.webp",
-          "alt": "A Pine strategy in the editor",
-          "w": 768,
-          "h": 425
+          "alt": "The Pine Script v6 editor panel on a chart showing a starter EMA indicator script with Add to chart, Delete and Publish buttons",
+          "w": 524,
+          "h": 570
         }
       ]
     },
@@ -266,6 +266,14 @@
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
         "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan."
+      ],
+      "shots": [
+        {
+          "src": "assets/features/apollo-workspace.webp",
+          "alt": "Apollo workspace showing Turn a trading idea into a tested strategy, starter prompts for testing an idea, understanding results and exploring saved markets, plus the prompt box with image or trade-log attachment and Plan first option",
+          "w": 1160,
+          "h": 665
+        }
       ]
     },
     {
@@ -324,9 +332,9 @@
       "shots": [
         {
           "src": "assets/features/journal-crop.webp",
-          "alt": "The Journal’s tabs and its trade calendar",
-          "w": 795,
-          "h": 552
+          "alt": "The Journal workspace showing all nine tabs, Paper Trading account filter, trade calendar with 516 recorded trades, and the Daily note panel with templates and Apollo draft actions",
+          "w": 1385,
+          "h": 750
         }
       ]
     },
