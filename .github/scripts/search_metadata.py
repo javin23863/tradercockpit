@@ -26,7 +26,7 @@ SAME_AS = ['https://www.youtube.com/@Thetradercockpit']
 ALT_NAMES = ['TraderCockpit', 'Trader-Cockpit']
 START, END = '<!-- search-meta:start -->', '<!-- search-meta:end -->'
 SECTIONS = {'learn': 'Learn', 'methods': 'Methods', 'how-to': 'How-Tos', 'examples': 'Examples', 'docs': 'Documentation',
-            'support': 'Support', 'trust': 'Trust', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community', 'blog': 'Blog'}
+            'support': 'Support', 'trust': 'Trust', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community', 'creators': 'Creators', 'blog': 'Blog'}
 SKIP = {'404.html', 'confirmed.html', 'thanks.html', 'help.html'}
 
 

@@ -70,6 +70,7 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
         for path,route,title,h1,job,worst,action in (
             ('features/index.html','/features/','Features — Trader Cockpit','What Trader Cockpit does today.','See what the app does today, each item shown from the real app on real market data.','Treating a screen as a promise of results.','Download for Windows'),
             ('download/index.html','/download/','Download — Trader Cockpit','Download Trader Cockpit for Windows.','Download the installer, install it and sign in.','Running a file that is not ours.','Download for Windows'),
+            ('creators/index.html','/creators/','Creator Partner Program: 10%–25% Recurring | Trader Cockpit','Creator Partner Program','Understand the Trader Cockpit Creator Partner Program recurring share brackets, terms, and how to claim a creator code inside the app.','Treating referral revenue examples as guaranteed earnings or product output as financial advice.','Download for Windows'),
             ('early-access.html','/early-access.html','Product news — Trader Cockpit','Product news','Leave an email to hear when a new version comes out.','Expecting trading advice by email.','Sign up')):
             page=copy.deepcopy(pricing);page.update(path=path,route=route,title=title,reviewed_h1=h1,kind='landing')
             page['hierarchy'].update(focal_point=h1,primary_action=action);page['intent'].update(primary_job=job,worst_mistake=worst);page['audit']=dict(PENDING_AUDIT)

@@ -112,7 +112,7 @@ def index_page(items):
     rel='community/index.html'
     jump=''.join(f'<a href="#{FOLDER[k]}">{n}</a>' for k,n in KINDS.items() if any(i['kind']==k for i in items))
     go,label=cta('../')
-    main=f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Strategies, indicators and ideas.</h1><p class="lead">Study the rules and backtest behind a strategy, read an indicator’s Pine code, and open them in Trader Cockpit. Research, not financial advice, and no result is promised.</p><div class="actions"><a class="btn primary" href="{go}">{label}</a></div></header>{sections(items,rel)}</div></main>'
+    main=f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>Strategies, indicators and ideas.</h1><p class="lead">Study the rules and backtest behind a strategy, read an indicator’s Pine code, and open them in Trader Cockpit. Research, not financial advice, and no result is promised.</p><div class="actions"><a class="btn primary" href="{go}">{label}</a><a class="more" href="../creators/">Creator Partner Program (10%–25% recurring)</a></div></header>{sections(items,rel)}</div></main>'
     return rel,shell(rel,'Trading Strategies and Pine Indicators | Trader Cockpit Community','Trading strategies with their rules and backtests, open-source Pine indicators, and ideas, to study and open in Trader Cockpit.',main)
 
 def facts(rows):return '<dl class="kv">'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in rows if v is not None)+'</dl>'
