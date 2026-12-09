@@ -1,8 +1,8 @@
 {
  "note": "The Windows installer on the Download page. Go-live sets all five from the final build; the link is where the app's release tool puts the file (<version>/TraderCockpit-Setup.exe); check_website.py refuses a link that disagrees with the version or the file name.",
- "version": "1.1.0",
+ "version": "1.1.1",
  "file": "TraderCockpit-Setup.exe",
- "url": "https://storage.googleapis.com/tradercockpit-desktop-updates/1.1.0/TraderCockpit-Setup.exe",
+ "url": "https://storage.googleapis.com/tradercockpit-desktop-updates/1.1.1/TraderCockpit-Setup.exe",
  "sizeMb": 713,
- "sha256": "b8dbbb175c7ab302a4482f2ea0112851b13b43a6af3955d8caa4c6ad336194b5"
+ "sha256": "6a55ab0fa0b9a6e866d63dbad375abd07a7e71af75307fa275b965439e80c853"
 }
