@@ -20,6 +20,11 @@
   "description": "Free guides to what a backtest can and cannot tell you: out-of-sample testing, Monte Carlo, walk-forward, drawdown and selection bias.",
   "h1": "Learn to test a strategy honestly."
  },
+ "blog/index.html": {
+  "title": "Trader Cockpit Blog: Order Flow, Risk & Strategy Testing",
+  "description": "Plain-English articles on charting, order flow, strategy stress-testing, prop-firm risk control, and moving a tested trading strategy to live execution.",
+  "h1": "Trader Cockpit Blog"
+ },
  "how-to/index.html": {
   "title": "How-To Guides: Backtest, Stress-Test and Read a Strategy",
   "description": "Step-by-step guides to building, backtesting and stress-testing a strategy in Trader Cockpit, and to reading the result.",

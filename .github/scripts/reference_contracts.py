@@ -12,6 +12,10 @@ def guide_pages():
     """How-to guides added after the baseline are plain files, so their rows follow the files too."""
     return sorted('how-to/'+p.name for p in (DOCS/'how-to').glob('*.html') if p.name not in BASELINE_HOW_TO)
 
+def blog_pages():
+    """Blog index and articles are plain files under docs/blog/, so their rows follow the files too."""
+    return sorted('blog/'+p.name for p in (DOCS/'blog').glob('*.html')) if (DOCS/'blog').is_dir() else []
+
 # Every page was rebuilt on one design system (19 Nov 2026), so every page waits for the owner's review.
 PENDING_OWNER_VISUAL_REVIEW=frozenset(p.relative_to(DOCS).as_posix() for p in DOCS.rglob('*.html'))
 PENDING_AUDIT={'status':'pending_visual_review','visual_approval':False}
@@ -84,6 +88,11 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
         # Title, h1 and review state are filled from the file by the loop below.
         page=copy.deepcopy(how_to);page.update(path=path,route='/'+path)
         page['intent'].update(primary_job='Do one job in the Trader Cockpit app by following the steps, and know what the result should look like.',worst_mistake='Treating a backtest, a simulation or a paper trade as a promise of results.')
+        data['pages'].append(page)
+    for path in blog_pages() if how_to is not None else []:
+        is_index = path.endswith('/index.html')
+        page=copy.deepcopy(how_to);page.update(path=path,route='/'+path.removesuffix('index.html'),kind='landing' if is_index else 'how-to')
+        page['intent'].update(primary_job='Choose a blog post to read.' if is_index else 'Read a plain-English trading workflow article and apply the checklist safely.',worst_mistake='Treating educational guidance or a backtest as a promise of future trading results.')
         data['pages'].append(page)
     # The record follows the page: title and h1 are read from the published file, and the review state from the set above.
     for row in data['pages']:

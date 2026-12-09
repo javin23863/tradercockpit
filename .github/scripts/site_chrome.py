@@ -11,7 +11,7 @@ import json,re,sys
 
 ROOT=Path(__file__).resolve().parents[2];DOCS=ROOT/'docs'
 NAV=(('features/','Features'),('pricing/','Pricing'),('community/','Community'),('learn/','Learn'),('support/','Support'))
-SECTION={'features':'features/','pricing':'pricing/','community':'community/','learn':'learn/','how-to':'learn/','methods':'learn/','examples':'learn/','docs':'learn/','strategy-claim-audit-checklist.html':'learn/','support':'support/','trust':'support/','updates':'support/','help.html':'support/'}
+SECTION={'features':'features/','pricing':'pricing/','community':'community/','learn':'learn/','how-to':'learn/','methods':'learn/','examples':'learn/','blog':'learn/','docs':'learn/','strategy-claim-audit-checklist.html':'learn/','support':'support/','trust':'support/','updates':'support/','help.html':'support/'}
 FOOTER=(
     ('Product',(('features/','Features'),('pricing/','Pricing'),('download/','Download'),('community/','Community'),('updates/','Updates'))),
     ('Guides',(('learn/','Learn'),('how-to/','How-to guides'),('methods/','Methods'),('examples/','Worked examples'),('strategy-claim-audit-checklist.html','Backtest checklist'))),
@@ -114,19 +114,23 @@ def hub_main(rel):
                   ('start-here.html','How to judge a backtest','The order to ask questions of any backtest, from the claim to what was tried before it.'),
                   ('../strategy-claim-audit-checklist.html','Backtest checklist','One page of questions to ask before you believe a published backtest.'),
                   ('glossary.html','Glossary','Backtesting terms in plain language, each linked to its full guide.'),
-                  ('videos.html','Video lessons','Short lessons, each paired with a written guide.')))
+                  ('videos.html','Video lessons','Short lessons, each paired with a written guide.'),
+                  ('../blog/','Blog','Practical notes on charting, order flow, prop-firm risk, and live strategy execution.')))
               +'</ul></section>'
               +group('Concepts','learn/concepts','concepts')+group('How-to guides','how-to','how-to')+group('Methods','methods','methods')+group('Worked examples','examples','examples'))
         lead='Free guides to what a backtest can and cannot tell you.'
     elif rel=='how-to/index.html':
         body=group('Guides','how-to','guides')+f'<p class="measure">Each guide links to the idea behind it. The ideas are in <a href="{up}learn/#concepts">Concepts</a> and <a href="{up}methods/">Methods</a>.</p>'
         lead='Step-by-step guides to testing a strategy and reading the result.'
+    elif rel=='blog/index.html':
+        body=group('Latest posts','blog','latest')
+        lead='Practical notes on charting, order flow, prop-firm risk, and taking a tested strategy from backtest to live execution.'
     else:
         body=group('Examples','examples','list')
         lead='Each example follows one question from the first result to its limits. The data is made up for teaching and marked as such.'
     return f'<main id="main" tabindex="-1"><div class="wrap"><header class="page-head"><h1>{e(row["h1"],quote=False)}</h1><p class="lead">{lead}</p></header>{body}</div></main>'
 
-HUBS=('learn/index.html','how-to/index.html','examples/index.html')
+HUBS=('learn/index.html','how-to/index.html','examples/index.html','blog/index.html')
 
 def build():
     out={}

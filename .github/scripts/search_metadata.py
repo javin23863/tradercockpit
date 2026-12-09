@@ -26,7 +26,7 @@ SAME_AS = ['https://www.youtube.com/@Thetradercockpit']
 ALT_NAMES = ['TraderCockpit', 'Trader-Cockpit']
 START, END = '<!-- search-meta:start -->', '<!-- search-meta:end -->'
 SECTIONS = {'learn': 'Learn', 'methods': 'Methods', 'how-to': 'How-Tos', 'examples': 'Examples', 'docs': 'Documentation',
-            'support': 'Support', 'trust': 'Trust', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community'}
+            'support': 'Support', 'trust': 'Trust', 'pricing': 'Pricing', 'updates': 'Updates', 'community': 'Community', 'blog': 'Blog'}
 SKIP = {'404.html', 'confirmed.html', 'thanks.html', 'help.html'}
 
 
@@ -38,7 +38,7 @@ def is_article(rel: str, cfg: dict) -> bool:
     if rel in cfg['articles']:
         return True
     parts = rel.split('/')
-    return len(parts) > 1 and parts[0] in {'methods', 'how-to', 'examples'} and parts[-1] != 'index.html' or rel.startswith('learn/concepts/')
+    return len(parts) > 1 and parts[0] in {'methods', 'how-to', 'examples', 'blog'} and parts[-1] != 'index.html' or rel.startswith('learn/concepts/')
 
 
 def attr(value: str) -> str:
