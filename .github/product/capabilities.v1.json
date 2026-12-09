@@ -138,7 +138,9 @@
         "Watchlists for any market: your own columns, grouping by exchange or kind of market, flags, notes, several lists, an alert on a whole list, and hotlists that rank a whole exchange. Right-click a row to add it to another list, and move with the arrow keys. Import, export or copy a list as text.",
         "Live watchlist prices and day’s change across crypto, MetaTrader 5, OANDA and Alpaca US stocks.",
         "A ready-made Markets list of stocks, indices, forex pairs and futures. One click opens the daily chart with up to twenty years of history.",
-        "Price, drawing and indicator alerts with sounds, desktop notices and a fired-alert log, live across crypto, MetaTrader 5, OANDA and intraday US stocks (non-volume indicators on US stocks).",
+        "Price, drawing and indicator alerts with sounds, desktop notices, a fired-alert log and webhook delivery (including formatted Discord embeds and Slack messages), live across crypto, MetaTrader 5, OANDA and intraday US stocks (non-volume indicators on US stocks).",
+        "Live market scanner right beside your chart: scan 15 live crypto pairs (no broker needed), your active watchlist or saved markets across 5m to daily bars for RSI extremes, EMA trends, VWAP crosses, SuperTrend flips, Bollinger squeezes, volume spikes and candle patterns, with sparklines and one-click chart open.",
+        "Built-in economic calendar in the chart rail: official Federal Reserve FOMC dates, BLS CPI releases, NFP, ISM PMI, Core PCE and weekly jobless claims in your local time with a live countdown to the next high-impact event.",
         "Side panels that drag wider or fold away: a data window and an object tree for your drawings and indicators.",
         "Backtest this market: one button on a chart opens Builder on that market's saved bars. On a Coinbase or Kraken chart its fees are already set.",
         "Bar Replay, saved views, compare charts, and up to 16 charts at once on a paid plan, with the symbol, the crosshair, the bars in view and the chart settings linked across them."
@@ -262,6 +264,7 @@
         "A strategy it drafts opens in Builder from its Open in Builder button, where you set the market and the stop loss. It asks before it compiles or starts a run.",
         "It recommends a validation workflow for your market and timeframe, and reads your strategy's results with you: the same figures and trades you see.",
         "It proposes one chart change at a time, shown as a card you apply yourself.",
+        "Ask Apollo to check, create, pause, resume or delete chart price alerts, or read, save and remove Pine scripts — every change shows a confirmation card you approve before anything touches your workspace.",
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
@@ -327,7 +330,9 @@
       "items": [
         "Trades, a calendar with daily notes, reports, a notebook, playbooks, routines and prop-firm tracking.",
         "Import statements from many broker file formats.",
-        "Attach files to notes, use note templates, or draft a note with Apollo."
+        "Attach files to notes, use note templates, or draft a note with Apollo.",
+        "Weekly trade coach under Reports: automatic 7-day, 30-day or all-time breakdowns of win rate, profit factor, best and worst symbols and time-of-day edge, with one-click save to your Notebook or Ask Apollo review.",
+        "Strategy drift monitor under Overview: compares your saved backtest metrics against live or demo trades (win rate, profit factor and max drawdown) and flags when a strategy is on track, needs watching or is drifting."
       ],
       "shots": [
         {
@@ -388,6 +393,7 @@
         "Order lifetimes: good till cancelled, day, week, month, good till a date, immediate or cancel, fill or kill.",
         "A plain warning before you confirm when an order would fill at once, when the bid and ask are wide, or when a stop is on the wrong side of the price. The order review opens on Cancel, so a stray Enter sends nothing.",
         "An account panel with positions, orders, order history, balance history, activity, trades and analytics, plus CSV.",
+        "Live prop-firm risk guardrail in the chart Account Panel: pick Topstep, Apex (Intraday or EOD) or Take Profit Trader rules per account and watch your profit target, daily loss limit and max-loss cushion update live with open P/L.",
         "Practice orders on saved bars in Bar Replay, and pick the practice up where you left it."
       ],
       "shots": [
