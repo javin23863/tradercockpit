@@ -272,9 +272,9 @@
     "updates/index.html": {
       "kind": "corrected_reading_shell",
       "before_sha256": "b2e02803c05542a87219de7fa266b0bf3f2537ff680380d05f28bd3bf18c11e3",
-      "after_sha256": "7e4327a86fd9fff332c904f7db76bf670ecd6ba59ae7afae6f2ce8f40ce3680e",
-      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Update Windows installer to v1.1.0 (713 MB) and add five v1.1.0 features across Features, Pricing and Updates. Release v1.1.1 Windows installer (713 MB) and Community Creator Partner Program update notes",
-      "corrected_unwrapped_sha256": "55f982467244d1bc3ba197954bef399fdae19b3604cc7a8ad6acbcbc96851dae"
+      "after_sha256": "485c834bc01894c4152fe1441200718377c3a1c41cd076f23f408269422f2146",
+      "correction": "User-approved search preparation: custom-domain metadata, optional analytics, development status, and guide/authorship corrections where applicable. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Search titles at most 60 characters and descriptions at most 155, with the markets the app backs Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Update Windows installer to v1.1.0 (713 MB) and add five v1.1.0 features across Features, Pricing and Updates. Release v1.1.1 Windows installer (713 MB) and Community Creator Partner Program update notes Release hardened v1.1.2 Windows installer (749 MB) and security update notes",
+      "corrected_unwrapped_sha256": "75d07053bb235d8b6a1d295df9ef0a28c2b79283f7c1c345a3fd940dc874c7f3"
     }
   },
   "new_assets": {},
@@ -444,7 +444,7 @@
     "community/authors/tradercockpit/index.html": "3906910a8db030dbd14caa7dd8360f41789e6f402970130fc082e77d28502abd",
     "community/strategies/20-50-moving-average-cross-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
     "community/strategies/200-day-breakout-tested-on-es/index.html": "a5104bd12907cbe30cc6f466e5a689b47cced47090da605e5769df665ed34c77",
-    "download/index.html": "bd0d7c40de667477ffb776c7405a4c74f1b5e09ad39618283e3b7741d3448e4e",
+    "download/index.html": "543b6029a2717511f4d956ee98131cf0deff53fd27a5b1b7ba3667ab05f11b05",
     "assets/features/builder-kept-list.webp": "1315f5b451d7a81f7aa20df8352fae2af615b98b244808130fecf79ce7af7d38",
     "assets/features/library-workflows.webp": "47c61b21f0706cd776c002fc707bb1247d5383c2ef7feea340c092ed5dd80712",
     "assets/features/models-landing.webp": "2086e39c73ff86dc03d0b90bca173e642c36e3eeb1703cdffbef004e5b486097",
