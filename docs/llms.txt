@@ -4,7 +4,7 @@
 
 ## What the app does
 
-- [Strategy Builder](https://trader-cockpit.com/features/#builder): Test thousands of rule ideas on your market with your own costs and risk rules, all on your PC.
+- [Strategy Builder](https://trader-cockpit.com/features/#builder): Turn your PC into a continuous strategy factory: mine millions of rule combinations per hour across your CPU cores, and bank survivors in your Databank.
 - [Workflows and robustness checks](https://trader-cockpit.com/features/#workflows): Chain your build and robustness checks into unattended workflows, and see which rules hold up.
 - [Results](https://trader-cockpit.com/features/#results): See how a strategy really traded, with a straight verdict that calls out weak spots.
 - [Portfolio](https://trader-cockpit.com/features/#portfolio): Combine your saved strategies into one portfolio and see how they trade together.
