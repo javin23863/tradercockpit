@@ -4,9 +4,10 @@
     {
       "id": "builder",
       "title": "Strategy Builder",
-      "lead": "Test thousands of rule ideas on your market with your own costs and risk rules, all on your PC.",
+      "lead": "Turn your PC into a continuous strategy factory: mine millions of rule combinations per hour across your CPU cores, and bank survivors in your Databank.",
       "items": [
-        "Genetic or random search over the rule space, with live progress as it runs.",
+        "Continuous multi-core genetic or random search that scales with your desktop CPUs—run unattended for hours or days across millions to billions of rule combinations with no run caps or cloud queues.",
+        "Structured Databanks (Kept, Last generation and custom strategy lists) built for ongoing alpha discovery: because edges naturally decay over time, Builder keeps filtering and banking fresh survivors ready to stress-test, rotate and combine into portfolios.",
         "Rule parts for conditions and price levels, built on the app's own indicator math.",
         "Your own trading rules, costs and money management on each step, with one-click reset to defaults.",
         "Strategy templates and build recipes to start from, with every template's rules shown in plain lines before you use it.",
@@ -655,7 +656,7 @@
   "facts": {
     "communityIndicators": "nearly 1,000",
     "financeMethods": "more than 50",
-    "unmetered": "Strategy searches and backtests run locally on your own PC with no run caps or credit burn. Leave a workflow running overnight until it hits your target."
+    "unmetered": "Strategy searches and backtests run locally across your PC’s CPU cores with no run caps, cloud queues or credit burn. Leave a strategy factory running for hours or days until your Databank hits target."
   },
   "communityPicture": "community/img/063aea0d058bada37e6c316654ecb099d0eeaa6892690e673b972ea2e5b25413.png"
 }
