@@ -15,6 +15,11 @@
   "title": "Trading Strategies and Pine Indicators | Trader Cockpit",
   "description": "Strategies with their rules and backtests, and open-source Pine indicators. Study them here and open them in Trader Cockpit."
  },
+ "creators/index.html": {
+  "title": "Creator Partner Program: 10%–25% Recurring | Trader Cockpit",
+  "description": "Earn 10% to 25% recurring monthly subscription share for 24 months by sharing Trader Cockpit and your free setups or Pine scripts with your trading audience.",
+  "h1": "Creator Partner Program"
+ },
  "learn/index.html": {
   "title": "Backtesting Guides: Out-of-Sample, Monte Carlo, Walk-Forward",
   "description": "Free guides to what a backtest can and cannot tell you: out-of-sample testing, Monte Carlo, walk-forward, drawdown and selection bias.",

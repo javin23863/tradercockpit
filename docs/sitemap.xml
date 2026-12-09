@@ -365,6 +365,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://trader-cockpit.com/creators/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://trader-cockpit.com/community/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
