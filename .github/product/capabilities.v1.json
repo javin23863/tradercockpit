@@ -219,7 +219,7 @@
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
         "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
         "An order book heatmap: resting bids and offers over time under the candles, from Kraken or Coinbase, with the largest walls named.",
-        "Order book detail: large orders added and pulled, absorption and sweeps flagged, and a depth pane under the chart.",
+        "Order book detail: large orders added and pulled, absorption and sweeps flagged, a depth pane under the chart, plus custom depth-ladder column layouts and live order-flow / session monitor panels.",
         "A liquidation heatmap: real liquidation prints, and an estimate of the price levels where leveraged positions would be liquidated.",
         "Gamma exposure by strike, drawn from an option chain file you import."
       ],
@@ -269,7 +269,7 @@
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
-        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan."
+        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude, Cursor, ChatGPT or Codex) to your local data via a read-only local MCP server with zero Apollo credit use."
       ],
       "shots": [
         {
