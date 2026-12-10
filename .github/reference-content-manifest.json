@@ -330,7 +330,7 @@
     },
     "sitemap.xml": {
       "before_sha256": "215884f91bd39f79113c7fa0171bd6c4de332562669700a2ea63f3b32797b6b7",
-      "after_sha256": "96416e15832edbdc2333976fdf61766b6d66146998d243f62a2eac7bb2c3efff",
+      "after_sha256": "2081aa3aff347707807b27d2c3bd292665a8ac7a72f1aafa59b5e36ff61c92a6",
       "reason": "User-approved funnel retirement and search preparation; historical initial-import identity retained. Custom domain trader-cockpit.com, terms of use, and app and account privacy (owner-approved 2026-10-08). Search metadata, titles and descriptions, team byline and favicon (2026-10-12). Owner plan 2 Nov 2026: early access wording, Features and early access pages. Community tab Home rebuilt as a product page; the name is spelled Trader Cockpit; seeded Community items read as Trader Cockpit's. Site rebuilt to one design system: shared header, footer and stylesheet; Research Lab removed. Twenty how-to guides moved onto the one site design: header, footer, stylesheet and the How-to and Learn lists. S/R Levels taken off the site: its code carries its author's notice against redistribution Search fixes: moved Community addresses forward, own descriptions, links to how-to guides, breadcrumb names, picture sizes, dates Launch switch (draft for go-live): the site says Download, not early access; new Download page; Purchases and refunds terms; product news list. Add /blog/ section and first live broker strategy execution post Normalize sitemap and UX contract formatting via generate_community_pages Add dedicated /creators/ Creator Partner Program page and link from homepage, Community, FAQ, nav and footer"
     },
     "assets/site-search.js": {
@@ -450,9 +450,10 @@
     "assets/features/models-landing.webp": "2086e39c73ff86dc03d0b90bca173e642c36e3eeb1703cdffbef004e5b486097",
     "assets/features/mydata-saved.webp": "76ba696e260ba7b14a64094163d3f094712a4291bfa44260e7e2a8ffcc5f6588",
     "assets/features/apollo-workspace.webp": "fc1e319d240c8d66d5a1e14aca5e9d9f3081b06dd3f2b0ca06d18b022a7d5288",
-    "blog/index.html": "1c7c4b54a35ad36312385e79b35026f00ded30e3d865b1533b73b3199411bd2d",
+    "blog/index.html": "9db74ed34793b2e55ab705779c693f9db7ebc267e9591fdaef7581acaf37e0e9",
     "blog/execute-trading-strategy-live-broker.html": "c28fbb71a0d0b5ebbc7ab6998a11532d8fa8a407d39832eb01cc0d81e6d6a1fc",
-    "creators/index.html": "1ed738c74c05a427ea7c59a89054c583716ab28f613956ec3980ae12aeeac77c"
+    "creators/index.html": "1ed738c74c05a427ea7c59a89054c583716ab28f613956ec3980ae12aeeac77c",
+    "blog/free-historical-market-data-sources.html": "61524ab313d7132f8263a5ed8aa195dfe402226671f1686e482b0b82defcc9eb"
   },
   "removed_files": [
     "assets/faq-status.mjs",
