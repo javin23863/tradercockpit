@@ -269,7 +269,7 @@
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
-        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude, Cursor, ChatGPT or Codex) to your local data via a read-only local MCP server with zero Apollo credit use."
+        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude Desktop, Cursor or Codex) to your local data via a read-only local MCP server with zero Apollo credit use."
       ],
       "shots": [
         {
