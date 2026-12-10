@@ -82,7 +82,7 @@
       "title": "Results",
       "lead": "See how a strategy really traded, with a straight verdict that calls out weak spots.",
       "items": [
-        "One verdict for a strategy, with the reasons behind it.",
+        "One verdict for a strategy, with the reasons behind it and a built-in Integrity Audit checking recorded costs, open/close timing, independent trade P/L sum match, outlier concentration and long vs. short balance.",
         "Summary, trades, equity, results by period and by market, and trade excursions.",
         "A trade list with position value, P/L %, run-up and drawdown, a column chooser and CSV.",
         "Monte Carlo tests and walk-forward results on a strategy's trades.",
@@ -219,7 +219,7 @@
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
         "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
         "An order book heatmap: resting bids and offers over time under the candles, from Kraken or Coinbase, with the largest walls named.",
-        "Order book detail: large orders added and pulled, absorption and sweeps flagged, and a depth pane under the chart.",
+        "Order book detail: large orders added and pulled, absorption and sweeps flagged, a depth pane under the chart, plus custom depth-ladder column layouts and live order-flow / session monitor panels.",
         "A liquidation heatmap: real liquidation prints, and an estimate of the price levels where leveraged positions would be liquidated.",
         "Gamma exposure by strike, drawn from an option chain file you import."
       ],
@@ -269,7 +269,7 @@
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
-        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan."
+        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude Desktop, Cursor or Codex) to your local data via a read-only local MCP server with zero Apollo credit use."
       ],
       "shots": [
         {
@@ -353,7 +353,7 @@
         "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes 2m to 5d.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
         "Free in-app historical downloads for forex, metals and indices, with built-in date coverage and gap checks after every download.",
-        "Your own price files: CSV in common layouts and TradingView's chart export, checked row by row.",
+        "Your own price files: CSV, TradeStation, MetaTrader 5, TradingView and Databento OHLCV exports, auto-detected on import and checked row by row, plus bring-your-own-key Databento pulls with cost previews.",
         "MetaTrader 5 from your own terminal: history, live charts with closed-bar tick volume and your broker's own symbols in symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
         "Daily bars cut on the exchange's own trading day from a futures or forex file of shorter bars, with holiday sessions handled. Futures files are matched to the exact contract (micro, mini or standard) and show its point value.",
