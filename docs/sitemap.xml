@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://trader-cockpit.com/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -367,6 +367,12 @@
   <url>
     <loc>https://trader-cockpit.com/blog/free-historical-market-data-sources.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/blog/tradingview-alternatives-for-serious-traders.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

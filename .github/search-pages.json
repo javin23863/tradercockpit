@@ -13,7 +13,7 @@
     },
     "blog/index.html": {
       "published": "2026-12-09",
-      "modified": "2026-12-10"
+      "modified": "2026-12-11"
     },
     "creators/index.html": {
       "published": "2026-12-10",
@@ -210,6 +210,10 @@
     "updates/index.html": {
       "published": "2026-09-10",
       "modified": "2026-12-03"
+    },
+    "blog/tradingview-alternatives-for-serious-traders.html": {
+      "published": "2026-12-11",
+      "modified": "2026-12-11"
     }
   }
 }

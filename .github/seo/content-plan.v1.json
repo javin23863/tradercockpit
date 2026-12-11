@@ -1,0 +1,769 @@
+{
+  "schema": "tradercockpit.seo-content-plan/v1",
+  "created_at": "2026-12-11",
+  "cadence": "daily",
+  "clusters": [
+    "platform-comparisons",
+    "strategy-building-validation",
+    "order-flow-execution",
+    "prop-firm-risk",
+    "pine-script-automation",
+    "market-data-ai-workflows"
+  ],
+  "articles": [
+    {
+      "day": 1,
+      "date": "2026-12-11",
+      "slug": "tradingview-alternatives-for-serious-traders",
+      "title": "6 TradingView Alternatives Serious Traders Use in 2026",
+      "primary_keyword": "TradingView alternatives",
+      "supporting_keywords": [
+        "best charting platform for backtesting",
+        "TradingView bar limit alternative",
+        "desktop alternative to TradingView",
+        "TradingView alternative with order flow and Pine Script"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 84,
+      "status": "Published",
+      "featured_shot": "assets/features/charts-multi.webp",
+      "internal_links": [
+        "../features/#charts",
+        "../features/#builder",
+        "../pricing/",
+        "../download/",
+        "../how-to/backtest-pine-script-on-your-own-data.html"
+      ],
+      "published_at": "2026-12-11",
+      "url": "https://trader-cockpit.com/blog/tradingview-alternatives-for-serious-traders.html"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-12",
+      "slug": "tradestation-vs-ninjatrader-systematic-futures",
+      "title": "TradeStation vs NinjaTrader for Systematic Traders (2026)",
+      "primary_keyword": "TradeStation vs NinjaTrader",
+      "supporting_keywords": [
+        "NinjaTrader vs TradeStation futures backtesting",
+        "EasyLanguage vs NinjaScript",
+        "futures strategy testing platform"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 78,
+      "status": "Planned",
+      "featured_shot": "assets/features/builder-setup.webp",
+      "internal_links": [
+        "../features/#builder",
+        "../features/#exports",
+        "../pricing/",
+        "../how-to/import-price-data-from-csv.html"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-13",
+      "slug": "interactive-brokers-vs-tradestation-active-traders",
+      "title": "Interactive Brokers vs TradeStation for Active Traders",
+      "primary_keyword": "TradeStation vs Interactive Brokers",
+      "supporting_keywords": [
+        "Interactive Brokers vs TradeStation commissions",
+        "IBKR vs TradeStation API backtesting",
+        "active trader broker comparison"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 76,
+      "status": "Planned",
+      "featured_shot": "assets/features/charts.webp",
+      "internal_links": [
+        "../features/#brokers",
+        "../blog/execute-trading-strategy-live-broker.html",
+        "../how-to/set-commission-spread-and-slippage.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-14",
+      "slug": "bookmap-alternatives-order-book-heatmap-footprint",
+      "title": "Bookmap Alternatives for Order Book Heatmaps & Footprint",
+      "primary_keyword": "Bookmap alternatives",
+      "supporting_keywords": [
+        "free order book heatmap crypto",
+        "footprint and heatmap trading software",
+        "DOM liquidity heatmap alternatives"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 81,
+      "status": "Planned",
+      "featured_shot": "assets/features/footprint.webp",
+      "internal_links": [
+        "../features/#order-flow",
+        "../how-to/read-an-order-book-heatmap.html",
+        "../how-to/read-a-footprint-chart.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-15",
+      "slug": "sierra-chart-vs-quantower-vs-trader-cockpit",
+      "title": "Sierra Chart vs Quantower vs Trader Cockpit: Which Fits?",
+      "primary_keyword": "Sierra Chart vs Quantower",
+      "supporting_keywords": [
+        "best order flow software Windows",
+        "Quantower alternative with strategy builder",
+        "Sierra Chart alternative modern UI"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 79,
+      "status": "Planned",
+      "featured_shot": "assets/features/tpo.webp",
+      "internal_links": [
+        "../features/#order-flow",
+        "../features/#charts",
+        "../pricing/",
+        "../how-to/volume-profile-vs-tpo-market-profile.html"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-12-16",
+      "slug": "strategyquant-x-alternatives-local-strategy-builder",
+      "title": "StrategyQuant X Alternatives for Local Strategy Mining",
+      "primary_keyword": "StrategyQuant X alternatives",
+      "supporting_keywords": [
+        "no code algorithmic strategy builder",
+        "genetic strategy generator software",
+        "automated backtesting and robustness software"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 88,
+      "status": "Planned",
+      "featured_shot": "assets/features/builder-kept-list.webp",
+      "internal_links": [
+        "../features/#builder",
+        "../features/#workflows",
+        "../how-to/genetic-algorithm-strategy-search.html",
+        "../pricing/"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-17",
+      "slug": "prop-firm-monte-carlo-drawdown-math",
+      "title": "Prop Firm Evaluation Math: Simulating Trailing Drawdown",
+      "primary_keyword": "prop firm Monte Carlo simulation",
+      "supporting_keywords": [
+        "trailing drawdown risk of ruin",
+        "Topstep Apex drawdown simulation",
+        "how to test strategy for prop firm rules"
+      ],
+      "cluster": "prop-firm-risk",
+      "content_type": "guide",
+      "intent": "informational-commercial",
+      "funnel": "MOFU",
+      "bf_score": 83,
+      "status": "Planned",
+      "featured_shot": "assets/features/stress-tests.webp",
+      "internal_links": [
+        "../how-to/test-a-strategy-against-prop-firm-rules.html",
+        "../learn/concepts/monte-carlo.html",
+        "../learn/concepts/drawdown.html",
+        "../features/#results"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-18",
+      "slug": "pine-script-v6-local-backtesting-beyond-bar-limits",
+      "title": "Backtesting Pine Script v6 Locally Beyond 20,000 Bars",
+      "primary_keyword": "Pine Script local backtesting",
+      "supporting_keywords": [
+        "TradingView 20000 bar limit workaround",
+        "run Pine Script v6 on CSV data",
+        "backtest Pine Script on custom futures data"
+      ],
+      "cluster": "pine-script-automation",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 85,
+      "status": "Planned",
+      "featured_shot": "assets/features/pine-editor.webp",
+      "internal_links": [
+        "../how-to/backtest-pine-script-on-your-own-data.html",
+        "../how-to/export-a-strategy-to-pine-script.html",
+        "../features/#charts",
+        "../download/"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-19",
+      "slug": "databento-cme-futures-csv-backtesting-workflow",
+      "title": "Backtesting CME Futures with Databento OHLCV Data",
+      "primary_keyword": "Databento CME futures backtesting",
+      "supporting_keywords": [
+        "ES NQ historical 1 minute data CSV",
+        "continuous futures contract roll backtesting",
+        "GLBX MDP3 OHLCV import"
+      ],
+      "cluster": "market-data-ai-workflows",
+      "content_type": "guide",
+      "intent": "informational-commercial",
+      "funnel": "MOFU",
+      "bf_score": 77,
+      "status": "Planned",
+      "featured_shot": "assets/features/mydata-saved.webp",
+      "internal_links": [
+        "../blog/free-historical-market-data-sources.html",
+        "../how-to/import-price-data-from-csv.html",
+        "../features/#data",
+        "../download/"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-20",
+      "slug": "tradezella-alternatives-free-desktop-trade-journal",
+      "title": "TradeZella Alternatives: Local Trade Journals with Drift",
+      "primary_keyword": "TradeZella alternatives",
+      "supporting_keywords": [
+        "free trading journal for Windows",
+        "backtest vs live trade journal comparison",
+        "prop firm trade journal software"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 80,
+      "status": "Planned",
+      "featured_shot": "assets/features/journal-crop.webp",
+      "internal_links": [
+        "../features/#journal",
+        "../how-to/keep-a-trading-journal.html",
+        "../pricing/",
+        "../download/"
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2026-12-21",
+      "slug": "why-zero-cost-backtests-fail-in-live-trading",
+      "title": "Why Zero-Cost Backtests Collapse Once You Go Live",
+      "primary_keyword": "backtest slippage and commission impact",
+      "supporting_keywords": [
+        "realistic futures backtest slippage",
+        "how spread kills scalping backtests",
+        "stress test trading costs"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "deep-dive",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 75,
+      "status": "Planned",
+      "featured_shot": "assets/features/verdict.webp",
+      "internal_links": [
+        "../how-to/set-commission-spread-and-slippage.html",
+        "../strategy-claim-audit-checklist.html",
+        "../blog/execute-trading-strategy-live-broker.html",
+        "../features/#results"
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2026-12-22",
+      "slug": "local-mcp-server-for-claude-desktop-cursor-trading-research",
+      "title": "Connecting Claude Desktop & Cursor to Local Trading Data",
+      "primary_keyword": "MCP server for trading backtests",
+      "supporting_keywords": [
+        "Claude Desktop trading research MCP",
+        "AI trading journal analysis locally",
+        "read only MCP server trading platform"
+      ],
+      "cluster": "market-data-ai-workflows",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 82,
+      "status": "Planned",
+      "featured_shot": "assets/features/apollo-workspace.webp",
+      "internal_links": [
+        "../features/#apollo",
+        "../features/#save",
+        "../pricing/",
+        "../download/"
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2026-12-23",
+      "slug": "walk-forward-matrix-vs-single-out-of-sample-split",
+      "title": "Walk-Forward Matrix vs Single Out-of-Sample Split",
+      "primary_keyword": "walk forward matrix trading",
+      "supporting_keywords": [
+        "how often to reoptimize trading strategy",
+        "anchored vs rolling walk forward analysis",
+        "out of sample overfitting check"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "deep-dive",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 76,
+      "status": "Planned",
+      "featured_shot": "assets/features/library-workflows.webp",
+      "internal_links": [
+        "../how-to/walk-forward-test-a-strategy.html",
+        "../learn/concepts/walk-forward.html",
+        "../learn/concepts/out-of-sample.html",
+        "../features/#workflows"
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2026-12-24",
+      "slug": "intraday-trailing-drawdown-vs-end-of-day-drawdown-prop-firms",
+      "title": "Intraday Trailing vs End-of-Day Drawdown in Prop Firms",
+      "primary_keyword": "intraday trailing drawdown vs EOD drawdown",
+      "supporting_keywords": [
+        "Apex intraday trailing drawdown explained",
+        "Topstep EOD drawdown strategy sizing",
+        "prop firm unrealized profit drawdown trap"
+      ],
+      "cluster": "prop-firm-risk",
+      "content_type": "guide",
+      "intent": "informational-commercial",
+      "funnel": "MOFU",
+      "bf_score": 81,
+      "status": "Planned",
+      "featured_shot": "assets/features/paper-crop.webp",
+      "internal_links": [
+        "../how-to/test-a-strategy-against-prop-firm-rules.html",
+        "../features/#paper",
+        "../learn/concepts/drawdown.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 15,
+      "date": "2026-12-25",
+      "slug": "multi-market-robustness-testing-futures-and-forex",
+      "title": "Multi-Market Robustness Testing: Cross-Symbol Reality Check",
+      "primary_keyword": "multi market backtesting robustness",
+      "supporting_keywords": [
+        "test ES strategy on NQ and YM",
+        "cross market validation trading systems",
+        "how to prove a strategy is not curve fit"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "guide",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 74,
+      "status": "Planned",
+      "featured_shot": "assets/features/workflow-steps.webp",
+      "internal_links": [
+        "../how-to/robustness-test-a-trading-strategy.html",
+        "../learn/concepts/parameter-robustness.html",
+        "../features/#workflows",
+        "../methods/validation-foundations.html"
+      ]
+    },
+    {
+      "day": 16,
+      "date": "2026-12-26",
+      "slug": "free-crypto-order-flow-footprint-heatmap-setup",
+      "title": "How to Set Up Free Crypto Footprint & Liquidity Heatmaps",
+      "primary_keyword": "free crypto footprint chart software",
+      "supporting_keywords": [
+        "Coinbase Kraken order book heatmap",
+        "free CVD and delta chart crypto",
+        "crypto order flow without exchange API key"
+      ],
+      "cluster": "order-flow-execution",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 83,
+      "status": "Planned",
+      "featured_shot": "assets/features/footprint-crop.webp",
+      "internal_links": [
+        "../features/#order-flow",
+        "../how-to/read-a-footprint-chart.html",
+        "../how-to/cumulative-volume-delta-explained.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 17,
+      "date": "2026-12-27",
+      "slug": "audit-a-trading-backtest-for-hidden-integrity-bugs",
+      "title": "6 Backtest Integrity Checks Before Trusting an Equity Curve",
+      "primary_keyword": "how to audit a trading backtest",
+      "supporting_keywords": [
+        "look ahead bias check backtest",
+        "outlier trade concentration backtest",
+        "verify strategy P/L math"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "checklist",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 78,
+      "status": "Planned",
+      "featured_shot": "assets/features/verdict.webp",
+      "internal_links": [
+        "../strategy-claim-audit-checklist.html",
+        "../features/#results",
+        "../examples/replay-boundary.html",
+        "../learn/start-here.html"
+      ]
+    },
+    {
+      "day": 18,
+      "date": "2026-12-28",
+      "slug": "metatrader-5-strategy-tester-vs-modern-validation-workflows",
+      "title": "MetaTrader 5 Strategy Tester vs Multi-Stage Validation",
+      "primary_keyword": "MetaTrader 5 Strategy Tester limitations",
+      "supporting_keywords": [
+        "MT5 optimization overfitting",
+        "export strategy to MetaTrader 5 EA",
+        "Monte Carlo testing for MT5 strategies"
+      ],
+      "cluster": "pine-script-automation",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 79,
+      "status": "Planned",
+      "featured_shot": "assets/features/builder-setup.webp",
+      "internal_links": [
+        "../features/#exports",
+        "../features/#data",
+        "../blog/execute-trading-strategy-live-broker.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 19,
+      "date": "2026-12-29",
+      "slug": "us-stock-intraday-footprint-charts-with-alpaca",
+      "title": "Live US Stock Footprint Charts with Alpaca & Desktop Tools",
+      "primary_keyword": "US stock footprint chart",
+      "supporting_keywords": [
+        "free stock order flow footprint Alpaca",
+        "intraday delta and value area on stocks",
+        "SPY AAPL footprint chart setup"
+      ],
+      "cluster": "order-flow-execution",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 77,
+      "status": "Planned",
+      "featured_shot": "assets/features/footprint.webp",
+      "internal_links": [
+        "../features/#order-flow",
+        "../features/#paper",
+        "../how-to/read-a-footprint-chart.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 20,
+      "date": "2026-12-30",
+      "slug": "purged-cross-validation-and-deflated-sharpe-in-trading-ml",
+      "title": "Purged Cross-Validation & Deflated Sharpe for Trading ML",
+      "primary_keyword": "purged cross validation trading",
+      "supporting_keywords": [
+        "deflated Sharpe ratio explained",
+        "triple barrier labeling financial ML",
+        "avoid data leakage machine learning trading"
+      ],
+      "cluster": "market-data-ai-workflows",
+      "content_type": "deep-dive",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 74,
+      "status": "Planned",
+      "featured_shot": "assets/features/models-catalog.webp",
+      "internal_links": [
+        "../features/#models",
+        "../learn/concepts/selection-bias.html",
+        "../learn/concepts/out-of-sample.html",
+        "../methods/result-metrics.html"
+      ]
+    },
+    {
+      "day": 21,
+      "date": "2026-12-31",
+      "slug": "forex-daily-bar-rollover-5pm-ny-vs-midnight-utc",
+      "title": "Why Midnight UTC Daily Forex Bars Corrupt Backtests",
+      "primary_keyword": "forex 5pm NY close daily candles",
+      "supporting_keywords": [
+        "Sunday candle problem forex backtesting",
+        "midnight UTC vs New York close bars",
+        "build daily bars from intraday CSV"
+      ],
+      "cluster": "market-data-ai-workflows",
+      "content_type": "deep-dive",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 73,
+      "status": "Planned",
+      "featured_shot": "assets/features/mydata-saved.webp",
+      "internal_links": [
+        "../blog/free-historical-market-data-sources.html",
+        "../how-to/import-price-data-from-csv.html",
+        "../features/#data",
+        "../how-to/read-chart-evidence.html"
+      ]
+    },
+    {
+      "day": 22,
+      "date": "2027-01-01",
+      "slug": "genetic-evolution-vs-random-strategy-search-when-each-wins",
+      "title": "Genetic Evolution vs Random Search in Strategy Mining",
+      "primary_keyword": "genetic algorithm vs random search trading",
+      "supporting_keywords": [
+        "data mining bias genetic strategy builder",
+        "island evolution trading strategies",
+        "how to avoid overfit generated strategies"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "deep-dive",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 76,
+      "status": "Planned",
+      "featured_shot": "assets/features/run-reasons.webp",
+      "internal_links": [
+        "../how-to/genetic-algorithm-strategy-search.html",
+        "../learn/concepts/selection-bias.html",
+        "../features/#builder",
+        "../examples/holdout-selection.html"
+      ]
+    },
+    {
+      "day": 23,
+      "date": "2027-01-02",
+      "slug": "webhook-trading-alerts-to-discord-and-slack-without-cloud-caps",
+      "title": "Sending Closed-Bar Trading Alerts to Discord & Slack",
+      "primary_keyword": "trading alert webhook Discord Slack",
+      "supporting_keywords": [
+        "closed bar indicator alerts no repaint",
+        "desktop chart alerts without TradingView Premium",
+        "multi-symbol watchlist alerts"
+      ],
+      "cluster": "pine-script-automation",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 78,
+      "status": "Planned",
+      "featured_shot": "assets/features/alerts-crop.webp",
+      "internal_links": [
+        "../features/#charts",
+        "../pricing/",
+        "../download/",
+        "../blog/execute-trading-strategy-live-broker.html"
+      ]
+    },
+    {
+      "day": 24,
+      "date": "2027-01-03",
+      "slug": "detecting-strategy-edge-decay-and-live-drift-early",
+      "title": "How to Spot Strategy Edge Decay Before It Blows a Quarter",
+      "primary_keyword": "trading strategy edge decay",
+      "supporting_keywords": [
+        "backtest vs live strategy drift monitor",
+        "when to retire an automated trading strategy",
+        "market regime shift strategy performance"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "guide",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 75,
+      "status": "Planned",
+      "featured_shot": "assets/features/journal-crop.webp",
+      "internal_links": [
+        "../features/#journal",
+        "../learn/concepts/regime-map.html",
+        "../how-to/read-result-metrics.html",
+        "../blog/execute-trading-strategy-live-broker.html"
+      ]
+    },
+    {
+      "day": 25,
+      "date": "2027-01-04",
+      "slug": "tpo-initial-balance-and-poor-highs-for-futures-traders",
+      "title": "Reading TPO Initial Balance, Value Area & Poor Highs",
+      "primary_keyword": "TPO market profile initial balance",
+      "supporting_keywords": [
+        "poor high poor low market profile",
+        "session value area rotation futures",
+        "TPO chart software for Windows"
+      ],
+      "cluster": "order-flow-execution",
+      "content_type": "guide",
+      "intent": "informational",
+      "funnel": "TOFU",
+      "bf_score": 72,
+      "status": "Planned",
+      "featured_shot": "assets/features/tpo.webp",
+      "internal_links": [
+        "../how-to/volume-profile-vs-tpo-market-profile.html",
+        "../features/#order-flow",
+        "../how-to/read-chart-evidence.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 26,
+      "date": "2027-01-05",
+      "slug": "building-an-uncorrelated-multi-strategy-futures-portfolio",
+      "title": "Combining Uncorrelated Strategies to Cut Drawdown Depth",
+      "primary_keyword": "uncorrelated trading strategy portfolio",
+      "supporting_keywords": [
+        "strategy correlation matrix backtest",
+        "portfolio drawdown diversification futures",
+        "equal weight vs optimized strategy weights"
+      ],
+      "cluster": "strategy-building-validation",
+      "content_type": "guide",
+      "intent": "informational-commercial",
+      "funnel": "MOFU",
+      "bf_score": 77,
+      "status": "Planned",
+      "featured_shot": "assets/features/builder-kept-list.webp",
+      "internal_links": [
+        "../how-to/build-a-portfolio-of-trading-strategies.html",
+        "../learn/concepts/correlation-diversification.html",
+        "../features/#portfolio",
+        "../learn/concepts/drawdown.html"
+      ]
+    },
+    {
+      "day": 27,
+      "date": "2027-01-06",
+      "slug": "bar-replay-drills-that-actually-improve-discretionary-entries",
+      "title": "Bar Replay Drills That Build Real Execution Discipline",
+      "primary_keyword": "best bar replay trading practice",
+      "supporting_keywords": [
+        "free intraday bar replay software",
+        "avoid hindsight bias in chart replay",
+        "paper trade bar replay futures crypto"
+      ],
+      "cluster": "order-flow-execution",
+      "content_type": "guide",
+      "intent": "commercial",
+      "funnel": "MOFU",
+      "bf_score": 74,
+      "status": "Planned",
+      "featured_shot": "assets/features/paper-crop.webp",
+      "internal_links": [
+        "../how-to/practise-trading-with-bar-replay.html",
+        "../examples/replay-boundary.html",
+        "../features/#paper",
+        "../download/"
+      ]
+    },
+    {
+      "day": 28,
+      "date": "2027-01-07",
+      "slug": "position-sizing-for-prop-firm-daily-loss-limits",
+      "title": "Position Sizing Around Prop Firm Daily Loss Limits",
+      "primary_keyword": "prop firm daily loss limit position sizing",
+      "supporting_keywords": [
+        "micro futures sizing for 50k prop account",
+        "risk per trade funded account math",
+        "how many contracts to trade MES MNQ prop firm"
+      ],
+      "cluster": "prop-firm-risk",
+      "content_type": "guide",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 79,
+      "status": "Planned",
+      "featured_shot": "assets/features/paper-crop.webp",
+      "internal_links": [
+        "../how-to/test-a-strategy-against-prop-firm-rules.html",
+        "../features/#paper",
+        "../learn/concepts/distribution-shape.html",
+        "../download/"
+      ]
+    },
+    {
+      "day": 29,
+      "date": "2027-01-08",
+      "slug": "quantconnect-vs-desktop-no-code-strategy-research",
+      "title": "QuantConnect vs Desktop Strategy Research: Cloud vs Local",
+      "primary_keyword": "QuantConnect alternatives no code",
+      "supporting_keywords": [
+        "cloud backtesting vs local PC backtesting",
+        "privacy of trading strategies local software",
+        "algorithmic trading without Python"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 81,
+      "status": "Planned",
+      "featured_shot": "assets/features/library-workflows.webp",
+      "internal_links": [
+        "../features/#save",
+        "../features/#builder",
+        "../how-to/backtest-a-strategy-without-code.html",
+        "../pricing/"
+      ]
+    },
+    {
+      "day": 30,
+      "date": "2027-01-09",
+      "slug": "trading-fomc-cpi-and-nfp-releases-without-slippage-surprises",
+      "title": "Handling FOMC, CPI & NFP Releases in Systematic Strategies",
+      "primary_keyword": "backtesting around FOMC CPI news events",
+      "supporting_keywords": [
+        "economic calendar filter for trading strategies",
+        "news volatility slippage futures forex",
+        "flat before CPI FOMC rule test"
+      ],
+      "cluster": "order-flow-execution",
+      "content_type": "guide",
+      "intent": "informational",
+      "funnel": "MOFU",
+      "bf_score": 75,
+      "status": "Planned",
+      "featured_shot": "assets/features/charts.webp",
+      "internal_links": [
+        "../features/#charts",
+        "../features/#results",
+        "../how-to/set-commission-spread-and-slippage.html",
+        "../blog/execute-trading-strategy-live-broker.html"
+      ]
+    }
+  ]
+}
