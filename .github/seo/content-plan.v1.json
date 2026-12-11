@@ -770,6 +770,56 @@
         "../how-to/set-commission-spread-and-slippage.html",
         "../blog/execute-trading-strategy-live-broker.html"
       ]
+    },
+    {
+      "day": 31,
+      "date": "2027-01-10",
+      "slug": "quantpad-ai-vs-trader-cockpit-local-strategy-audit",
+      "title": "QuantPad AI vs Trader Cockpit: Cloud Audits vs Local Execution",
+      "primary_keyword": "QuantPad AI alternatives",
+      "supporting_keywords": [
+        "QuantPad AI vs Trader Cockpit",
+        "local strategy audit software Windows",
+        "backtest integrity audit no cloud upload"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 83,
+      "status": "Planned",
+      "featured_shot": "assets/features/results-verdict.webp",
+      "internal_links": [
+        "../features/#results",
+        "../tools/backtest-integrity-auditor.html",
+        "../pricing/",
+        "../download/"
+      ]
+    },
+    {
+      "day": 32,
+      "date": "2027-01-11",
+      "slug": "luxalgo-vela-vs-trader-cockpit-order-flow-backtesting",
+      "title": "LuxAlgo Vela vs Trader Cockpit: Charting vs Full Strategy Research",
+      "primary_keyword": "LuxAlgo Vela alternatives",
+      "supporting_keywords": [
+        "Vela charting vs Trader Cockpit",
+        "desktop charting with genetic strategy builder",
+        "Pine Script backtesting and order flow desktop app"
+      ],
+      "cluster": "platform-comparisons",
+      "content_type": "comparison",
+      "intent": "commercial",
+      "funnel": "BOFU",
+      "bf_score": 82,
+      "status": "Planned",
+      "featured_shot": "assets/features/charts-multi.webp",
+      "internal_links": [
+        "../features/#charts",
+        "../features/#order-flow",
+        "../features/#builder",
+        "../download/"
+      ]
     }
   ]
 }
