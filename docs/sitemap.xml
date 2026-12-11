@@ -401,6 +401,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://trader-cockpit.com/tools/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/tools/prop-firm-monte-carlo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/tools/backtest-integrity-auditor.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/tools/csv-format-checker.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://trader-cockpit.com/community/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="/assets/reference-site/mark.svg" type="image/svg+xml">
+  <title>Market Data CSV Format Checker | Trader Cockpit</title>
+  <meta name="description" content="Free browser-only Market Data CSV Format Checker for TradingView, Databento, Binance Vision, Dukascopy, FirstRateData, NinjaTrader, Sierra Chart, MT5, and TradeStation.">
+  <link rel="canonical" href="https://trader-cockpit.com/tools/csv-format-checker.html">
+  <meta data-reference-shell="theme" name="theme-color" content="#080b0b">
+<link rel="stylesheet" href="../assets/site.css"><script type="module" src="../assets/analytics.mjs"></script><!-- search-meta:start --><meta property="og:type" content="website"><meta property="og:site_name" content="Trader Cockpit"><meta property="og:locale" content="en_US"><meta property="og:title" content="Market Data CSV Format Checker | Trader Cockpit"><meta property="og:description" content="Free browser-only Market Data CSV Format Checker for TradingView, Databento, Binance Vision, Dukascopy, FirstRateData, NinjaTrader, Sierra Chart, MT5, and TradeStation."><meta property="og:url" content="https://trader-cockpit.com/tools/csv-format-checker.html"><meta property="og:image" content="https://trader-cockpit.com/assets/social/tradercockpit-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Market Data CSV Format Checker | Trader Cockpit"><meta name="twitter:description" content="Free browser-only Market Data CSV Format Checker for TradingView, Databento, Binance Vision, Dukascopy, FirstRateData, NinjaTrader, Sierra Chart, MT5, and TradeStation."><meta name="twitter:image" content="https://trader-cockpit.com/assets/social/tradercockpit-card.png"><meta name="twitter:image:alt" content="Trader Cockpit, the Windows app for building, backtesting and stress-testing trading strategies"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trader-cockpit.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://trader-cockpit.com/tools/"},{"@type":"ListItem","position":3,"name":"Market Data CSV Format Checker","item":"https://trader-cockpit.com/tools/csv-format-checker.html"}]}</script><!-- search-meta:end --></head>
+<body data-reference-content="true">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" aria-label="Primary"><div class="nav-inner"><a class="brand" href="../"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 28 25"><path d="M3 12v3m6-10v15m6-19v24m6-17v13m5-10v5"/></svg>Trader Cockpit</a><div class="nav-links"><a href="../features/">Features</a><a href="../pricing/">Pricing</a><a href="../community/">Community</a><a href="../creators/">Creators</a><a href="../learn/" aria-current="page">Learn</a><a href="../support/">Support</a></div><a class="btn primary small nav-cta" href="../download/">Download for Windows</a></div></nav>
+  <main id="main" tabindex="-1"><div class="wrap">
+    <header class="page-head">
+      <h1>Market Data CSV Format Checker</h1>
+      <p class="lead">Paste the first few lines of any historical price export to inspect its dialect, delimiter, and column structure locally in your browser.</p>
+    </header>
+    <section class="article-section" id="checker">
+      <h2>Paste sample rows</h2>
+      <form data-tool="csv-check">
+        <p><label for="cc-csv">Sample lines from your CSV or TXT file</label><br>
+        <textarea id="cc-csv" rows="6" style="width:100%">ts_event,open,high,low,close,volume
+2025-01-02T14:00:00.000000000Z,5920.25,5925.50,5918.00,5924.00,18230
+2025-01-02T15:00:00.000000000Z,5924.00,5930.00,5922.75,5928.50,21410</textarea></p>
+        <p><button class="btn primary" type="submit">Check format</button></p>
+      </form>
+      <div data-tool-output="csv-check" role="status" aria-live="polite"></div>
+    </section>
+    <section class="article-section" id="import-guide">
+      <h2>Import up to 256 MiB CSV, TXT, ZIP, or GZ files locally</h2>
+      <p>Trader Cockpit automatically detects vendor formats and preserves exact timestamps without inventing missing bars.</p>
+      <p><a class="btn primary" href="../download/">Download Trader Cockpit for Windows</a> <a href="../blog/free-historical-market-data-sources.html">Free historical market data directory</a></p>
+    </section>
+  </div></main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-cols"><div class="footer-brand"><a class="brand" href="../"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 28 25"><path d="M3 12v3m6-10v15m6-19v24m6-17v13m5-10v5"/></svg>Trader Cockpit</a><p>Build, backtest and stress-test trading strategies on your own PC.</p><p class="actions"><a href="../download/">Download for Windows</a><a href="https://www.youtube.com/@Thetradercockpit" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.facebook.com/tradercockpit/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/tradercockpit/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@tradercockpit" target="_blank" rel="noopener noreferrer">TikTok</a></p></div><div><h2>Product</h2><ul><li><a href="../features/">Features</a></li><li><a href="../pricing/">Pricing</a></li><li><a href="../download/">Download</a></li><li><a href="../community/">Community</a></li><li><a href="../creators/">Creator program</a></li><li><a href="../updates/">Updates</a></li></ul></div><div><h2>Guides</h2><ul><li><a href="../learn/">Learn</a></li><li><a href="../blog/">Blog</a></li><li><a href="../how-to/">How-to guides</a></li><li><a href="../methods/">Methods</a></li><li><a href="../examples/">Worked examples</a></li><li><a href="../strategy-claim-audit-checklist.html">Backtest checklist</a></li></ul></div><div><h2>Company</h2><ul><li><a href="../trust/">About</a></li><li><a href="../support/">Support</a></li><li><a href="../support/faq.html">FAQ</a></li><li><a href="../trust/privacy.html">Privacy</a></li><li><a href="../trust/terms.html">Terms</a></li><li><a href="../refund-policy.html">Purchases and refunds</a></li></ul></div></div><p class="footer-legal">Trader Cockpit is research software. It does not give financial advice, and no backtest or simulation predicts future results.</p></div></footer>
+  <script src="../assets/free-tools.js" defer></script>
+<script src="../assets/site-search.js" defer></script></body>
+</html>

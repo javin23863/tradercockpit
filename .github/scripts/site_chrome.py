@@ -11,7 +11,7 @@ import json,re,sys
 
 ROOT=Path(__file__).resolve().parents[2];DOCS=ROOT/'docs'
 NAV=(('features/','Features'),('pricing/','Pricing'),('community/','Community'),('creators/','Creators'),('learn/','Learn'),('support/','Support'))
-SECTION={'features':'features/','pricing':'pricing/','community':'community/','creators':'creators/','learn':'learn/','how-to':'learn/','methods':'learn/','examples':'learn/','blog':'learn/','docs':'learn/','strategy-claim-audit-checklist.html':'learn/','support':'support/','trust':'support/','updates':'support/','help.html':'support/'}
+SECTION={'features':'features/','pricing':'pricing/','community':'community/','creators':'creators/','learn':'learn/','how-to':'learn/','methods':'learn/','examples':'learn/','blog':'learn/','tools':'learn/','docs':'learn/','strategy-claim-audit-checklist.html':'learn/','support':'support/','trust':'support/','updates':'support/','help.html':'support/'}
 FOOTER=(
     ('Product',(('features/','Features'),('pricing/','Pricing'),('download/','Download'),('community/','Community'),('creators/','Creator program'),('updates/','Updates'))),
     ('Guides',(('learn/','Learn'),('blog/','Blog'),('how-to/','How-to guides'),('methods/','Methods'),('examples/','Worked examples'),('strategy-claim-audit-checklist.html','Backtest checklist'))),

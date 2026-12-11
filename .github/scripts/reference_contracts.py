@@ -16,6 +16,10 @@ def blog_pages():
     """Blog index and articles are plain files under docs/blog/, so their rows follow the files too."""
     return sorted('blog/'+p.name for p in (DOCS/'blog').glob('*.html')) if (DOCS/'blog').is_dir() else []
 
+def tool_pages():
+    """Free browser-only tool pages live under docs/tools/."""
+    return sorted('tools/'+p.name for p in (DOCS/'tools').glob('*.html')) if (DOCS/'tools').is_dir() else []
+
 # Every page was rebuilt on one design system (19 Nov 2026), so every page waits for the owner's review.
 PENDING_OWNER_VISUAL_REVIEW=frozenset(p.relative_to(DOCS).as_posix() for p in DOCS.rglob('*.html'))
 PENDING_AUDIT={'status':'pending_visual_review','visual_approval':False}
@@ -94,6 +98,12 @@ def refresh_contracts(original, *, owner_visual_approval=False, approved_at=None
         is_index = path.endswith('/index.html')
         page=copy.deepcopy(how_to);page.update(path=path,route='/'+path.removesuffix('index.html'),kind='landing' if is_index else 'how-to')
         page['intent'].update(primary_job='Choose a blog post to read.' if is_index else 'Read a plain-English trading workflow article and apply the checklist safely.',worst_mistake='Treating educational guidance or a backtest as a promise of future trading results.')
+        data['pages'].append(page)
+    for path in tool_pages() if how_to is not None else []:
+        is_index = path.endswith('/index.html')
+        page=copy.deepcopy(how_to);page.update(path=path,route='/'+path.removesuffix('index.html'),kind='landing' if is_index else 'utility')
+        page['intent'].update(primary_job='Choose a free browser-only trading tool.' if is_index else 'Run a local browser-only trading calculation or file format check.',worst_mistake='Treating a simplified browser calculation as a promise of live trading results.')
+        page['form_ux']['policy']='Every tool input carries an explicit persistent label.'
         data['pages'].append(page)
     # The record follows the page: title and h1 are read from the published file, and the review state from the set above.
     for row in data['pages']:
