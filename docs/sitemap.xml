@@ -377,6 +377,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://trader-cockpit.com/blog/tradestation-vs-ninjatrader-systematic-futures.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/blog/interactive-brokers-vs-tradestation-active-traders.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trader-cockpit.com/blog/bookmap-alternatives-order-book-heatmap-footprint.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://trader-cockpit.com/creators/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
