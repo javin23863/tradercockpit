@@ -1,0 +1,141 @@
+{
+  "schema": "tradercockpit.seo-brand-profile/v1",
+  "updated_at": "2026-12-11",
+  "brand": {
+    "name": "Trader Cockpit",
+    "website": "https://trader-cockpit.com/",
+    "blog_url": "https://trader-cockpit.com/blog/",
+    "platform": "Windows desktop application (runs locally on your PC)",
+    "tagline": "Find strategies that hold up.",
+    "summary": "Trader Cockpit is a Windows desktop research platform for multi-chart analysis, crypto and US-stock order flow, Pine Script v5/v6 charting, multi-core Strategy Builder search, unattended robustness workflows, Monte Carlo and walk-forward validation, prop-firm risk simulation, Trade Journal, Apollo AI assistant, and local read-only MCP integration.",
+    "youtube_walkthrough": "https://youtu.be/8zV5ea2W5sU",
+    "support_email": "support@trader-cockpit.com"
+  },
+  "plans": [
+    {
+      "name": "Free",
+      "price": "$0/mo",
+      "highlights": "4 charts at once, 10 indicators per chart, 1 saved layout, 3 alerts, crypto order flow (footprint, heatmap, TPO, volume profile, delta), unlimited crypto paper trading, Bar Replay, Journal, Community, CSV/MT5/free history import"
+    },
+    {
+      "name": "Core",
+      "price": "$19.99/mo",
+      "highlights": "Every feature unlocked: 16 charts, 100 indicators/chart, 200 alerts, unlimited local multi-core Strategy Builder & workflows, robustness checks, Results & Integrity Audit, Portfolio, Models (1-model batch), 40 broker connections, Pine/MT5/EasyLanguage exports, 4,000 monthly Apollo credits, local read-only MCP server"
+    },
+    {
+      "name": "Trader",
+      "price": "$49.99/mo",
+      "highlights": "Every feature unlocked + 10,000 monthly Apollo credits, 2 parallel Apollo tasks, 5-model batches"
+    },
+    {
+      "name": "Quant",
+      "price": "$99.99/mo",
+      "highlights": "Every feature unlocked + 20,000 monthly Apollo credits, 4 parallel Apollo tasks, 20-model batches"
+    },
+    {
+      "name": "Apollo Pro",
+      "price": "$150/mo",
+      "highlights": "Every feature unlocked + 30,000 monthly Apollo credits, 6 parallel Apollo tasks, 50-model batches"
+    }
+  ],
+  "icps": [
+    "Active discretionary futures, forex, crypto, and US equities traders outgrowing browser charting limits",
+    "Systematic and no-code strategy builders who want local multi-core search, out-of-sample testing, Monte Carlo resampling, and walk-forward validation",
+    "Prop-firm challenge and funded traders who need realistic trailing/EOD drawdown and daily loss guardrails",
+    "Order-flow traders using footprint, TPO market profile, volume profile, CVD, and order-book heatmaps",
+    "Quant-curious Pine Script v5/v6 and MetaTrader 5 traders who want honest local backtesting and AI-assisted research via Apollo or local MCP"
+  ],
+  "editorial_settings": {
+    "pov": "Second person ('you') with direct editorial voice",
+    "tone": "Plain-English, evidence-first, skeptical of marketing hype, respectful of competing tools where they genuinely excel",
+    "min_word_count": 1400,
+    "target_word_count": "1600-2200",
+    "required_sections": [
+      "Key takeaways box (.definition-card)",
+      "At least 4 H2 body sections with concrete numbers or workflows",
+      "At least 1 structured comparison or framework table (.table-scroll)",
+      "At least 1 real Trader Cockpit product screenshot (<figure class='shot'>) from docs/assets/features/*.webp",
+      "Common mistakes section (3+ concrete pitfalls)",
+      "Frequently asked questions (<details class='qa'>, 4+ items + matching FAQPage JSON-LD)",
+      "Sources & references section (3+ primary/official citations)",
+      "Related guides (.related-grid, 3+ internal links)"
+    ],
+    "internal_linking": {
+      "min_links": 4,
+      "priority_destinations": [
+        "../download/",
+        "../pricing/",
+        "../features/",
+        "../creators/",
+        "../how-to/",
+        "../learn/",
+        "../methods/",
+        "../strategy-claim-audit-checklist.html"
+      ]
+    },
+    "cta": {
+      "heading": "Try it in Trader Cockpit",
+      "body": "Start on the $0 Free plan for Windows with 4 live charts, crypto order flow, Bar Replay, Journal, and unlimited paper trading. Paid plans from $19.99/mo unlock unlimited local Strategy Builder, robustness workflows, and broker connections.",
+      "primary_link": "../download/",
+      "primary_label": "Download for Windows",
+      "secondary_link": "../pricing/",
+      "secondary_label": "Compare plans"
+    }
+  },
+  "compliance": {
+    "mandatory_disclaimer": "Trader Cockpit is research software. It does not give financial advice, and no backtest or simulation predicts future results.",
+    "banned_risky_phrases": [
+      "available now",
+      "buy now",
+      "guaranteed profit",
+      "guaranteed returns",
+      "risk-free returns",
+      "proven profitable",
+      "beat the market guaranteed"
+    ],
+    "banned_slop_phrases": [
+      "quantitative research.reimagined",
+      "game-changing",
+      "cutting-edge",
+      "revolutionary",
+      "unlock your potential",
+      "supercharge your",
+      "seamless experience",
+      "unleash",
+      "seamless",
+      "effortless",
+      "next-level",
+      "world-class",
+      "game-changer",
+      "supercharge",
+      "delve",
+      "look no further"
+    ],
+    "banned_public_phrases": [
+      "is being built",
+      "work in progress",
+      "development preview",
+      "public-ready",
+      "product boundary",
+      "verified-public",
+      "internal development",
+      "release boundary",
+      "matching tradercockpit feature",
+      "future tier",
+      "reserved pricing",
+      "homepage proof",
+      "search this preview",
+      "about this preview"
+    ],
+    "blocked_domains": [
+      "stockanalysis-spam.example",
+      "myfxbook-signals.example",
+      "tradingview-coupon.example",
+      "propfirm-discount-codes.example",
+      "forexpeacearmy.com",
+      "medium.com",
+      "quora.com",
+      "reddit.com"
+    ]
+  }
+}
