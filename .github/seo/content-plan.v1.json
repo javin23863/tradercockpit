@@ -56,14 +56,16 @@
       "intent": "commercial",
       "funnel": "BOFU",
       "bf_score": 78,
-      "status": "Planned",
+      "status": "Published",
       "featured_shot": "assets/features/builder-setup.webp",
       "internal_links": [
         "../features/#builder",
         "../features/#exports",
         "../pricing/",
         "../how-to/import-price-data-from-csv.html"
-      ]
+      ],
+      "published_at": "2026-12-11",
+      "url": "https://trader-cockpit.com/blog/tradestation-vs-ninjatrader-systematic-futures.html"
     },
     {
       "day": 3,
@@ -81,14 +83,16 @@
       "intent": "commercial",
       "funnel": "BOFU",
       "bf_score": 76,
-      "status": "Planned",
+      "status": "Published",
       "featured_shot": "assets/features/charts.webp",
       "internal_links": [
         "../features/#brokers",
         "../blog/execute-trading-strategy-live-broker.html",
         "../how-to/set-commission-spread-and-slippage.html",
         "../download/"
-      ]
+      ],
+      "published_at": "2026-12-11",
+      "url": "https://trader-cockpit.com/blog/interactive-brokers-vs-tradestation-active-traders.html"
     },
     {
       "day": 4,
@@ -106,14 +110,16 @@
       "intent": "commercial",
       "funnel": "BOFU",
       "bf_score": 81,
-      "status": "Planned",
+      "status": "Published",
       "featured_shot": "assets/features/footprint.webp",
       "internal_links": [
         "../features/#order-flow",
         "../how-to/read-an-order-book-heatmap.html",
         "../how-to/read-a-footprint-chart.html",
         "../download/"
-      ]
+      ],
+      "published_at": "2026-12-11",
+      "url": "https://trader-cockpit.com/blog/bookmap-alternatives-order-book-heatmap-footprint.html"
     },
     {
       "day": 5,
