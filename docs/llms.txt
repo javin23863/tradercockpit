@@ -5,17 +5,17 @@
 ## What the app does
 
 - [Strategy Builder](https://trader-cockpit.com/features/#builder): Turn your PC into a continuous strategy factory: mine millions of rule combinations per hour across your CPU cores, and bank survivors in your Databank.
-- [Workflows and robustness checks](https://trader-cockpit.com/features/#workflows): Chain your build and robustness checks into unattended workflows, and see which rules hold up.
-- [Results](https://trader-cockpit.com/features/#results): See how a strategy really traded, with a straight verdict that calls out weak spots.
-- [Portfolio](https://trader-cockpit.com/features/#portfolio): Combine your saved strategies into one portfolio and see how they trade together.
+- [Workflows and robustness checks](https://trader-cockpit.com/features/#workflows): 111 ready-made multi-stage workflows and 8 built-in stress tests—chain builds and robustness checks unattended to see which rules hold up.
+- [Results](https://trader-cockpit.com/features/#results): See how a strategy really traded, with a straight A–F verdict and a 10-check Strategy Integrity Audit that calls out overfitting and weak spots.
+- [Portfolio](https://trader-cockpit.com/features/#portfolio): Combine up to 50 saved strategies into one portfolio with Risk Parity, Efficient Frontier weight search and Prop-Firm Monte Carlo.
 - [Charts](https://trader-cockpit.com/features/#charts): Fast multi-chart workspace on live market data, with indicators, drawings, watchlists and your own Pine scripts.
-- [Order flow and profiles](https://trader-cockpit.com/features/#order-flow): See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected.
+- [Order flow and profiles](https://trader-cockpit.com/features/#order-flow): Footprint, TPO, volume profiles, heatmaps and Click-to-Trade DOM across 24/7 crypto, live Alpaca US stocks and BYO-key Databento CME futures.
 - [Apollo assistant](https://trader-cockpit.com/features/#apollo): Describe a setup in plain English and Apollo drafts the rules, indicators or Pine code. Nothing changes on your chart or in Builder until you approve it.
-- [Models](https://trader-cockpit.com/features/#models): Test ML signals and trade filters on your own markets or strategy history, always scored on unseen data.
+- [Models](https://trader-cockpit.com/features/#models): 33 machine-learning and econometric models plus custom Apollo analyses—test any signal or trade filter on unseen bars before you build a strategy on it.
 - [Community](https://trader-cockpit.com/features/#community): Indicators, strategies and ideas inside the app. Use one with a click, and publish your own.
 - [Journal](https://trader-cockpit.com/features/#journal): Track your trades, research notes, playbooks and daily routines in one place, kept locally on your PC.
-- [Market data and import](https://trader-cockpit.com/features/#data): Connect a broker or exchange, or bring your own files, checked row by row.
-- [Exports](https://trader-cockpit.com/features/#exports): Take a strategy to your platform, or get a clear reason why it can't match.
+- [Market data and import](https://trader-cockpit.com/features/#data): Universal Market Data Importer (up to 256 MB with ZIP/GZ/ZST archives), free public FRED/Treasury/CFTC COT fetchers, Databento BYO-key and broker feeds.
+- [Exports](https://trader-cockpit.com/features/#exports): Export standalone code to TradingView Pine, NinjaTrader 8 (C#), Python, MetaTrader 4/5 or EasyLanguage—or get a clear reason why a rule can't match.
 - [Paper trading](https://trader-cockpit.com/features/#paper): Practice with simulated money at live prices: on crypto charts, on forex pairs from your own MetaTrader 5 terminal, and on US stocks with an Alpaca paper account connected. Or practice on saved history in Bar Replay.
 - [Connect your broker](https://trader-cockpit.com/features/#brokers): 40 brokers connect to Trader Cockpit, and your account activity comes into your Journal.
 - [Your work stays on your PC](https://trader-cockpit.com/features/#save): Backtests run on your machine, and every strategy, chart layout and dataset lives in your local folder.
