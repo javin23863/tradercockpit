@@ -1,9 +1,10 @@
 {
   "schema": "prelaunch-config/v1",
   "analytics": {
-    "provider": "plausible",
-    "status": "off",
+    "provider": "ga4",
+    "status": "active",
     "domain": "trader-cockpit.com",
-    "scriptSrc": ""
+    "measurementId": "G-2799Q3EEH3",
+    "scriptSrc": "https://www.googletagmanager.com/gtag/js?id=G-2799Q3EEH3"
   }
 }
