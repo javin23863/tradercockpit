@@ -10,17 +10,17 @@
     {
       "id": "workflows",
       "label": "Workflows and robustness checks",
-      "summary": "Chain your build and robustness checks into unattended workflows, and see which rules hold up."
+      "summary": "111 ready-made multi-stage workflows and 8 built-in stress tests—chain builds and robustness checks unattended to see which rules hold up."
     },
     {
       "id": "results",
       "label": "Results",
-      "summary": "See how a strategy really traded, with a straight verdict that calls out weak spots."
+      "summary": "See how a strategy really traded, with a straight A–F verdict and a 10-check Strategy Integrity Audit that calls out overfitting and weak spots."
     },
     {
       "id": "portfolio",
       "label": "Portfolio",
-      "summary": "Combine your saved strategies into one portfolio and see how they trade together."
+      "summary": "Combine up to 50 saved strategies into one portfolio with Risk Parity, Efficient Frontier weight search and Prop-Firm Monte Carlo."
     },
     {
       "id": "charts",
@@ -30,7 +30,7 @@
     {
       "id": "order-flow",
       "label": "Order flow and profiles",
-      "summary": "See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected."
+      "summary": "Footprint, TPO, volume profiles, heatmaps and Click-to-Trade DOM across 24/7 crypto, live Alpaca US stocks and BYO-key Databento CME futures."
     },
     {
       "id": "apollo",
@@ -40,7 +40,7 @@
     {
       "id": "models",
       "label": "Models",
-      "summary": "Test ML signals and trade filters on your own markets or strategy history, always scored on unseen data."
+      "summary": "33 machine-learning and econometric models plus custom Apollo analyses—test any signal or trade filter on unseen bars before you build a strategy on it."
     },
     {
       "id": "community",
@@ -55,12 +55,12 @@
     {
       "id": "data",
       "label": "Market data and import",
-      "summary": "Connect a broker or exchange, or bring your own files, checked row by row."
+      "summary": "Universal Market Data Importer (up to 256 MB with ZIP/GZ/ZST archives), free public FRED/Treasury/CFTC COT fetchers, Databento BYO-key and broker feeds."
     },
     {
       "id": "exports",
       "label": "Exports",
-      "summary": "Take a strategy to your platform, or get a clear reason why it can't match."
+      "summary": "Export standalone code to TradingView Pine, NinjaTrader 8 (C#), Python, MetaTrader 4/5 or EasyLanguage—or get a clear reason why a rule can't match."
     },
     {
       "id": "paper",

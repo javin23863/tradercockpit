@@ -8,6 +8,8 @@
       "items": [
         "Continuous multi-core genetic or random search that scales with your desktop CPUs—run unattended for hours or days across millions to billions of rule combinations with no run caps or cloud queues.",
         "Structured Databanks (Kept, Last generation and custom strategy lists) built for ongoing alpha discovery: because edges naturally decay over time, Builder keeps filtering and banking fresh survivors ready to stress-test, rotate and combine into portfolios.",
+        "Multi-island genetic evolution with live Fitness Evolution curves, exact drop-reason diagnostics and nine Quick-start recipes (Default, Forex, Futures, Stockpicker, Market, Trend following, Mean reversal, Fuzzy and Daily).",
+        "Full execution realism in Setup: real slippage, spread, commission, overnight swaps, visual Held-back out-of-sample splits, Partial exits (ATM) and automatic garbage guards that reject single-trade outliers and curve fits.",
         "Rule parts for conditions and price levels, built on the app's own indicator math.",
         "Your own trading rules, costs and money management on each step, with one-click reset to defaults.",
         "Strategy templates and build recipes to start from, with every template's rules shown in plain lines before you use it.",
@@ -47,11 +49,11 @@
     {
       "id": "workflows",
       "title": "Workflows and robustness checks",
-      "lead": "Chain your build and robustness checks into unattended workflows, and see which rules hold up.",
+      "lead": "111 ready-made multi-stage workflows and 8 built-in stress tests—chain builds and robustness checks unattended to see which rules hold up.",
       "items": [
         "Build, edit, save and run multi-step workflows unattended from start to finish.",
-        "A ready-made Library of validation workflows and strategy templates with plain-English titles, searchable by market and timeframe.",
-        "Robustness checks on what survives: out-of-sample windows, extra markets, higher and lower timeframes, slippage and Monte Carlo.",
+        "111 ready-made multi-stage workflows in the Library across index futures (ES, NQ, YM, DAX), metals and energy (Gold, Silver, Crude), stocks (AAPL, MSFT), crypto (BTC/USD, ETH/USD) and major forex pairs—chaining strategy generation into 7 to 12 automated robustness stages.",
+        "All eight built-in Stress tests across three tiers: Quick (1-minute simulated tick precision, Monte Carlo trade manipulation and Leave-out tests removing top winners), Slower (Other markets cross-market transfer and Monte Carlo retests randomizing prices, spreads, slippage and parameters) and Slowest (Walk-forward optimization, 2D Walk-forward matrix and 1,000-run Settings sweeps).",
         "Walk-forward windows that recompute as soon as you adjust them.",
         "Clone any workflow onto your own saved market in one click: main-market steps pick up the new symbol, costs and date range automatically, while cross-market retest steps let you pick your saved markets or turn them off.",
         "Extra retest steps for additional markets and held-back periods.",
@@ -80,16 +82,16 @@
     {
       "id": "results",
       "title": "Results",
-      "lead": "See how a strategy really traded, with a straight verdict that calls out weak spots.",
+      "lead": "See how a strategy really traded, with a straight A–F verdict and a 10-check Strategy Integrity Audit that calls out overfitting and weak spots.",
       "items": [
-        "One verdict for a strategy, with the reasons behind it and a built-in Integrity Audit checking recorded costs, open/close timing, independent trade P/L sum match, outlier concentration and long vs. short balance.",
+        "10-Check Strategy Integrity Audit: checks Deflated Sharpe Ratio (multiple-testing penalty), Walk-Forward Efficiency, slippage and spread break-even margins, regime stability across bull/bear/high-vol/low-vol markets, weekend and holiday gap exposure, recorded costs, open/close timing, independent trade P/L sum match, outlier concentration and long vs. short balance.",
         "Summary, trades, equity, results by period and by market, and trade excursions.",
         "A trade list with position value, P/L %, run-up and drawdown, a column chooser and CSV.",
         "Monte Carlo tests and walk-forward results on a strategy's trades.",
         "Prop-firm challenge and funded-phase simulators, with rules and payouts per symbol.",
         "Compare two runs side by side, and analysis tools for drawdown, edge decay and news impact.",
         "Show a strategy on its chart, with where each entry and exit rule was true and why it traded or didn't.",
-        "The strategy written as code in EasyLanguage, MetaTrader or Pine.",
+        "The strategy written as standalone code in Pine Script, NinjaScript 8 (C#), Python, MetaTrader or EasyLanguage.",
         "Tick strategies and send them to a retest: on other markets, on extra held-back periods, or only the ones you selected."
       ],
       "shots": [
@@ -110,12 +112,13 @@
     {
       "id": "portfolio",
       "title": "Portfolio",
-      "lead": "Combine your saved strategies into one portfolio and see how they trade together.",
+      "lead": "Combine up to 50 saved strategies into one portfolio with Risk Parity, Efficient Frontier weight search and Prop-Firm Monte Carlo.",
       "items": [
-        "Auto build: build portfolios from your saved strategies, and send strategies straight from Results.",
-        "Compose: pick strategies yourself, with a weight for each, and see the combined results.",
-        "Let the app search for the best weights and see every mix it tried on a chart.",
-        "Add a buy-and-hold position beside your strategies."
+        "Auto build: build multi-market portfolios of up to 50 strategies from your saved Databank, and send strategies straight from Results.",
+        "Compose: pick up to 50 strategies yourself, set custom weights or apply inverse-volatility Risk Parity weighting, and see the combined equity, drawdown and correlation matrix.",
+        "Efficient Frontier weight search: optimize portfolio weights for Sharpe ratio or your chosen fitness across configurable simulations and risk-free rate, aligned on shared history.",
+        "Portfolio-level Prop-Firm Monte Carlo simulator: stress-test your combined strategy portfolio against Topstep, Apex (Intraday or EOD) and Take Profit Trader rules to estimate pass rate, expected days to pass and drawdown breach risk.",
+        "Add a buy-and-hold benchmark beside your strategies."
       ]
     },
     {
@@ -139,9 +142,10 @@
         "Watchlists for any market: your own columns, grouping by exchange or kind of market, flags, notes, several lists, an alert on a whole list, and hotlists that rank a whole exchange. Right-click a row to add it to another list, and move with the arrow keys. Import, export or copy a list as text.",
         "Live watchlist prices and day’s change across crypto, MetaTrader 5, OANDA and Alpaca US stocks.",
         "A ready-made Markets list of stocks, indices, forex pairs and futures. One click opens the daily chart with up to twenty years of history.",
-        "Price, drawing and indicator alerts with sounds, desktop notices, a fired-alert log and webhook delivery (including formatted Discord embeds and Slack messages), live across crypto, MetaTrader 5, OANDA and intraday US stocks (non-volume indicators on US stocks).",
+        "Price, drawing and indicator alerts with sounds, desktop notices, a fired-alert log and webhook delivery—including built-in payload templates for TradersPost, PickMyTrade, SignalStack, Discord, Slack and custom JSON webhooks—live across crypto, MetaTrader 5, OANDA and intraday US stocks (non-volume indicators on US stocks).",
         "Live market scanner right beside your chart: scan 15 live crypto pairs (no broker needed), your active watchlist or saved markets across 5m to daily bars for RSI extremes, EMA trends, VWAP crosses, SuperTrend flips, Bollinger squeezes, volume spikes and candle patterns, with sparklines and one-click chart open.",
-        "Built-in economic calendar in the chart rail: official Federal Reserve FOMC dates, BLS CPI releases, NFP, ISM PMI, Core PCE and weekly jobless claims in your local time with a live countdown to the next high-impact event.",
+        "Built-in 2026–2027 economic calendar in the chart rail: official Federal Reserve FOMC dates, BLS CPI releases, NFP, ISM PMI, Core PCE and weekly jobless claims in your local time with a live countdown to the next high-impact event.",
+        "Point-in-time Macro & CFTC COT sub-pane overlays: align FRED economic series, US Treasury yields and weekly CFTC positioning beneath price bars with zero look-ahead bias.",
         "Side panels that drag wider or fold away: a data window and an object tree for your drawings and indicators.",
         "Backtest this market: one button on a chart opens Builder on that market's saved bars. On a Coinbase or Kraken chart its fees are already set.",
         "Bar Replay, saved views, compare charts, and up to 16 charts at once on a paid plan, with the symbol, the crosshair, the bars in view and the chart settings linked across them."
@@ -211,10 +215,11 @@
     {
       "id": "order-flow",
       "title": "Order flow and profiles",
-      "lead": "See what traded inside each bar: on crypto charts from the exchange's own trades, and on live US stock charts with your Alpaca account connected.",
+      "lead": "Footprint, TPO, volume profiles, heatmaps and Click-to-Trade DOM across 24/7 crypto, live Alpaca US stocks and BYO-key Databento CME futures.",
       "items": [
         "Footprint with per-bar delta and volume, value area, stacked imbalance and row size in ticks.",
-        "Live footprint on US stock charts up to 30 minutes (intervals that divide 30 minutes, such as 1, 5, 10, 15 or 30m) during market hours with your Alpaca account connected, and 24/7 on crypto exchanges, showing buy and sell volume at each price, delta and value area.",
+        "Live footprint and order flow across 24/7 crypto exchanges, live US stock charts up to 30 minutes with your Alpaca account connected, and live CME futures (ES, NQ, CL, GC and more) via bring-your-own-key Databento streaming.",
+        "Click-to-Trade Custom Depth Ladder (DOM) with live streaming depth, customizable bid/ask/volume/delta columns, arm-to-trade safety toggle and instant limit, stop or market order entry.",
         "TPO market profile, with letters, colours by time, volume, trades or delta, and trading hours.",
         "Volume profile: fixed range, session and periodic, with value area and point of control.",
         "Measured delta, cumulative delta on crypto charts, trade counts, volume tails and bar statistics.",
@@ -269,7 +274,7 @@
         "It writes custom indicators for your charts, and does the maths with {financeMethods} built-in finance methods: position size, margin, risk of ruin, option Greeks and more.",
         "Attach a trade log or a chart picture. Your chats are saved and can be exported.",
         "Turn an open-source Pine indicator into a Builder building block. Apollo checks it against the original bar for bar on your saved bars before you save it.",
-        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude Desktop, Cursor or Codex) to your local data via a read-only local MCP server with zero Apollo credit use."
+        "Apollo never sends live broker orders. It runs on Apollo credits, included with each paid plan — or connect external AI apps (Claude Desktop, Cursor or Codex) to your local data via Local MCP Server v2 (10 read-only tools, 5,000-bar date windows and one-click config export) with zero Apollo credit use."
       ],
       "shots": [
         {
@@ -283,9 +288,10 @@
     {
       "id": "models",
       "title": "Models",
-      "lead": "Test ML signals and trade filters on your own markets or strategy history, always scored on unseen data.",
+      "lead": "33 machine-learning and econometric models plus custom Apollo analyses—test any signal or trade filter on unseen bars before you build a strategy on it.",
       "items": [
         "Quick 3-step setup with a built-in \"How Models works\" walkthrough and a sample study on clearly labelled made-up trades.",
+        "30 named model families across five trading purposes (Strategy entries, Market forecasts, Market regimes, Mean reversion and Feature analysis) plus three guided research objectives: XGBoost, LightGBM, neural networks (MLP), Lorentzian KNN, Markov regimes, Gaussian HMM, GARCH volatility, Engle-Granger cointegration, OU half-life, Kalman and PCA.",
         "Purged cross-validation, deflated Sharpe ratio, triple-barrier labels and plain-English scores so you can tell real edge from luck.",
         "Use your chart indicators as features, or a strategy’s own trades as the dataset.",
         "Plot held-out forecasts right on the chart, then move a promising model straight into Builder and Workflows.",
@@ -331,7 +337,7 @@
       "lead": "Track your trades, research notes, playbooks and daily routines in one place, kept locally on your PC.",
       "items": [
         "Trades, a calendar with daily notes, reports, a notebook, playbooks, routines and prop-firm tracking.",
-        "Import statements from many broker file formats.",
+        "Import fills and statements directly from Tradovate, Rithmic (R|Trader Pro), Sierra Chart, Interactive Brokers Flex CSV, MetaTrader 5 and other common broker formats.",
         "Attach files to notes, use note templates, or draft a note with Apollo.",
         "Weekly trade coach under Reports: automatic 7-day, 30-day or all-time breakdowns of win rate, profit factor, best and worst symbols and time-of-day edge, with one-click save to your Notebook or Ask Apollo review.",
         "Strategy drift monitor under Overview: compares your saved backtest metrics against live or demo trades (win rate, profit factor and max drawdown) and flags when a strategy is on track, needs watching or is drifting."
@@ -348,12 +354,15 @@
     {
       "id": "data",
       "title": "Market data and import",
-      "lead": "Connect a broker or exchange, or bring your own files, checked row by row.",
+      "lead": "Universal Market Data Importer (up to 256 MB with ZIP/GZ/ZST archives), free public FRED/Treasury/CFTC COT fetchers, Databento BYO-key and broker feeds.",
       "items": [
+        "Universal Market Data Importer: import up to 256 MB and 5 million rows directly from CSV, ZIP, GZ or ZST archives with automatic dialect detection for Binance Vision, Dukascopy, FirstRateData, Stooq, NinjaTrader 8, Sierra Chart, Databento (OHLCV + TRADES + multi-year M1 chunking), TradeStation, MetaTrader 5 and TradingView.",
+        "Free zero-key public macro & positioning fetchers: download FRED economic series, US Treasury daily yield curves and weekly CFTC Commitments of Traders (COT) reports straight into My Data with no API key required.",
+        "Built-in Data Hygiene Auditor & UTC Resampler: automatically flag timestamp gaps, duplicates, out-of-order rows, zero-volume bars and extreme price spikes, and resample lower-timeframe files cleanly to any higher UTC interval.",
         "Coinbase and Kraken: free public history and live prices with no exchange account, at any chart timeframe; Builder takes 2m to 5d.",
         "Daily history for stocks, indices, forex pairs and futures, from the watchlist or the symbol box.",
         "Free in-app historical downloads for forex, metals and indices, with built-in date coverage and gap checks after every download.",
-        "Your own price files: CSV, TradeStation, MetaTrader 5, TradingView and Databento OHLCV exports, auto-detected on import and checked row by row, plus bring-your-own-key Databento pulls with cost previews.",
+        "Bring-your-own-key Databento historical pulls with upfront cost previews and live CME futures streaming.",
         "MetaTrader 5 from your own terminal: history, live charts with closed-bar tick volume and your broker's own symbols in symbol search. A live chart adds up to 5,000 closed bars your terminal holds after your saved history.",
         "Option chain files with open interest, one per underlying.",
         "Daily bars cut on the exchange's own trading day from a futures or forex file of shorter bars, with holiday sessions handled. Futures files are matched to the exact contract (micro, mini or standard) and show its point value.",
@@ -372,10 +381,12 @@
     {
       "id": "exports",
       "title": "Exports",
-      "lead": "Take a strategy to your platform, or get a clear reason why it can't match.",
+      "lead": "Export standalone code to TradingView Pine, NinjaTrader 8 (C#), Python, MetaTrader 4/5 or EasyLanguage—or get a clear reason why a rule can't match.",
       "items": [
-        "TradingView: retest a strategy on TradingView's bar-close timing, then export it as Pine. It refuses what can't match, with the reason.",
-        "MetaTrader 5: our own indicators, for use in experts.",
+        "TradingView Pine Script: retest a strategy on TradingView's bar-close timing, then export it as Pine. It refuses what can't match, with the reason.",
+        "NinjaTrader 8 NinjaScript (C#): export standalone strategy .cs files ready to compile in NinjaScript Editor.",
+        "Python: export clean, standalone Python backtest and signal scripts with zero lock-in.",
+        "MetaTrader 4/5 & EasyLanguage: export strategy rules and indicator code for your execution platform.",
         "Trades as CSV or Excel, charts as PNG, a printable report and prop-firm results from Results.",
         "Chart data and chart images from any chart."
       ]
@@ -396,6 +407,7 @@
         "A plain warning before you confirm when an order would fill at once, when the bid and ask are wide, or when a stop is on the wrong side of the price. The order review opens on Cancel, so a stray Enter sends nothing.",
         "An account panel with positions, orders, order history, balance history, activity, trades and analytics, plus CSV.",
         "Live prop-firm risk guardrail in the chart Account Panel: pick Topstep, Apex (Intraday or EOD) or Take Profit Trader rules per account and watch your profit target, daily loss limit and max-loss cushion update live with open P/L.",
+        "Interactive Brokers (TWS / IB Gateway) local loopback routing: route orders straight from your PC to your running TWS or IB Gateway session with prop-firm risk guardrails and zero third-party relay.",
         "Practice orders on saved bars in Bar Replay, and pick the practice up where you left it."
       ],
       "shots": [
