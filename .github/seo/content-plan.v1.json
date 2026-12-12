@@ -137,14 +137,16 @@
       "intent": "commercial",
       "funnel": "BOFU",
       "bf_score": 79,
-      "status": "Planned",
+      "status": "Published",
       "featured_shot": "assets/features/tpo.webp",
       "internal_links": [
         "../features/#order-flow",
         "../features/#charts",
         "../pricing/",
         "../how-to/volume-profile-vs-tpo-market-profile.html"
-      ]
+      ],
+      "published_at": "2026-12-12",
+      "url": "https://trader-cockpit.com/blog/sierra-chart-vs-quantower-vs-trader-cockpit.html"
     },
     {
       "day": 6,
